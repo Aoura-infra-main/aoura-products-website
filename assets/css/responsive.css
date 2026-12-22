@@ -25,3 +25,13 @@ img, video { max-width: 100%; height: auto; }
   .accordion h3, .faq-section h3 { font-size: 14px !important; }
   .accordion span, .faq-section span { font-size: 12px !important; }
 }
+
+/* ── Category FAQ cards (shared so every hub matches) ── */
+.cat-faq{padding:56px 0;border-top:1px solid var(--border,rgba(0,0,0,.08));background:var(--white,#fff)}
+.cat-faq h2{font-family:var(--font-display);font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:24px}
+.faq-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.faq-card{background:var(--grey-100,#f7f7f7);border:1px solid rgba(0,0,0,.1);border-radius:var(--radius,14px);padding:24px}
+.faq-card h3{font-family:var(--font-body);font-size:.98rem;font-weight:600;margin-bottom:8px;color:var(--black,#0a0a0a);line-height:1.4}
+.faq-card p{font-size:.86rem;color:var(--grey-600,#555);line-height:1.65;margin:0}
+@media(max-width:1024px){.faq-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:768px){.cat-faq{padding:32px 0}.faq-list{grid-template-columns:minmax(0,1fr);gap:12px}.faq-card{padding:18px}.faq-card h3{font-size:15px}.faq-card p{font-size:14px}}
