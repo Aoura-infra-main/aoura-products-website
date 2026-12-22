@@ -1,0 +1,27 @@
+/* Aoura Products: phone & tablet polish. Loaded last on every page. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+img, video { max-width: 100%; height: auto; }
+@media (max-width: 1024px) {
+  .faq-layout { grid-template-columns: minmax(0, 1fr) !important; }
+  .faq-layout > * { min-width: 0; }
+  main table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}
+@media (max-width: 768px) {
+  .eyebrow, .sku-code, .sku-badge, .sp-cat, .hero-chip, .stanley-badge, .badge-fast, .badge-std,
+  .sf-title, .sf-loc, .hero-sub, small { font-size: 12px !important; }
+  .tab-pill, .cat-chip, .cat-pill, .cat-filter, .btn-quote, .btn-email {
+    font-size: 13px !important; min-height: 44px !important; display: inline-flex; align-items: center; justify-content: center; }
+  .sp-action-btn { font-size: 12px !important; }
+  .cat-search { min-height: 44px !important; font-size: 16px !important; }
+  .nav-hamburger, .sp-nav-btn { min-width: 44px; min-height: 44px; }
+  .mobile-drawer a { min-height: 44px; display: flex; align-items: center; }
+  footer a, .site-footer a { display: inline-block; padding: 6px 0; }
+  .accordion-trigger h3 { font-size: 15px !important; }
+  input, select, textarea { font-size: 16px; }
+}
+@media (max-width: 768px) {
+  footer a, .site-footer a { padding: 8px 0; }
+  .sf-bottom, .sf-bottom a, .sf-bottom span { font-size: 12px !important; }
+  .accordion h3, .faq-section h3 { font-size: 14px !important; }
+  .accordion span, .faq-section span { font-size: 12px !important; }
+}
