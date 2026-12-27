@@ -176,6 +176,42 @@
   #location .reveal[style*="min-height: 350px"]{min-height:220px !important}
   section#insights{padding:44px 14px !important}
 }
+
+/* Mobile WhatsApp & Modal Polish (2026-12-27) */
+@media(max-width:768px){
+  html,body{overflow-x:hidden;max-width:100vw}
+  .wa-float{
+    bottom:calc(14px + env(safe-area-inset-bottom,0px)) !important;
+    right:14px !important;
+    padding:11px 16px !important;
+    font-size:.8rem !important;
+    box-shadow:0 6px 22px rgba(37,211,102,.38) !important;
+    z-index:900 !important;
+  }
+  .wa-float svg{width:19px !important;height:19px !important}
+  .enq-modal-backdrop{padding:12px !important;align-items:flex-end !important}
+  .enq-modal{
+    border-radius:20px 20px 14px 14px !important;
+    padding:24px 18px calc(22px + env(safe-area-inset-bottom,0px)) !important;
+    max-width:100% !important;
+    width:100% !important;
+  }
+  .enq-btn-mail,.enq-btn-wa,.qv-wa-btn{
+    min-height:46px !important;
+    font-size:.78rem !important;
+    width:100% !important;
+  }
+  .qv-body{padding-bottom:calc(20px + env(safe-area-inset-bottom,0px)) !important}
+  .qv-wa-btn{margin-top:8px !important}
+  footer,.site-footer{padding-bottom:calc(74px + env(safe-area-inset-bottom,0px)) !important}
+}
+@media(max-width:390px){
+  .wa-float span{display:none}
+  .wa-float{padding:12px !important;border-radius:50% !important;width:48px;height:48px;justify-content:center}
+}
+/* Hide floating WhatsApp pill when any modal is open */
+body:has(#qvModal.open) .wa-float,
+body:has(#enqModal.open) .wa-float{opacity:0 !important;pointer-events:none !important;transform:translateY(12px)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://products.aouragrp.com/"}, {"@type": "ListItem", "position": 2, "name": "Laser Protective Lens D18x2mm", "item": "https://products.aouragrp.com/products/laser-lens.html"}]}, {"@type": "Thing", "name": "AOURA Laser Protective Lens D18×2mm 1064nm", "image": ["https://products.aouragrp.com/images/laser-lens-1.jpg", "https://products.aouragrp.com/images/laser-lens-2.jpg", "https://products.aouragrp.com/images/laser-lens-3.jpg"], "description": "High-transmittance quartz fused silica 18x2mm laser protective lens for 1064nm fiber laser cutting and welding machines (1000W-3000W).", "url": "https://products.aouragrp.com/products/laser-lens.html", "additionalType": "https://schema.org/Product", "identifier": "LPL-AG-D18-2MM"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which machines does the D18×2mm protective lens fit?", "acceptedAnswer": {"@type": "Answer", "text": "It is a 1064nm quartz fused silica protective window for fiber laser cutting and welding heads rated 1000W to 3000W that take an 18 mm diameter, 2 mm thick lens."}}, {"@type": "Question", "name": "Why replace laser protective lenses?", "acceptedAnswer": {"@type": "Answer", "text": "The protective window shields the focusing optics from spatter and smoke. A dirty or pitted window reduces beam quality and can damage the more expensive lenses behind it, so workshops keep spares on hand."}}, {"@type": "Question", "name": "How do I order laser lenses in the UAE?", "acceptedAnswer": {"@type": "Answer", "text": "Buy on Amazon.ae from the product card, or email customer@aouragrp.com with the quantity for a B2B quote. Stock is held in Dubai and Sharjah."}}]}, {"@type": "WebPage", "url": "https://products.aouragrp.com/products/laser-lens.html", "inLanguage": "en-AE", "publisher": {"@type": "Organization", "name": "Aoura Products", "url": "https://products.aouragrp.com/", "parentOrganization": {"@type": "Organization", "name": "Aoura Group", "url": "https://aouragrp.com/"}}}]}</script>
 <meta content="AE-DU" name="geo.region"/>

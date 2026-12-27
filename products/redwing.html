@@ -173,6 +173,42 @@
   #location .reveal[style*="min-height: 350px"]{min-height:220px !important}
   section#insights{padding:44px 14px !important}
 }
+
+/* Mobile WhatsApp & Modal Polish (2026-12-27) */
+@media(max-width:768px){
+  html,body{overflow-x:hidden;max-width:100vw}
+  .wa-float{
+    bottom:calc(14px + env(safe-area-inset-bottom,0px)) !important;
+    right:14px !important;
+    padding:11px 16px !important;
+    font-size:.8rem !important;
+    box-shadow:0 6px 22px rgba(37,211,102,.38) !important;
+    z-index:900 !important;
+  }
+  .wa-float svg{width:19px !important;height:19px !important}
+  .enq-modal-backdrop{padding:12px !important;align-items:flex-end !important}
+  .enq-modal{
+    border-radius:20px 20px 14px 14px !important;
+    padding:24px 18px calc(22px + env(safe-area-inset-bottom,0px)) !important;
+    max-width:100% !important;
+    width:100% !important;
+  }
+  .enq-btn-mail,.enq-btn-wa,.qv-wa-btn{
+    min-height:46px !important;
+    font-size:.78rem !important;
+    width:100% !important;
+  }
+  .qv-body{padding-bottom:calc(20px + env(safe-area-inset-bottom,0px)) !important}
+  .qv-wa-btn{margin-top:8px !important}
+  footer,.site-footer{padding-bottom:calc(74px + env(safe-area-inset-bottom,0px)) !important}
+}
+@media(max-width:390px){
+  .wa-float span{display:none}
+  .wa-float{padding:12px !important;border-radius:50% !important;width:48px;height:48px;justify-content:center}
+}
+/* Hide floating WhatsApp pill when any modal is open */
+body:has(#qvModal.open) .wa-float,
+body:has(#enqModal.open) .wa-float{opacity:0 !important;pointer-events:none !important;transform:translateY(12px)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://products.aouragrp.com/"}, {"@type": "ListItem", "position": 2, "name": "Redwing Safety Footwear", "item": "https://products.aouragrp.com/products/redwing.html"}]}, {"@type": "ItemList", "name": "Red Wing Safety Footwear & Coveralls UAE", "numberOfItems": 14, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Thing", "name": "Red Wing PetroKing 8″ Boot (Style 3207)", "image": "https://products.aouragrp.com/images/32071.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Thing", "name": "Red Wing EcoLite Safety Shoe (Style 2281)", "image": "https://products.aouragrp.com/images/2281.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Thing", "name": "Red Wing PetroKing 8″ Boot EH (Style 3229)", "image": "https://products.aouragrp.com/images/3229.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Thing", "name": "Red Wing PetroKing 6″ Boot (Style 3205)", "image": "https://products.aouragrp.com/images/3205.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Thing", "name": "Red Wing PetroKing 6″ Boot EH (Style 3228)", "image": "https://products.aouragrp.com/images/3228.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Thing", "name": "Red Wing Draftsmith Oxford (Style 2182)", "image": "https://products.aouragrp.com/images/2182.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Thing", "name": "Red Wing ShieldLite Athletic Shoe (Style 3257)", "image": "https://products.aouragrp.com/images/3257.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Thing", "name": "Red Wing Athletics Safety Shoe (Style 6338)", "image": "https://products.aouragrp.com/images/6338.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Thing", "name": "Red Wing Zero-G Lite Chukka (Style 6719)", "image": "https://products.aouragrp.com/images/6719.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Thing", "name": "Red Wing ComfortMax OTF Slip-On (Style 3253)", "image": "https://products.aouragrp.com/images/3253.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Thing", "name": "Red Wing ComfortMax OTF Perspair (Style 3256)", "image": "https://products.aouragrp.com/images/3256.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Thing", "name": "Red Wing ComfortMax OTF Oxford (Style 3251)", "image": "https://products.aouragrp.com/images/3251.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Thing", "name": "Red Wing Desert/Tropical Coverall (Style 60140)", "image": "https://products.aouragrp.com/images/60140.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Thing", "name": "Red Wing FR Reflective Coverall (Style 611115)", "image": "https://products.aouragrp.com/images/61115.jpg", "url": "https://products.aouragrp.com/products/redwing.html"}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Red Wing safety shoe models are available in the UAE?", "acceptedAnswer": {"@type": "Answer", "text": "We supply the PetroKing 6-inch and 8-inch boots (3205, 3207, 3228, 3229), ComfortMax, ShieldLite, EcoLite, Draftsmith, Zero-G Lite, and Red Wing FR/Desert coveralls."}}, {"@type": "Question", "name": "What sizes do you supply for Red Wing boots and coveralls?", "acceptedAnswer": {"@type": "Answer", "text": "Footwear is available in EU 38–49 and coveralls in XS–4XL. Contact customer@aouragrp.com for current size availability."}}, {"@type": "Question", "name": "Do you supply corporate and oil & gas teams in bulk?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we handle B2B procurement for construction, oil & gas, and logistics companies across all UAE emirates."}}]}, {"@type": "WebPage", "url": "https://products.aouragrp.com/products/redwing.html", "inLanguage": "en-AE", "publisher": {"@type": "Organization", "name": "Aoura Products", "url": "https://products.aouragrp.com/", "parentOrganization": {"@type": "Organization", "name": "Aoura Group", "url": "https://aouragrp.com/"}}}]}</script>
 <meta content="AE-DU" name="geo.region"/>

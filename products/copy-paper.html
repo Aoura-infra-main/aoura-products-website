@@ -211,7 +211,43 @@
   .qv-trust span{font-size:.64rem;padding:7px 4px}
   .qv-actions{grid-template-columns:1fr}
 }
-.qv-wa-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;padding:12px 16px;border-radius:999px;background:#25d366;color:#fff !important;font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.07em;text-decoration:none;transition:opacity .2s,transform .2s;min-height:44px}.qv-wa-btn:hover{opacity:.92;transform:translateY(-1px)}.qv-wa-btn svg{width:17px;height:17px;fill:#fff;flex-shrink:0}</style>
+.qv-wa-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;padding:12px 16px;border-radius:999px;background:#25d366;color:#fff !important;font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.07em;text-decoration:none;transition:opacity .2s,transform .2s;min-height:44px}.qv-wa-btn:hover{opacity:.92;transform:translateY(-1px)}.qv-wa-btn svg{width:17px;height:17px;fill:#fff;flex-shrink:0}
+/* Mobile WhatsApp & Modal Polish (2026-12-27) */
+@media(max-width:768px){
+  html,body{overflow-x:hidden;max-width:100vw}
+  .wa-float{
+    bottom:calc(14px + env(safe-area-inset-bottom,0px)) !important;
+    right:14px !important;
+    padding:11px 16px !important;
+    font-size:.8rem !important;
+    box-shadow:0 6px 22px rgba(37,211,102,.38) !important;
+    z-index:900 !important;
+  }
+  .wa-float svg{width:19px !important;height:19px !important}
+  .enq-modal-backdrop{padding:12px !important;align-items:flex-end !important}
+  .enq-modal{
+    border-radius:20px 20px 14px 14px !important;
+    padding:24px 18px calc(22px + env(safe-area-inset-bottom,0px)) !important;
+    max-width:100% !important;
+    width:100% !important;
+  }
+  .enq-btn-mail,.enq-btn-wa,.qv-wa-btn{
+    min-height:46px !important;
+    font-size:.78rem !important;
+    width:100% !important;
+  }
+  .qv-body{padding-bottom:calc(20px + env(safe-area-inset-bottom,0px)) !important}
+  .qv-wa-btn{margin-top:8px !important}
+  footer,.site-footer{padding-bottom:calc(74px + env(safe-area-inset-bottom,0px)) !important}
+}
+@media(max-width:390px){
+  .wa-float span{display:none}
+  .wa-float{padding:12px !important;border-radius:50% !important;width:48px;height:48px;justify-content:center}
+}
+/* Hide floating WhatsApp pill when any modal is open */
+body:has(#qvModal.open) .wa-float,
+body:has(#enqModal.open) .wa-float{opacity:0 !important;pointer-events:none !important;transform:translateY(12px)}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://products.aouragrp.com/"}, {"@type": "ListItem", "position": 2, "name": "Copy Paper — A4, A3 & A5", "item": "https://products.aouragrp.com/products/copy-paper.html"}]}, {"@type": "ItemList", "name": "Copy Paper — A4, A3 & A5", "numberOfItems": 14, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Thing", "name": "Double A Premium A3 80 GSM (1 Ream)", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B00OB6SJ5W.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Thing", "name": "Double A A3 Paper – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/DBL-A4-B5.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Thing", "name": "Double A A4 Paper – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/DBL-A4-B5-O.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Thing", "name": "HP Everyday A4 Printer Paper 75gsm – 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/HP-A4-5BX.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Thing", "name": "HP Everyday A4 Paper 75gsm – 1 Ream", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/HP-A4-5BX.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Thing", "name": "HP Everyday A4 Paper 75gsm – 5 Ream Carton", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B002VPD1AI.jpg"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Thing", "name": "HP Everyday A4 Paper 75gsm – 1 Ream (Variant)", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B00SPBH1A8.jpg"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Thing", "name": "ISOPACK A5 Copy Paper 80 GSM – 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HRPJW86H.jpg"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Thing", "name": "ISOPACK A5 Copy Paper 80 GSM – 10 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HRPWHY1Z.jpg"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Thing", "name": "ISOPACK A5 Copy Paper 80 GSM – 20 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HRPML8JJ.jpg"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Thing", "name": "JK Copier A3 Paper – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/JK-A3-B5.jpg"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Thing", "name": "JK Copier A4 80 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0CXXXSXPL.jpg"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Thing", "name": "OMNIA A3 Copy Paper 80 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HBQ811HR.jpg"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Thing", "name": "MARAM Red A4 Copy Paper 80 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0FJRRQRNX.jpg"}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which copy paper brands do you supply in Dubai & UAE?", "acceptedAnswer": {"@type": "Answer", "text": "We supply Double A (A4 & A3 80 GSM), HP Everyday (75 GSM), JK Copier (A4 & A3), OMNIA A3, ISOPACK A5, and MARAM Red A4 copy paper."}}, {"@type": "Question", "name": "Do you offer 5-ream, 10-ream, and bulk carton wholesale pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we supply both 5-ream boxes and bulk corporate pallets. Email customer@aouragrp.com for volume quotes."}}, {"@type": "Question", "name": "How fast is delivery for copy paper in Dubai and Sharjah?", "acceptedAnswer": {"@type": "Answer", "text": "Orders are dispatched from our Dubai (Deira) and Sharjah (Sajjah Industrial) warehouses for fast UAE-wide delivery."}}]}]}</script>
 <meta content="AE-DU" name="geo.region"/>
 <meta content="Dubai" name="geo.placename"/>
