@@ -179,6 +179,43 @@
   #location .reveal[style*="min-height: 350px"]{min-height:220px !important}
   section#insights{padding:44px 14px !important}
 }
+
+/* Fancy Product Quick View Modal */
+.sku-card{cursor:pointer}
+.sku-card .qv-hint{position:absolute;top:14px;right:14px;z-index:2;background:rgba(255,255,255,.92);border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.62rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--black);opacity:0;transform:translateY(-4px);transition:opacity .22s ease,transform .22s ease;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+@media(hover:hover){.sku-card:hover .qv-hint{opacity:1;transform:translateY(0)}}
+.qv-backdrop{position:fixed;inset:0;background:rgba(10,10,10,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:2100;display:none;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .24s ease}
+.qv-backdrop.open{display:flex;opacity:1}
+.qv-dialog{background:var(--white);border:1px solid rgba(0,0,0,.08);border-radius:22px;max-width:860px;width:100%;max-height:90dvh;overflow:hidden;box-shadow:0 32px 80px rgba(0,0,0,.28),0 4px 16px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1.15fr;position:relative;transform:translateY(18px) scale(.96);opacity:0;transition:transform .28s cubic-bezier(.16,1,.3,1),opacity .24s ease}
+.qv-backdrop.open .qv-dialog{transform:translateY(0) scale(1);opacity:1}
+.qv-close{position:absolute;top:14px;right:14px;z-index:5;width:38px;height:38px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.94);color:var(--black);font-size:1.3rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .18s,transform .18s}
+.qv-close:hover{background:var(--black);color:var(--white);transform:rotate(90deg)}
+.qv-media{background:linear-gradient(145deg,#fafafa 0%,#f0f1f3 100%);display:flex;align-items:center;justify-content:center;padding:34px;position:relative;min-height:320px}
+.qv-media img{max-width:100%;max-height:340px;object-fit:contain;filter:drop-shadow(0 16px 32px rgba(0,0,0,.1));transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.qv-media:hover img{transform:scale(1.04)}
+.qv-body{padding:34px 32px 30px;display:flex;flex-direction:column;overflow-y:auto;max-height:90dvh}
+.qv-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;padding-right:36px}
+.qv-chip{font-size:.66rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--grey-100);color:var(--grey-600)}
+.qv-chip.in{background:#eef9f2;color:#146c37}
+.qv-title{font-family:var(--font-display);font-size:clamp(1.25rem,2.2vw,1.65rem);font-weight:500;line-height:1.22;color:var(--black);margin-bottom:14px}
+.qv-desc{font-size:.9rem;line-height:1.68;color:var(--grey-600);margin-bottom:18px}
+.qv-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.qv-trust span{background:var(--grey-100);border:1px solid var(--border);border-radius:10px;padding:9px 8px;text-align:center;font-size:.7rem;font-weight:500;color:var(--black);line-height:1.3}
+.qv-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.qv-actions .btn-quote,.qv-actions .btn-email{min-height:46px;font-size:.76rem;font-weight:600;cursor:pointer}
+.qv-guide-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;padding:10px 16px;border-radius:999px;border:1px dashed rgba(0,0,0,.22);font-size:.76rem;font-weight:500;color:var(--black);transition:all .2s;text-decoration:none}
+.qv-guide-link:hover{border-style:solid;border-color:var(--black);background:var(--grey-100)}
+.qv-guide-link[hidden]{display:none}
+@media(max-width:740px){
+  .qv-backdrop{padding:10px;align-items:flex-end}
+  .qv-dialog{grid-template-columns:1fr;border-radius:20px 20px 14px 14px;max-height:92dvh}
+  .qv-media{min-height:190px;max-height:230px;padding:20px}
+  .qv-media img{max-height:175px}
+  .qv-body{padding:20px 18px 22px;max-height:calc(92dvh - 210px)}
+  .qv-trust{grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}
+  .qv-trust span{font-size:.64rem;padding:7px 4px}
+  .qv-actions{grid-template-columns:1fr}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://products.aouragrp.com/"}, {"@type": "ListItem", "position": 2, "name": "A4 Box Files", "item": "https://products.aouragrp.com/products/box-files.html"}]}, {"@type": "ItemList", "name": "A4 Box Files", "numberOfItems": 6, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Thing", "name": "AOURA A4 Box File 4cm Spine – Pack of 8", "image": "https://products.aouragrp.com/images/B07TRXGTNC.jpg", "url": "https://products.aouragrp.com/products/box-files.html"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Thing", "name": "AOURA A4 Box File 8cm Spine – Pack of 5", "image": "https://products.aouragrp.com/images/B09GPFK1NW.jpg", "url": "https://products.aouragrp.com/products/box-files.html"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Thing", "name": "AOURA A4 Box File 8cm Spine – Pack of 7", "image": "https://products.aouragrp.com/images/B0H8YLPM4N.jpg", "url": "https://products.aouragrp.com/products/box-files.html"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Thing", "name": "AOURA A4 Box File 8cm Spine – Pack of 10", "image": "https://products.aouragrp.com/images/B0HWRLNT3W.jpg", "url": "https://products.aouragrp.com/products/box-files.html"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Thing", "name": "AOURA A4 Box File 8cm Spine – Pack of 25", "image": "https://products.aouragrp.com/images/B0HV3YT981.jpg", "url": "https://products.aouragrp.com/products/box-files.html"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Thing", "name": "AOURA A4 Box File 8cm Spine – Pack of 50", "image": "https://products.aouragrp.com/images/B09P7563BW.jpg", "url": "https://products.aouragrp.com/products/box-files.html"}}]}]}</script>
 </head>
@@ -232,7 +269,7 @@
 <input id="q" class="cat-search" type="search" placeholder="Search by size, SKU, or product name..." aria-label="Filter products"/>
 <button id="stockBtn" class="cat-filter" type="button">In Stock Only</button>
 </div>
-<div class="sku-grid" id="grid"><article class="sku-card" data-stock="1" data-search="aoura a4 box file 4cm spine – pack of 8 ag-bxf-a4-4cm-8pcs b07trxgtnc">
+<div class="sku-grid" id="grid"><article class="sku-card" data-stock="1" data-search="aoura a4 box file 4cm spine – pack of 8 ag-bxf-a4-4cm-8pcs b07trxgtnc"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="a4-box-files-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B07TRXGTNC.jpg" alt="AOURA A4 Box File 4cm Spine – Pack of 8" width="600" height="600" loading="lazy" decoding="async"/></a></div>
   <div class="sku-meta"><span class="sku-code">AG-BXF-A4-4CM-8PCS</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="a4-box-files-uae.html" style="color:inherit;text-decoration:none;">AOURA A4 Box File 4cm Spine – Pack of 8</a></h2>
@@ -240,7 +277,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B07TRXGTNC" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA A4 Box File 4cm Spine – Pack of 8" data-sku="AG-BXF-A4-4CM-8PCS">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura a4 box file 8cm spine – pack of 5 ag-bxf-a4-8cm-5pcs-2 b09gpfk1nw">
+</article><article class="sku-card" data-stock="1" data-search="aoura a4 box file 8cm spine – pack of 5 ag-bxf-a4-8cm-5pcs-2 b09gpfk1nw"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="a4-box-files-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B09GPFK1NW.jpg" alt="AOURA A4 Box File 8cm Spine – Pack of 5" width="600" height="600" loading="lazy" decoding="async"/></a></div>
   <div class="sku-meta"><span class="sku-code">AG-BXF-A4-8CM-5PCS-2</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="a4-box-files-uae.html" style="color:inherit;text-decoration:none;">AOURA A4 Box File 8cm Spine – Pack of 5</a></h2>
@@ -248,7 +285,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B09GPFK1NW" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA A4 Box File 8cm Spine – Pack of 5" data-sku="AG-BXF-A4-8CM-5PCS-2">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura a4 box file 8cm spine – pack of 7 ag-bxf-a4-8cm-7pcs b0h8ylpm4n">
+</article><article class="sku-card" data-stock="1" data-search="aoura a4 box file 8cm spine – pack of 7 ag-bxf-a4-8cm-7pcs b0h8ylpm4n"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="a4-box-files-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0H8YLPM4N.jpg" alt="AOURA A4 Box File 8cm Spine – Pack of 7" width="600" height="600" loading="lazy" decoding="async"/></a></div>
   <div class="sku-meta"><span class="sku-code">AG-BXF-A4-8CM-7PCS</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="a4-box-files-uae.html" style="color:inherit;text-decoration:none;">AOURA A4 Box File 8cm Spine – Pack of 7</a></h2>
@@ -256,7 +293,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H8YLPM4N" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA A4 Box File 8cm Spine – Pack of 7" data-sku="AG-BXF-A4-8CM-7PCS">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura a4 box file 8cm spine – pack of 10 ag-bxf-a4-8cm-10 b0hwrlnt3w">
+</article><article class="sku-card" data-desc="Keep your paperwork organised with Aoura Products A4 lever arch box files. Each file has an 8 cm broad spine, a rigid board body wrapped in laminated black marble paper, and a fixed metal lever arch mechanism with compressor bar. A spine label area and finger hole make files easy to identify and pull from the shelf. Suitable for offices,…" data-stock="1" data-search="aoura a4 box file 8cm spine – pack of 10 ag-bxf-a4-8cm-10 b0hwrlnt3w"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="a4-box-files-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0HWRLNT3W.jpg" alt="AOURA A4 Box File 8cm Spine – Pack of 10" width="600" height="600" loading="lazy" decoding="async"/></a></div>
   <div class="sku-meta"><span class="sku-code">AG-BXF-A4-8CM-10</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="a4-box-files-uae.html" style="color:inherit;text-decoration:none;">AOURA A4 Box File 8cm Spine – Pack of 10</a></h2>
@@ -264,7 +301,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HWRLNT3W" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA A4 Box File 8cm Spine – Pack of 10" data-sku="AG-BXF-A4-8CM-10">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura a4 box file 8cm spine – pack of 25 ag-bxf-a4-8cm-25pcs b0hv3yt981">
+</article><article class="sku-card" data-stock="1" data-search="aoura a4 box file 8cm spine – pack of 25 ag-bxf-a4-8cm-25pcs b0hv3yt981"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="a4-box-files-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0HV3YT981.jpg" alt="AOURA A4 Box File 8cm Spine – Pack of 25" width="600" height="600" loading="lazy" decoding="async"/></a></div>
   <div class="sku-meta"><span class="sku-code">AG-BXF-A4-8CM-25PCS</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="a4-box-files-uae.html" style="color:inherit;text-decoration:none;">AOURA A4 Box File 8cm Spine – Pack of 25</a></h2>
@@ -272,7 +309,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HV3YT981" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA A4 Box File 8cm Spine – Pack of 25" data-sku="AG-BXF-A4-8CM-25PCS">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura a4 box file 8cm spine – pack of 50 ag-bxf-a4-8cm-50pcs b09p7563bw">
+</article><article class="sku-card" data-stock="1" data-search="aoura a4 box file 8cm spine – pack of 50 ag-bxf-a4-8cm-50pcs b09p7563bw"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="a4-box-files-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B09P7563BW.jpg" alt="AOURA A4 Box File 8cm Spine – Pack of 50" width="600" height="600" loading="lazy" decoding="async"/></a></div>
   <div class="sku-meta"><span class="sku-code">AG-BXF-A4-8CM-50PCS</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="a4-box-files-uae.html" style="color:inherit;text-decoration:none;">AOURA A4 Box File 8cm Spine – Pack of 50</a></h2>
@@ -404,6 +441,116 @@
   enqClose.addEventListener('click',function(){enqModal.classList.remove('open');});
   enqModal.addEventListener('click',function(e){if(e.target===enqModal)enqModal.classList.remove('open');});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){enqModal.classList.remove('open');drawer.classList.remove('open');hamburger.classList.remove('open');document.body.style.overflow='';}});
+})();
+</script>
+
+<div class="qv-backdrop" id="qvModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" aria-hidden="true">
+  <div class="qv-dialog">
+    <button type="button" class="qv-close" id="qvClose" aria-label="Close product details">&times;</button>
+    <div class="qv-media"><img id="qvImg" src="" alt="" loading="lazy" decoding="async"/></div>
+    <div class="qv-body">
+      <div class="qv-meta">
+        <span class="qv-chip" id="qvStock"></span>
+        <span class="qv-chip" id="qvSku"></span>
+        <span class="qv-chip" id="qvAsin"></span>
+      </div>
+      <h3 class="qv-title" id="qvTitle"></h3>
+      <p class="qv-desc" id="qvDesc"></p>
+      <div class="qv-trust">
+        <span>Dubai &amp; Sharjah Stock</span>
+        <span>UAE-Wide Delivery</span>
+        <span>B2B VAT Invoice</span>
+      </div>
+      <div class="qv-actions">
+        <a class="btn-quote" id="qvAmazon" href="#" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        <button type="button" class="btn-email" id="qvEnquire">Enquire Now</button>
+      </div>
+      <a class="qv-guide-link" id="qvGuide" href="#" hidden>View Full Specs &amp; Guide &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script id="qvScript">
+(function(){
+  var qv=document.getElementById('qvModal');
+  if(!qv)return;
+  var qvClose=document.getElementById('qvClose');
+  var qvImg=document.getElementById('qvImg');
+  var qvStock=document.getElementById('qvStock');
+  var qvSku=document.getElementById('qvSku');
+  var qvAsin=document.getElementById('qvAsin');
+  var qvTitle=document.getElementById('qvTitle');
+  var qvDesc=document.getElementById('qvDesc');
+  var qvAmazon=document.getElementById('qvAmazon');
+  var qvEnquire=document.getElementById('qvEnquire');
+  var qvGuide=document.getElementById('qvGuide');
+  var activeCard=null;
+
+  function openQV(card){
+    activeCard=card;
+    var img=card.querySelector('.sp-img-wrap img');
+    var h2=card.querySelector('h2');
+    var skuEl=card.querySelector('.sku-code');
+    var badge=card.querySelector('.sku-badge');
+    var amz=card.querySelector('.sku-actions a.btn-quote');
+    var enqBtn=card.querySelector('.sku-actions button.enq-trigger');
+    var guideA=card.querySelector('.sp-img-wrap a, h2 a');
+
+    var title=(enqBtn&&enqBtn.dataset.title)||(h2?h2.textContent.trim():'');
+    var sku=(enqBtn&&enqBtn.dataset.sku)||(skuEl?skuEl.textContent.trim():'');
+    var amzHref=amz?amz.getAttribute('href'):'';
+    var asinMatch=amzHref.match(/\/dp\/([A-Z0-9]{10})/);
+    var asin=asinMatch?asinMatch[1]:'';
+    var desc=card.dataset.desc||'Genuine UAE-stocked product available for single-unit orders on Amazon.ae or wholesale B2B quotes delivered across Dubai, Sharjah, and all Emirates.';
+
+    if(img){qvImg.setAttribute('src',img.getAttribute('src')||'');qvImg.setAttribute('alt',title);}
+    qvTitle.textContent=title;
+    qvDesc.textContent=desc;
+
+    var inStock=badge&&badge.classList.contains('in');
+    qvStock.textContent=badge?badge.textContent.trim():(card.dataset.stock==='1'?'In Stock':'On Request');
+    qvStock.className='qv-chip'+(inStock?' in':'');
+    qvSku.textContent=sku?'SKU: '+sku:'';
+    qvSku.hidden=!sku;
+    qvAsin.textContent=asin?'ASIN: '+asin:'';
+    qvAsin.hidden=!asin;
+
+    if(amzHref){qvAmazon.setAttribute('href',amzHref);qvAmazon.hidden=false;}else{qvAmazon.hidden=true;}
+
+    if(guideA){qvGuide.setAttribute('href',guideA.getAttribute('href'));qvGuide.hidden=false;}
+    else{qvGuide.hidden=true;}
+
+    qv.classList.add('open');
+    qv.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+
+  function closeQV(){
+    qv.classList.remove('open');
+    qv.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+
+  document.addEventListener('click',function(e){
+    var card=e.target.closest('.sku-card');
+    if(!card)return;
+    // Let direct Buy on Amazon / Enquire Now buttons behave normally
+    if(e.target.closest('.sku-actions'))return;
+    // Intercept image/title clicks to open fancy Quick View modal
+    if(e.target.closest('a'))e.preventDefault();
+    openQV(card);
+  });
+
+  qvEnquire.addEventListener('click',function(){
+    if(!activeCard)return;
+    var btn=activeCard.querySelector('.enq-trigger');
+    closeQV();
+    if(btn)btn.click();
+  });
+
+  qvClose.addEventListener('click',closeQV);
+  qv.addEventListener('click',function(e){if(e.target===qv)closeQV();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&qv.classList.contains('open'))closeQV();});
 })();
 </script>
 </body>

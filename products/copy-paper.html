@@ -174,6 +174,43 @@
   #location .reveal[style*="min-height: 350px"]{min-height:220px !important}
   section#insights{padding:44px 14px !important}
 }
+
+/* Fancy Product Quick View Modal */
+.sku-card{cursor:pointer}
+.sku-card .qv-hint{position:absolute;top:14px;right:14px;z-index:2;background:rgba(255,255,255,.92);border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.62rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--black);opacity:0;transform:translateY(-4px);transition:opacity .22s ease,transform .22s ease;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+@media(hover:hover){.sku-card:hover .qv-hint{opacity:1;transform:translateY(0)}}
+.qv-backdrop{position:fixed;inset:0;background:rgba(10,10,10,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:2100;display:none;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .24s ease}
+.qv-backdrop.open{display:flex;opacity:1}
+.qv-dialog{background:var(--white);border:1px solid rgba(0,0,0,.08);border-radius:22px;max-width:860px;width:100%;max-height:90dvh;overflow:hidden;box-shadow:0 32px 80px rgba(0,0,0,.28),0 4px 16px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1.15fr;position:relative;transform:translateY(18px) scale(.96);opacity:0;transition:transform .28s cubic-bezier(.16,1,.3,1),opacity .24s ease}
+.qv-backdrop.open .qv-dialog{transform:translateY(0) scale(1);opacity:1}
+.qv-close{position:absolute;top:14px;right:14px;z-index:5;width:38px;height:38px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.94);color:var(--black);font-size:1.3rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .18s,transform .18s}
+.qv-close:hover{background:var(--black);color:var(--white);transform:rotate(90deg)}
+.qv-media{background:linear-gradient(145deg,#fafafa 0%,#f0f1f3 100%);display:flex;align-items:center;justify-content:center;padding:34px;position:relative;min-height:320px}
+.qv-media img{max-width:100%;max-height:340px;object-fit:contain;filter:drop-shadow(0 16px 32px rgba(0,0,0,.1));transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.qv-media:hover img{transform:scale(1.04)}
+.qv-body{padding:34px 32px 30px;display:flex;flex-direction:column;overflow-y:auto;max-height:90dvh}
+.qv-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;padding-right:36px}
+.qv-chip{font-size:.66rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--grey-100);color:var(--grey-600)}
+.qv-chip.in{background:#eef9f2;color:#146c37}
+.qv-title{font-family:var(--font-display);font-size:clamp(1.25rem,2.2vw,1.65rem);font-weight:500;line-height:1.22;color:var(--black);margin-bottom:14px}
+.qv-desc{font-size:.9rem;line-height:1.68;color:var(--grey-600);margin-bottom:18px}
+.qv-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.qv-trust span{background:var(--grey-100);border:1px solid var(--border);border-radius:10px;padding:9px 8px;text-align:center;font-size:.7rem;font-weight:500;color:var(--black);line-height:1.3}
+.qv-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.qv-actions .btn-quote,.qv-actions .btn-email{min-height:46px;font-size:.76rem;font-weight:600;cursor:pointer}
+.qv-guide-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;padding:10px 16px;border-radius:999px;border:1px dashed rgba(0,0,0,.22);font-size:.76rem;font-weight:500;color:var(--black);transition:all .2s;text-decoration:none}
+.qv-guide-link:hover{border-style:solid;border-color:var(--black);background:var(--grey-100)}
+.qv-guide-link[hidden]{display:none}
+@media(max-width:740px){
+  .qv-backdrop{padding:10px;align-items:flex-end}
+  .qv-dialog{grid-template-columns:1fr;border-radius:20px 20px 14px 14px;max-height:92dvh}
+  .qv-media{min-height:190px;max-height:230px;padding:20px}
+  .qv-media img{max-height:175px}
+  .qv-body{padding:20px 18px 22px;max-height:calc(92dvh - 210px)}
+  .qv-trust{grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}
+  .qv-trust span{font-size:.64rem;padding:7px 4px}
+  .qv-actions{grid-template-columns:1fr}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://products.aouragrp.com/"}, {"@type": "ListItem", "position": 2, "name": "Copy Paper — A4, A3 & A5", "item": "https://products.aouragrp.com/products/copy-paper.html"}]}, {"@type": "ItemList", "name": "Copy Paper — A4, A3 & A5", "numberOfItems": 14, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Thing", "name": "Double A Premium A3 80 GSM (1 Ream)", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B00OB6SJ5W.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Thing", "name": "Double A A3 Paper – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/DBL-A4-B5.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Thing", "name": "Double A A4 Paper – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/DBL-A4-B5-O.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Thing", "name": "HP Everyday A4 Printer Paper 75gsm – 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/HP-A4-5BX.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Thing", "name": "HP Everyday A4 Paper 75gsm – 1 Ream", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/HP-A4-5BX.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Thing", "name": "HP Everyday A4 Paper 75gsm – 5 Ream Carton", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B002VPD1AI.jpg"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Thing", "name": "HP Everyday A4 Paper 75gsm – 1 Ream (Variant)", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B00SPBH1A8.jpg"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Thing", "name": "ISOPACK A5 Copy Paper 80 GSM – 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HRPJW86H.jpg"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Thing", "name": "ISOPACK A5 Copy Paper 80 GSM – 10 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HRPWHY1Z.jpg"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Thing", "name": "ISOPACK A5 Copy Paper 80 GSM – 20 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HRPML8JJ.jpg"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Thing", "name": "JK Copier A3 Paper – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/JK-A3-B5.jpg"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Thing", "name": "JK Copier A4 80 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0CXXXSXPL.jpg"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Thing", "name": "OMNIA A3 Copy Paper 80 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HBQ811HR.jpg"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Thing", "name": "MARAM Red A4 Copy Paper 80 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0FJRRQRNX.jpg"}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which copy paper brands do you supply in Dubai & UAE?", "acceptedAnswer": {"@type": "Answer", "text": "We supply Double A (A4 & A3 80 GSM), HP Everyday (75 GSM), JK Copier (A4 & A3), OMNIA A3, ISOPACK A5, and MARAM Red A4 copy paper."}}, {"@type": "Question", "name": "Do you offer 5-ream, 10-ream, and bulk carton wholesale pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we supply both 5-ream boxes and bulk corporate pallets. Email customer@aouragrp.com for volume quotes."}}, {"@type": "Question", "name": "How fast is delivery for copy paper in Dubai and Sharjah?", "acceptedAnswer": {"@type": "Answer", "text": "Orders are dispatched from our Dubai (Deira) and Sharjah (Sajjah Industrial) warehouses for fast UAE-wide delivery."}}]}]}</script>
 <meta content="AE-DU" name="geo.region"/>
@@ -233,7 +270,7 @@
 <button id="stockBtn" class="cat-filter" type="button">In Stock Only</button>
 </div>
 <div class="sku-grid" id="grid">
-<article class="sku-card" data-stock="0" data-search="double a premium a3 80 gsm (1 ream) dbl-a3-1r b00ob6sj5w">
+<article class="sku-card" data-stock="0" data-search="double a premium a3 80 gsm (1 ream) dbl-a3-1r b00ob6sj5w"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="double-a-a3-paper-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B00OB6SJ5W.jpg" alt="Double A Premium A3 80 GSM (1 Ream)" loading="lazy" decoding="async"/ width="600" height="600"></a></div>
   <div class="sku-meta"><span class="sku-code">DBL-A3-1R</span><span class="sku-badge req">On Request</span></div>
   <h2><a href="double-a-a3-paper-uae.html" style="color:inherit;text-decoration:none;">Double A Premium A3 80 GSM (1 Ream)</a></h2>
@@ -241,7 +278,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B00OB6SJ5W" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Double A Premium A3 80 GSM (1 Ream)" data-sku="DBL-A3-1R">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="double a a3 paper – box of 5 reams dbl-a4-b5 b0fp9sfyzv">
+</article><article class="sku-card" data-desc="Upgrade your printing experience with Double A A3 Copy Paper, the trusted choice for professionals, schools, and home offices. Known worldwide for its superior smoothness and brightness, this high-quality 80 GSM paper ensures sharp text, vibrant colors, and a flawless printing finish every time. Whether you’re printing important business…" data-stock="0" data-search="double a a3 paper – box of 5 reams dbl-a4-b5 b0fp9sfyzv"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="double-a-a3-paper-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/DBL-A4-B5.jpg" alt="Double A A3 Paper – Box of 5 Reams" loading="lazy" decoding="async"/ width="600" height="600"></a></div>
   <div class="sku-meta"><span class="sku-code">DBL-A4-B5</span><span class="sku-badge req">On Request</span></div>
   <h2><a href="double-a-a3-paper-uae.html" style="color:inherit;text-decoration:none;">Double A A3 Paper – Box of 5 Reams</a></h2>
@@ -249,7 +286,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FP9SFYZV" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Double A A3 Paper – Box of 5 Reams" data-sku="DBL-A4-B5">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="double a a4 paper – box of 5 reams dbl-a4-b5-o b0frjtc6g9">
+</article><article class="sku-card" data-desc="Upgrade your printing experience with Double A A4 Copy Paper, the trusted choice for professionals, schools, and home offices. Known worldwide for its superior smoothness and brightness, this high-quality 80 GSM paper ensures sharp text, vibrant colors, and a flawless printing finish every time. Whether you’re printing important business…" data-stock="1" data-search="double a a4 paper – box of 5 reams dbl-a4-b5-o b0frjtc6g9"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="double-a-a4-paper-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/DBL-A4-B5-O.jpg" alt="Double A A4 Paper – Box of 5 Reams" loading="lazy" decoding="async"/ width="600" height="600"></a></div>
   <div class="sku-meta"><span class="sku-code">DBL-A4-B5-O</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="double-a-a4-paper-uae.html" style="color:inherit;text-decoration:none;">Double A A4 Paper – Box of 5 Reams</a></h2>
@@ -257,7 +294,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FRJTC6G9" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Double A A4 Paper – Box of 5 Reams" data-sku="DBL-A4-B5-O">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="hp everyday a4 printer paper 75gsm – 5 reams hp-a4-5bx b0frrdmrfz">
+</article><article class="sku-card" data-desc="Engineered for everyday excellence, HP Everyday A4 Printer Paper is the reliable choice for smooth printing at home, school, and office environments. Backed by HP’s trusted expertise in print technology, this paper delivers consistent performance, sharp text, and clean results across printers, copiers, and fax machines. Crafted to…" data-stock="1" data-search="hp everyday a4 printer paper 75gsm – 5 reams hp-a4-5bx b0frrdmrfz"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/HP-A4-5BX.jpg" alt="HP Everyday A4 Printer Paper 75gsm – 5 Reams" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">HP-A4-5BX</span><span class="sku-badge in">In Stock</span></div>
   <h2>HP Everyday A4 Printer Paper 75gsm – 5 Reams</h2>
@@ -265,7 +302,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FRRDMRFZ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="HP Everyday A4 Printer Paper 75gsm – 5 Reams" data-sku="HP-A4-5BX">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="hp everyday a4 paper 75gsm – 1 ream hp-a4-75gsm-1rm b0spbh1a8">
+</article><article class="sku-card" data-stock="1" data-search="hp everyday a4 paper 75gsm – 1 ream hp-a4-75gsm-1rm b0spbh1a8"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/HP-A4-5BX.jpg" alt="HP Everyday A4 Paper 75gsm – 1 Ream" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">HP-A4-75GSM-1RM</span><span class="sku-badge in">In Stock</span></div>
   <h2>HP Everyday A4 Paper 75gsm – 1 Ream</h2>
@@ -273,7 +310,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0SPBH1A8" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="HP Everyday A4 Paper 75gsm – 1 Ream" data-sku="HP-A4-75GSM-1RM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="hp everyday a4 paper 75gsm – 5 ream carton hp-a4-75gsm-5r b002vpd1ai">
+</article><article class="sku-card" data-stock="0" data-search="hp everyday a4 paper 75gsm – 5 ream carton hp-a4-75gsm-5r b002vpd1ai"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B002VPD1AI.jpg" alt="HP Everyday A4 Paper 75gsm – 5 Ream Carton" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">HP-A4-75GSM-5R</span><span class="sku-badge req">On Request</span></div>
   <h2>HP Everyday A4 Paper 75gsm – 5 Ream Carton</h2>
@@ -281,7 +318,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B002VPD1AI" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="HP Everyday A4 Paper 75gsm – 5 Ream Carton" data-sku="HP-A4-75GSM-5R">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="hp everyday a4 paper 75gsm – 1 ream (variant) hp-a4-75gsm-5ra b00spbh1a8">
+</article><article class="sku-card" data-stock="0" data-search="hp everyday a4 paper 75gsm – 1 ream (variant) hp-a4-75gsm-5ra b00spbh1a8"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B00SPBH1A8.jpg" alt="HP Everyday A4 Paper 75gsm – 1 Ream (Variant)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">HP-A4-75GSM-5RA</span><span class="sku-badge req">On Request</span></div>
   <h2>HP Everyday A4 Paper 75gsm – 1 Ream (Variant)</h2>
@@ -289,7 +326,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B00SPBH1A8" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="HP Everyday A4 Paper 75gsm – 1 Ream (Variant)" data-sku="HP-A4-75GSM-5RA">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="isopack a5 copy paper 80 gsm – 5 reams iso-a5-5rm b0hrpjw86h">
+</article><article class="sku-card" data-desc="Upgrade your office and clinic operations with ISOPACK A5 80 GSM Multipurpose Copy Paper. Precision-cut to 148 x 210 mm, this premium bright white paper delivers reliable, jam-free high-speed performance across laser printers, inkjet copiers, and fax machines. Pack contains 5 reams (2,500 total sheets)." data-stock="1" data-search="isopack a5 copy paper 80 gsm – 5 reams iso-a5-5rm b0hrpjw86h"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0HRPJW86H.jpg" alt="ISOPACK A5 Copy Paper 80 GSM – 5 Reams" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">ISO-A5-5RM</span><span class="sku-badge in">In Stock</span></div>
   <h2>ISOPACK A5 Copy Paper 80 GSM – 5 Reams</h2>
@@ -297,7 +334,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HRPJW86H" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="ISOPACK A5 Copy Paper 80 GSM – 5 Reams" data-sku="ISO-A5-5RM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="isopack a5 copy paper 80 gsm – 10 reams iso-a5-10rm b0hrpwhy1z">
+</article><article class="sku-card" data-desc="Upgrade your office and clinic operations with ISOPACK A5 80 GSM Multipurpose Copy Paper. Precision-cut to 148 x 210 mm, this premium bright white paper delivers reliable, jam-free high-speed performance across laser printers, inkjet copiers, and fax machines. Pack contains 10 reams (5,000 total sheets)." data-stock="1" data-search="isopack a5 copy paper 80 gsm – 10 reams iso-a5-10rm b0hrpwhy1z"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0HRPWHY1Z.jpg" alt="ISOPACK A5 Copy Paper 80 GSM – 10 Reams" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">ISO-A5-10RM</span><span class="sku-badge in">In Stock</span></div>
   <h2>ISOPACK A5 Copy Paper 80 GSM – 10 Reams</h2>
@@ -305,7 +342,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HRPWHY1Z" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="ISOPACK A5 Copy Paper 80 GSM – 10 Reams" data-sku="ISO-A5-10RM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="isopack a5 copy paper 80 gsm – 20 reams iso-a5-20rm b0hrpml8jj">
+</article><article class="sku-card" data-desc="Upgrade your office and clinic operations with ISOPACK A5 80 GSM Multipurpose Copy Paper. Precision-cut to 148 x 210 mm, this premium bright white paper delivers reliable, jam-free high-speed performance across laser printers, inkjet copiers, and fax machines. Pack contains 20 reams (10,000 total sheets)." data-stock="1" data-search="isopack a5 copy paper 80 gsm – 20 reams iso-a5-20rm b0hrpml8jj"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0HRPML8JJ.jpg" alt="ISOPACK A5 Copy Paper 80 GSM – 20 Reams" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">ISO-A5-20RM</span><span class="sku-badge in">In Stock</span></div>
   <h2>ISOPACK A5 Copy Paper 80 GSM – 20 Reams</h2>
@@ -313,7 +350,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HRPML8JJ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="ISOPACK A5 Copy Paper 80 GSM – 20 Reams" data-sku="ISO-A5-20RM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="jk copier a3 paper – box of 5 reams jk-a3-b5 b0fp9w6jxg">
+</article><article class="sku-card" data-desc="Upgrade your printing experience with Double A A3 Copy Paper, the trusted choice for professionals, schools, and home offices. Known worldwide for its superior smoothness and brightness, this high-quality 80 GSM paper ensures sharp text, vibrant colors, and a flawless printing finish every time. Whether you’re printing important business…" data-stock="0" data-search="jk copier a3 paper – box of 5 reams jk-a3-b5 b0fp9w6jxg"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="jk-copier-paper-a3-a4-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/JK-A3-B5.jpg" alt="JK Copier A3 Paper – Box of 5 Reams" loading="lazy" decoding="async"/ width="600" height="600"></a></div>
   <div class="sku-meta"><span class="sku-code">JK-A3-B5</span><span class="sku-badge req">On Request</span></div>
   <h2><a href="jk-copier-paper-a3-a4-uae.html" style="color:inherit;text-decoration:none;">JK Copier A3 Paper – Box of 5 Reams</a></h2>
@@ -321,7 +358,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FP9W6JXG" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="JK Copier A3 Paper – Box of 5 Reams" data-sku="JK-A3-B5">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="jk copier a4 80 gsm – box of 5 reams jk-a4-5rms b0cxxxsxpl">
+</article><article class="sku-card" data-stock="1" data-search="jk copier a4 80 gsm – box of 5 reams jk-a4-5rms b0cxxxsxpl"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="jk-copier-paper-a3-a4-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0CXXXSXPL.jpg" alt="JK Copier A4 80 GSM – Box of 5 Reams" loading="lazy" decoding="async"/ width="600" height="600"></a></div>
   <div class="sku-meta"><span class="sku-code">JK-A4-5RMS</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="jk-copier-paper-a3-a4-uae.html" style="color:inherit;text-decoration:none;">JK Copier A4 80 GSM – Box of 5 Reams</a></h2>
@@ -329,7 +366,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0CXXXSXPL" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="JK Copier A4 80 GSM – Box of 5 Reams" data-sku="JK-A4-5RMS">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="omnia a3 copy paper 80 gsm – box of 5 reams omn-a3-b5 b0hbq811hr">
+</article><article class="sku-card" data-desc="Upgrade your printing experience with Double A A3 Copy Paper, the trusted choice for professionals, schools, and home offices. Known worldwide for its superior smoothness and brightness, this high-quality 80 GSM paper ensures sharp text, vibrant colors, and a flawless printing finish every time. Whether you’re printing important business…" data-stock="1" data-search="omnia a3 copy paper 80 gsm – box of 5 reams omn-a3-b5 b0hbq811hr"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="omnia-copy-paper-a3-a4-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0HBQ811HR.jpg" alt="OMNIA A3 Copy Paper 80 GSM – Box of 5 Reams" loading="lazy" decoding="async"/ width="600" height="600"></a></div>
   <div class="sku-meta"><span class="sku-code">OMN-A3-B5</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="omnia-copy-paper-a3-a4-uae.html" style="color:inherit;text-decoration:none;">OMNIA A3 Copy Paper 80 GSM – Box of 5 Reams</a></h2>
@@ -337,7 +374,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HBQ811HR" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="OMNIA A3 Copy Paper 80 GSM – Box of 5 Reams" data-sku="OMN-A3-B5">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="maram red a4 copy paper 80 gsm – box of 5 reams prj-a4-5bx b0fjrrqrnx">
+</article><article class="sku-card" data-desc="Engineered for excellence, PROJECTA A4 Copy Paper is the ideal choice for high-performance printing in professional and personal environments. Manufactured in Russia by the renowned JSC Syktyvkarskiy LPK using advanced European technology, this paper guarantees consistent quality, eco-conscious production, and flawless results. Crafted…" data-stock="1" data-search="maram red a4 copy paper 80 gsm – box of 5 reams prj-a4-5bx b0fjrrqrnx"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0FJRRQRNX.jpg" alt="MARAM Red A4 Copy Paper 80 GSM – Box of 5 Reams" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">PRJ-A4-5BX</span><span class="sku-badge in">In Stock</span></div>
   <h2>MARAM Red A4 Copy Paper 80 GSM – Box of 5 Reams</h2>
@@ -346,7 +383,7 @@
     <button type="button" class="btn-email enq-trigger" data-title="MARAM Red A4 Copy Paper 80 GSM – Box of 5 Reams" data-sku="PRJ-A4-5BX">Enquire Now</button>
   </div>
 </article>
-<article class="sku-card" data-stock="1" data-search="double a a4 80 gsm copy paper – 1 ream dbl-a4-1r b000ozey3a">
+<article class="sku-card" data-stock="1" data-search="double a a4 80 gsm copy paper – 1 ream dbl-a4-1r b000ozey3a"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="double-a-a4-paper-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B000OZEY3A.jpg" alt="Double A A4 80 GSM Copy Paper – 1 Ream" width="600" height="600" loading="lazy" decoding="async"/></a></div>
   <div class="sku-meta"><span class="sku-code">DBL-A4-1R</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="double-a-a4-paper-uae.html" style="color:inherit;text-decoration:none;">Double A A4 80 GSM Copy Paper – 1 Ream</a></h2>
@@ -354,7 +391,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B000OZEY3A" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Double A A4 80 GSM Copy Paper – 1 Ream" data-sku="DBL-A4-1R">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="double a a5 80 gsm copy paper – 1 ream dbl-a5-1r b077g7n6vn">
+</article><article class="sku-card" data-stock="1" data-search="double a a5 80 gsm copy paper – 1 ream dbl-a5-1r b077g7n6vn"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B077G7N6VN.jpg" alt="Double A A5 80 GSM Copy Paper – 1 Ream" width="600" height="600" loading="lazy" decoding="async"/></div>
   <div class="sku-meta"><span class="sku-code">DBL-A5-1R</span><span class="sku-badge in">In Stock</span></div>
   <h2>Double A A5 80 GSM Copy Paper – 1 Ream</h2>
@@ -362,7 +399,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B077G7N6VN" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Double A A5 80 GSM Copy Paper – 1 Ream" data-sku="DBL-A5-1R">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="double a a5 80 gsm copy paper – box of 10 reams dbl-a5-b10 b0fqcb58js">
+</article><article class="sku-card" data-desc="Upgrade your printing experience with Double A A3 Copy Paper, the trusted choice for professionals, schools, and home offices. Known worldwide for its superior smoothness and brightness, this high-quality 80 GSM paper ensures sharp text, vibrant colors, and a flawless printing finish every time. Whether you’re printing important business…" data-stock="1" data-search="double a a5 80 gsm copy paper – box of 10 reams dbl-a5-b10 b0fqcb58js"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0FQCB58JS.jpg" alt="Double A A5 80 GSM Copy Paper – Box of 10 Reams" width="600" height="600" loading="lazy" decoding="async"/></div>
   <div class="sku-meta"><span class="sku-code">DBL-A5-B10</span><span class="sku-badge in">In Stock</span></div>
   <h2>Double A A5 80 GSM Copy Paper – Box of 10 Reams</h2>
@@ -370,7 +407,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FQCB58JS" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Double A A5 80 GSM Copy Paper – Box of 10 Reams" data-sku="DBL-A5-B10">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="jk copier a4 80 gsm paper – 1 ream jk-a4-1r b00mvv81mk">
+</article><article class="sku-card" data-stock="1" data-search="jk copier a4 80 gsm paper – 1 ream jk-a4-1r b00mvv81mk"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="jk-copier-paper-a3-a4-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B00MVV81MK.jpg" alt="JK Copier A4 80 GSM Paper – 1 Ream" width="600" height="600" loading="lazy" decoding="async"/></a></div>
   <div class="sku-meta"><span class="sku-code">JK-A4-1R</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="jk-copier-paper-a3-a4-uae.html" style="color:inherit;text-decoration:none;">JK Copier A4 80 GSM Paper – 1 Ream</a></h2>
@@ -378,7 +415,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B00MVV81MK" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="JK Copier A4 80 GSM Paper – 1 Ream" data-sku="JK-A4-1R">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="omnia a3 80 gsm copy paper – 1 ream omn-a3-1r b0ht6pl7jg">
+</article><article class="sku-card" data-desc="A3 Multipurpose Copy Paper (1 Ream / 500 Sheets, 80 GSM) delivers reliable, jam-free performance for laser printers, inkjet printers, and high-speed copiers. Measuring 297 x 420 mm with an ultra-smooth bright white finish, it produces crisp text, clean lines, and sharp graphics for everyday office documents, CAD drawings, charts, and…" data-stock="1" data-search="omnia a3 80 gsm copy paper – 1 ream omn-a3-1r b0ht6pl7jg"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="omnia-copy-paper-a3-a4-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0HT6PL7JG.jpg" alt="OMNIA A3 80 GSM Copy Paper – 1 Ream" width="600" height="600" loading="lazy" decoding="async"/></a></div>
   <div class="sku-meta"><span class="sku-code">OMN-A3-1R</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="omnia-copy-paper-a3-a4-uae.html" style="color:inherit;text-decoration:none;">OMNIA A3 80 GSM Copy Paper – 1 Ream</a></h2>
@@ -540,6 +577,116 @@
   });
   enqClose.addEventListener('click',function(){enqModal.classList.remove('open');});document.addEventListener('keydown',function(e){if(e.key==='Escape'){enqModal.classList.remove('open');if(drawer)drawer.classList.remove('open');}});
   enqModal.addEventListener('click',function(e){if(e.target===enqModal)enqModal.classList.remove('open');});
+})();
+</script>
+
+<div class="qv-backdrop" id="qvModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" aria-hidden="true">
+  <div class="qv-dialog">
+    <button type="button" class="qv-close" id="qvClose" aria-label="Close product details">&times;</button>
+    <div class="qv-media"><img id="qvImg" src="" alt="" loading="lazy" decoding="async"/></div>
+    <div class="qv-body">
+      <div class="qv-meta">
+        <span class="qv-chip" id="qvStock"></span>
+        <span class="qv-chip" id="qvSku"></span>
+        <span class="qv-chip" id="qvAsin"></span>
+      </div>
+      <h3 class="qv-title" id="qvTitle"></h3>
+      <p class="qv-desc" id="qvDesc"></p>
+      <div class="qv-trust">
+        <span>Dubai &amp; Sharjah Stock</span>
+        <span>UAE-Wide Delivery</span>
+        <span>B2B VAT Invoice</span>
+      </div>
+      <div class="qv-actions">
+        <a class="btn-quote" id="qvAmazon" href="#" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        <button type="button" class="btn-email" id="qvEnquire">Enquire Now</button>
+      </div>
+      <a class="qv-guide-link" id="qvGuide" href="#" hidden>View Full Specs &amp; Guide &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script id="qvScript">
+(function(){
+  var qv=document.getElementById('qvModal');
+  if(!qv)return;
+  var qvClose=document.getElementById('qvClose');
+  var qvImg=document.getElementById('qvImg');
+  var qvStock=document.getElementById('qvStock');
+  var qvSku=document.getElementById('qvSku');
+  var qvAsin=document.getElementById('qvAsin');
+  var qvTitle=document.getElementById('qvTitle');
+  var qvDesc=document.getElementById('qvDesc');
+  var qvAmazon=document.getElementById('qvAmazon');
+  var qvEnquire=document.getElementById('qvEnquire');
+  var qvGuide=document.getElementById('qvGuide');
+  var activeCard=null;
+
+  function openQV(card){
+    activeCard=card;
+    var img=card.querySelector('.sp-img-wrap img');
+    var h2=card.querySelector('h2');
+    var skuEl=card.querySelector('.sku-code');
+    var badge=card.querySelector('.sku-badge');
+    var amz=card.querySelector('.sku-actions a.btn-quote');
+    var enqBtn=card.querySelector('.sku-actions button.enq-trigger');
+    var guideA=card.querySelector('.sp-img-wrap a, h2 a');
+
+    var title=(enqBtn&&enqBtn.dataset.title)||(h2?h2.textContent.trim():'');
+    var sku=(enqBtn&&enqBtn.dataset.sku)||(skuEl?skuEl.textContent.trim():'');
+    var amzHref=amz?amz.getAttribute('href'):'';
+    var asinMatch=amzHref.match(/\/dp\/([A-Z0-9]{10})/);
+    var asin=asinMatch?asinMatch[1]:'';
+    var desc=card.dataset.desc||'Genuine UAE-stocked product available for single-unit orders on Amazon.ae or wholesale B2B quotes delivered across Dubai, Sharjah, and all Emirates.';
+
+    if(img){qvImg.setAttribute('src',img.getAttribute('src')||'');qvImg.setAttribute('alt',title);}
+    qvTitle.textContent=title;
+    qvDesc.textContent=desc;
+
+    var inStock=badge&&badge.classList.contains('in');
+    qvStock.textContent=badge?badge.textContent.trim():(card.dataset.stock==='1'?'In Stock':'On Request');
+    qvStock.className='qv-chip'+(inStock?' in':'');
+    qvSku.textContent=sku?'SKU: '+sku:'';
+    qvSku.hidden=!sku;
+    qvAsin.textContent=asin?'ASIN: '+asin:'';
+    qvAsin.hidden=!asin;
+
+    if(amzHref){qvAmazon.setAttribute('href',amzHref);qvAmazon.hidden=false;}else{qvAmazon.hidden=true;}
+
+    if(guideA){qvGuide.setAttribute('href',guideA.getAttribute('href'));qvGuide.hidden=false;}
+    else{qvGuide.hidden=true;}
+
+    qv.classList.add('open');
+    qv.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+
+  function closeQV(){
+    qv.classList.remove('open');
+    qv.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+
+  document.addEventListener('click',function(e){
+    var card=e.target.closest('.sku-card');
+    if(!card)return;
+    // Let direct Buy on Amazon / Enquire Now buttons behave normally
+    if(e.target.closest('.sku-actions'))return;
+    // Intercept image/title clicks to open fancy Quick View modal
+    if(e.target.closest('a'))e.preventDefault();
+    openQV(card);
+  });
+
+  qvEnquire.addEventListener('click',function(){
+    if(!activeCard)return;
+    var btn=activeCard.querySelector('.enq-trigger');
+    closeQV();
+    if(btn)btn.click();
+  });
+
+  qvClose.addEventListener('click',closeQV);
+  qv.addEventListener('click',function(e){if(e.target===qv)closeQV();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&qv.classList.contains('open'))closeQV();});
 })();
 </script>
 </body>

@@ -172,6 +172,43 @@
   #location .reveal[style*="min-height: 350px"]{min-height:220px !important}
   section#insights{padding:44px 14px !important}
 }
+
+/* Fancy Product Quick View Modal */
+.sku-card{cursor:pointer}
+.sku-card .qv-hint{position:absolute;top:14px;right:14px;z-index:2;background:rgba(255,255,255,.92);border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.62rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--black);opacity:0;transform:translateY(-4px);transition:opacity .22s ease,transform .22s ease;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+@media(hover:hover){.sku-card:hover .qv-hint{opacity:1;transform:translateY(0)}}
+.qv-backdrop{position:fixed;inset:0;background:rgba(10,10,10,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:2100;display:none;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .24s ease}
+.qv-backdrop.open{display:flex;opacity:1}
+.qv-dialog{background:var(--white);border:1px solid rgba(0,0,0,.08);border-radius:22px;max-width:860px;width:100%;max-height:90dvh;overflow:hidden;box-shadow:0 32px 80px rgba(0,0,0,.28),0 4px 16px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1.15fr;position:relative;transform:translateY(18px) scale(.96);opacity:0;transition:transform .28s cubic-bezier(.16,1,.3,1),opacity .24s ease}
+.qv-backdrop.open .qv-dialog{transform:translateY(0) scale(1);opacity:1}
+.qv-close{position:absolute;top:14px;right:14px;z-index:5;width:38px;height:38px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.94);color:var(--black);font-size:1.3rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .18s,transform .18s}
+.qv-close:hover{background:var(--black);color:var(--white);transform:rotate(90deg)}
+.qv-media{background:linear-gradient(145deg,#fafafa 0%,#f0f1f3 100%);display:flex;align-items:center;justify-content:center;padding:34px;position:relative;min-height:320px}
+.qv-media img{max-width:100%;max-height:340px;object-fit:contain;filter:drop-shadow(0 16px 32px rgba(0,0,0,.1));transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.qv-media:hover img{transform:scale(1.04)}
+.qv-body{padding:34px 32px 30px;display:flex;flex-direction:column;overflow-y:auto;max-height:90dvh}
+.qv-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;padding-right:36px}
+.qv-chip{font-size:.66rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--grey-100);color:var(--grey-600)}
+.qv-chip.in{background:#eef9f2;color:#146c37}
+.qv-title{font-family:var(--font-display);font-size:clamp(1.25rem,2.2vw,1.65rem);font-weight:500;line-height:1.22;color:var(--black);margin-bottom:14px}
+.qv-desc{font-size:.9rem;line-height:1.68;color:var(--grey-600);margin-bottom:18px}
+.qv-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.qv-trust span{background:var(--grey-100);border:1px solid var(--border);border-radius:10px;padding:9px 8px;text-align:center;font-size:.7rem;font-weight:500;color:var(--black);line-height:1.3}
+.qv-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.qv-actions .btn-quote,.qv-actions .btn-email{min-height:46px;font-size:.76rem;font-weight:600;cursor:pointer}
+.qv-guide-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;padding:10px 16px;border-radius:999px;border:1px dashed rgba(0,0,0,.22);font-size:.76rem;font-weight:500;color:var(--black);transition:all .2s;text-decoration:none}
+.qv-guide-link:hover{border-style:solid;border-color:var(--black);background:var(--grey-100)}
+.qv-guide-link[hidden]{display:none}
+@media(max-width:740px){
+  .qv-backdrop{padding:10px;align-items:flex-end}
+  .qv-dialog{grid-template-columns:1fr;border-radius:20px 20px 14px 14px;max-height:92dvh}
+  .qv-media{min-height:190px;max-height:230px;padding:20px}
+  .qv-media img{max-height:175px}
+  .qv-body{padding:20px 18px 22px;max-height:calc(92dvh - 210px)}
+  .qv-trust{grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}
+  .qv-trust span{font-size:.64rem;padding:7px 4px}
+  .qv-actions{grid-template-columns:1fr}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://products.aouragrp.com/"}, {"@type": "ListItem", "position": 2, "name": "All Products", "item": "https://products.aouragrp.com/products.html"}]}, {"@type": "ItemList", "name": "All Aoura Products", "numberOfItems": 86, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Thing", "name": "AOURA 20×17×17CM Small Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/20x17x17CM%20%7C%203%20Pcs.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Thing", "name": "AOURA 31×23×25CM Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/B0GZF3JM5H.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Thing", "name": "AOURA 45×45×23CM Heavy Duty Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/B0GZF4XTMG.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Thing", "name": "AOURA 45×45×70CM Tall Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/45x45x70%20%7C%203%20Pcs.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Thing", "name": "AOURA 53×40×13CM White Carton Boxes (XXL)", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/B0H72XF3KD.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Thing", "name": "AOURA 53×53×53CM Heavy Duty Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/53x53x53CM%20%7C%203%20Pcs.jpg"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Thing", "name": "AOURA 55×55×70CM Extra Large Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/55x55x70CM%20%7C%203%20Pcs.jpg"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Thing", "name": "AOURA 45×45×45CM Heavy Duty Carton Boxes – Pack of 10", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/DBX-002.jpg"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Thing", "name": "AOURA 60×50×40CM Heavy Duty Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/B0GSNYRPD7.jpg"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Thing", "name": "AOURA 45×30×20CM Heavy Duty Carton Boxes – Pack of 5", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/DBX-1185.jpg"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Thing", "name": "AOURA 40×34×33CM Heavy Duty Carton Boxes – Pack of 5", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/DBX-366.jpg"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Thing", "name": "AOURA 58×58×78CM Heavy Duty Carton Boxes – Pack of 5", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/DBX-995.jpg"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Thing", "name": "AOURA 65×40×35CM Heavy Duty Carton Boxes – Pack of 4", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/I2-TO47-UAG6.jpg"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 27×40cm – Pack of 50 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/2C-06P3-V2M9.jpg"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 27×40cm – Pack of 50 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0GV1GMV3V.jpg"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 15×21cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6V9FWJ4.jpg"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 15×21cm – Pack of 100 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6V69JP6.jpg"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 18×26cm – Pack of 100 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6T2T67S.jpg"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 18×26cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6V6M1C7.jpg"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 18×26cm – Pack of 100 (White)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6T69TKF.jpg"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 27×36cm – Pack of 50 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6T3Z4FP.jpg"}}, {"@type": "ListItem", "position": 22, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 27×36cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6V3TPV2.jpg"}}, {"@type": "ListItem", "position": 23, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 35×46cm – Pack of 100 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6SYF3NF.jpg"}}, {"@type": "ListItem", "position": 24, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 35×47cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6V3TPV2.jpg"}}, {"@type": "ListItem", "position": 25, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 10.5×18.5cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0HC3QRT77.jpg"}}, {"@type": "ListItem", "position": 26, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 28×43cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0HC3MLC21.jpg"}}, {"@type": "ListItem", "position": 27, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 20×25cm – Pack of 50 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/DBX-1119.jpg"}}, {"@type": "ListItem", "position": 28, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 20×25cm – Pack of 50 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0GTX87865.jpg"}}, {"@type": "ListItem", "position": 29, "item": {"@type": "Thing", "name": "Masking Tape – 72 Rolls (48mm x 10 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DS1DPTFX.jpg"}}, {"@type": "ListItem", "position": 30, "item": {"@type": "Thing", "name": "Clear Packing Tape – 36 Rolls (48mm x 100 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B8-4PXK-XUXS.jpg"}}, {"@type": "ListItem", "position": 31, "item": {"@type": "Thing", "name": "AOURA Clear Packing Tape – 36 Rolls (48mm × 100 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DRFR4KDJ.jpg"}}, {"@type": "ListItem", "position": 32, "item": {"@type": "Thing", "name": "Clear Packing Tape – 36 Rolls (48mm x 50 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/HT-2OIP-TZ1X.jpg"}}, {"@type": "ListItem", "position": 33, "item": {"@type": "Thing", "name": "Clear Packing Tape – 12 Rolls (48mm x 50 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/HT-2OIP-TZ1X.jpg"}}, {"@type": "ListItem", "position": 34, "item": {"@type": "Thing", "name": "AOURA Clear Packing Tape – 36 Rolls (48mm × 50 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DRFQW1BT.jpg"}}, {"@type": "ListItem", "position": 35, "item": {"@type": "Thing", "name": "AOURA Clear Packing Tape – 6 Rolls (48mm × 100 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DR63R982.jpg"}}, {"@type": "ListItem", "position": 36, "item": {"@type": "Thing", "name": "AOURA Clear Packing Tape – 6 Rolls (48mm × 50 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DR5V43P9.jpg"}}, {"@type": "ListItem", "position": 37, "item": {"@type": "Thing", "name": "Clear Packing Tape – 6 Rolls (48mm x 100 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/LF-K6OW-100YD.jpg"}}, {"@type": "ListItem", "position": 38, "item": {"@type": "Thing", "name": "Clear Packing Tape – 6 Rolls (48mm x 50 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DR5V43P9.jpg"}}, {"@type": "ListItem", "position": 39, "item": {"@type": "Thing", "name": "AOURA Masking Tape – 24 Rolls (48mm x 10 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DS1B6JNS.jpg"}}, {"@type": "ListItem", "position": 40, "item": {"@type": "Thing", "name": "Masking Tape – 24 Rolls (48mm x 25 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0FDL2Q4C7.jpg"}}, {"@type": "ListItem", "position": 41, "item": {"@type": "Thing", "name": "Masking Tape – 48 Rolls (48mm x 25 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0FF7F4DJD.jpg"}}, {"@type": "ListItem", "position": 42, "item": {"@type": "Thing", "name": "Masking Tape – 72 Rolls (48mm x 25 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0FF7SJR17.jpg"}}, {"@type": "ListItem", "position": 43, "item": {"@type": "Thing", "name": "Masking Tape – 48 Rolls (48mm x 10 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0F8D1GWP4.jpg"}}, {"@type": "ListItem", "position": 44, "item": {"@type": "Thing", "name": "DESK ESSENTIALS POF Shrink Film Roll – 16\" x 1070m (19 Micron)", "url": "https://products.aouragrp.com/products/stretch-shrink-film.html", "image": "https://products.aouragrp.com/images/B0F9FMQ1YD.jpg"}}, {"@type": "ListItem", "position": 45, "item": {"@type": "Thing", "name": "DESK ESSENTIALS Shrink Wrap Roll – 18\" x 1070m (19 Micron)", "url": "https://products.aouragrp.com/products/stretch-shrink-film.html", "image": "https://products.aouragrp.com/images/B0F9FK369Z.jpg"}}, {"@type": "ListItem", "position": 46, "item": {"@type": "Thing", "name": "DESK ESSENTIALS POF Shrink Wrap Roll – 14\" x 1070m (19 Micron)", "url": "https://products.aouragrp.com/products/stretch-shrink-film.html", "image": "https://products.aouragrp.com/images/B0F8F26Q79.jpg"}}, {"@type": "ListItem", "position": 47, "item": {"@type": "Thing", "name": "DESK ESSENTIALS Stretch Film – 6 Rolls (1.5 kg)", "url": "https://products.aouragrp.com/products/stretch-shrink-film.html", "image": "https://products.aouragrp.com/images/B0FHBF8374.jpg"}}, {"@type": "ListItem", "position": 48, "item": {"@type": "Thing", "name": "DESK ESSENTIALS Stretch Film – 6 Rolls (1.8 kg)", "url": "https://products.aouragrp.com/products/stretch-shrink-film.html", "image": "https://products.aouragrp.com/images/B0FHBPHXJZ.jpg"}}, {"@type": "ListItem", "position": 49, "item": {"@type": "Thing", "name": "DESK ESSENTIALS Stretch Film – 6 Rolls (2.0 kg)", "url": "https://products.aouragrp.com/products/stretch-shrink-film.html", "image": "https://products.aouragrp.com/images/B0FHBSYDBV.jpg"}}, {"@type": "ListItem", "position": 50, "item": {"@type": "Thing", "name": "DESK ESSENTIALS Stretch Film – 6 Rolls (2.3 kg)", "url": "https://products.aouragrp.com/products/stretch-shrink-film.html", "image": "https://products.aouragrp.com/images/B0FHBPTTTB.jpg"}}, {"@type": "ListItem", "position": 51, "item": {"@type": "Thing", "name": "DESK ESSENTIALS Stretch Film – 6 Rolls (3.0 kg)", "url": "https://products.aouragrp.com/products/stretch-shrink-film.html", "image": "https://products.aouragrp.com/images/B0FHBPNDFQ.jpg"}}, {"@type": "ListItem", "position": 52, "item": {"@type": "Thing", "name": "DESK ESSENTIALS Machine Grade Stretch Film – 13kg Roll", "url": "https://products.aouragrp.com/products/stretch-shrink-film.html", "image": "https://products.aouragrp.com/images/B0FFDP9NZ2.jpg"}}, {"@type": "ListItem", "position": 53, "item": {"@type": "Thing", "name": "DESK ESSENTIALS Honeycomb Packing Paper Roll – 50cm x 50m", "url": "https://products.aouragrp.com/products/stretch-shrink-film.html", "image": "https://products.aouragrp.com/images/GS-HC-50BRWN.jpg"}}, {"@type": "ListItem", "position": 54, "item": {"@type": "Thing", "name": "Double A Premium A3 Paper 80 GSM – 1 Ream", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B00OB6SJ5W.jpg"}}, {"@type": "ListItem", "position": 55, "item": {"@type": "Thing", "name": "Double A A3 Paper – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/DBL-A4-B5.jpg"}}, {"@type": "ListItem", "position": 56, "item": {"@type": "Thing", "name": "Double A A4 Paper – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/DBL-A4-B5-O.jpg"}}, {"@type": "ListItem", "position": 57, "item": {"@type": "Thing", "name": "HP Everyday A4 Paper 75 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/HP-A4-5BX.jpg"}}, {"@type": "ListItem", "position": 58, "item": {"@type": "Thing", "name": "HP Everyday A4 Paper 75 GSM – 1 Ream", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/HP-A4-5BX.jpg"}}, {"@type": "ListItem", "position": 59, "item": {"@type": "Thing", "name": "HP Everyday A4 Paper 75 GSM – 5 Ream Carton", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B002VPD1AI.jpg"}}, {"@type": "ListItem", "position": 60, "item": {"@type": "Thing", "name": "HP Everyday A4 Paper 75 GSM – 1 Ream (Single Pack)", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B00SPBH1A8.jpg"}}, {"@type": "ListItem", "position": 61, "item": {"@type": "Thing", "name": "ISOPACK A5 Copy Paper 80 GSM – 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HRPJW86H.jpg"}}, {"@type": "ListItem", "position": 62, "item": {"@type": "Thing", "name": "ISOPACK A5 Copy Paper 80 GSM – 10 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HRPWHY1Z.jpg"}}, {"@type": "ListItem", "position": 63, "item": {"@type": "Thing", "name": "ISOPACK A5 Copy Paper 80 GSM – 20 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HRPML8JJ.jpg"}}, {"@type": "ListItem", "position": 64, "item": {"@type": "Thing", "name": "JK Copier A3 Paper 80 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/JK-A3-B5.jpg"}}, {"@type": "ListItem", "position": 65, "item": {"@type": "Thing", "name": "JK Copier A4 Paper 80 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0CXXXSXPL.jpg"}}, {"@type": "ListItem", "position": 66, "item": {"@type": "Thing", "name": "OMNIA A3 Copy Paper 80 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0HBQ811HR.jpg"}}, {"@type": "ListItem", "position": 67, "item": {"@type": "Thing", "name": "MARAM Red A4 Copy Paper 80 GSM – Box of 5 Reams", "url": "https://products.aouragrp.com/products/copy-paper.html", "image": "https://products.aouragrp.com/images/B0FJRRQRNX.jpg"}}, {"@type": "ListItem", "position": 68, "item": {"@type": "Thing", "name": "Stanley® STHT10323-800 Snap-Off Knife 18mm", "url": "https://products.aouragrp.com/products/tools-hardware.html", "image": "https://products.aouragrp.com/images/B07J4R74P5.jpg"}}, {"@type": "ListItem", "position": 69, "item": {"@type": "Thing", "name": "Stanley® Torpedo Level 20cm", "url": "https://products.aouragrp.com/products/tools-hardware.html", "image": "https://products.aouragrp.com/images/B0001GRVAA.jpg"}}, {"@type": "ListItem", "position": 70, "item": {"@type": "Thing", "name": "Stanley® 0-11-921 Heavy Duty Knife Blades – Pack of 5", "url": "https://products.aouragrp.com/products/tools-hardware.html", "image": "https://products.aouragrp.com/images/B0001IWDCE.jpg"}}, {"@type": "ListItem", "position": 71, "item": {"@type": "Thing", "name": "Stanley® Measuring Tape 5m", "url": "https://products.aouragrp.com/products/tools-hardware.html", "image": "https://products.aouragrp.com/images/B07BLZ8SHK.jpg"}}, {"@type": "ListItem", "position": 72, "item": {"@type": "Thing", "name": "AOURA 5-Piece Utility Knife Set", "url": "https://products.aouragrp.com/products/tools-hardware.html", "image": "https://products.aouragrp.com/images/B0H2N7XW5P.jpg"}}, {"@type": "ListItem", "position": 73, "item": {"@type": "Thing", "name": "Jumlee HP Heavy Duty Retractable Utility Knife", "url": "https://products.aouragrp.com/products/tools-hardware.html", "image": "https://products.aouragrp.com/images/B0H3QM8M4F.jpg"}}, {"@type": "ListItem", "position": 74, "item": {"@type": "Thing", "name": "DESK ESSENTIALS Screws & Nails Assortment Kit (8 Types)", "url": "https://products.aouragrp.com/products/tools-hardware.html", "image": "https://products.aouragrp.com/images/B0FHB1C6NY.jpg"}}, {"@type": "ListItem", "position": 75, "item": {"@type": "Thing", "name": "ACCURETH 200 Pcs Screws & Nails Kit (8 Types)", "url": "https://products.aouragrp.com/products/tools-hardware.html", "image": "https://products.aouragrp.com/images/B0FHB1C6NY.jpg"}}, {"@type": "ListItem", "position": 76, "item": {"@type": "Thing", "name": "AOURA Laser Protective Lens D18×2mm 1064nm – Pack of 3", "url": "https://products.aouragrp.com/products/tools-hardware.html", "image": "https://products.aouragrp.com/images/laser-lens-1.jpg"}}, {"@type": "ListItem", "position": 77, "item": {"@type": "Thing", "name": "AOURA Laser Protective Lens D18×2mm 1064nm – Pack of 2", "url": "https://products.aouragrp.com/products/tools-hardware.html", "image": "https://products.aouragrp.com/images/laser-lens-1.jpg"}}, {"@type": "ListItem", "position": 78, "item": {"@type": "Thing", "name": "Toilet Paper Rolls – 50 Rolls (400 Sheets/Roll)", "url": "https://products.aouragrp.com/products/tissues-hygiene.html", "image": "https://products.aouragrp.com/images/B0H3X1LPFX.jpg"}}, {"@type": "ListItem", "position": 79, "item": {"@type": "Thing", "name": "Zaina Facial Tissues 600 Sheets – Pack of 30 Boxes", "url": "https://products.aouragrp.com/products/tissues-hygiene.html", "image": "https://products.aouragrp.com/images/B0HJ419RFJ.jpg"}}, {"@type": "ListItem", "position": 80, "item": {"@type": "Thing", "name": "AOURA 110×50mm Thermal Label Rolls – 50 Rolls", "url": "https://products.aouragrp.com/products/thermal-labels-stationery.html", "image": "https://products.aouragrp.com/images/B0H4X37K7Q.jpg"}}, {"@type": "ListItem", "position": 81, "item": {"@type": "Thing", "name": "AOURA 58×39mm Thermal Label Roll – 700 Labels", "url": "https://products.aouragrp.com/products/thermal-labels-stationery.html", "image": "https://products.aouragrp.com/images/B0FRRL4ZCS.jpg"}}, {"@type": "ListItem", "position": 82, "item": {"@type": "Thing", "name": "AOURA 38×25mm Thermal Barcode Labels – 1000 Labels", "url": "https://products.aouragrp.com/products/thermal-labels-stationery.html", "image": "https://products.aouragrp.com/images/B0FRR73KLK.jpg"}}, {"@type": "ListItem", "position": 83, "item": {"@type": "Thing", "name": "AOURA 57×40mm Thermal Label Rolls – 10 Rolls", "url": "https://products.aouragrp.com/products/thermal-labels-stationery.html", "image": "https://products.aouragrp.com/images/B0H5RQ3WX2.jpg"}}, {"@type": "ListItem", "position": 84, "item": {"@type": "Thing", "name": "ENPITSU Glue Stick 36g – Box of 24 (12P)", "url": "https://products.aouragrp.com/products/thermal-labels-stationery.html", "image": "https://products.aouragrp.com/images/B0H6GZ818F.jpg"}}, {"@type": "ListItem", "position": 85, "item": {"@type": "Thing", "name": "ENPITSU Glue Stick 36g – Box of 24 (24P)", "url": "https://products.aouragrp.com/products/thermal-labels-stationery.html", "image": "https://products.aouragrp.com/images/B0H6GZ818F.jpg"}}, {"@type": "ListItem", "position": 86, "item": {"@type": "Thing", "name": "DELI 3891 Laminator Machine (A4)", "url": "https://products.aouragrp.com/products/thermal-labels-stationery.html", "image": "https://products.aouragrp.com/images/DL-LM-3891.jpg"}}]}]}</script>
 <meta content="AE-DU" name="geo.region"/>
@@ -272,7 +309,7 @@
     <a class="all-sec-link" href="products/carton-boxes.html">View Category →</a>
   </div>
   <div class="sku-grid">
-<article class="sku-card" data-stock="1" data-search="aoura 20×17×17cm small carton boxes – pack of 3 20x17x17cm | 3 pcs b0gzfbvlvg">
+<article class="sku-card" data-desc="AOURA 20×17×17CM Small Corrugated Carton Boxes (3-Pack) offer a compact, lightweight, and protective packaging solution tailored for e-commerce dispatch, courier shipping, and organizing small goods. Constructed from sturdy 3-ply single-wall corrugated board (4MM thickness), these small cubes prevent shifting and impact damage for…" data-stock="1" data-search="aoura 20×17×17cm small carton boxes – pack of 3 20x17x17cm | 3 pcs b0gzfbvlvg"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/20x17x17CM%20%7C%203%20Pcs.webp" alt="AOURA 20×17×17CM Small Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">20x17x17CM | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 20×17×17CM Small Carton Boxes – Pack of 3</h3>
@@ -280,7 +317,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZFBVLVG" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 20×17×17CM Small Carton Boxes – Pack of 3" data-sku="20x17x17CM | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 31×23×25cm carton boxes – pack of 3 31x23x25cm | 3 pcs b0gzf3jm5h">
+</article><article class="sku-card" data-desc="AOURA 31×23×25CM Corrugated Carton Boxes (3-Pack) provide a dependable, multi-purpose packaging solution designed for courier shipping, moving, and everyday home or office storage. Constructed from high-quality 3-ply single-wall corrugated cardboard (4MM board thickness), these medium cartons balance structural strength with low tare…" data-stock="1" data-search="aoura 31×23×25cm carton boxes – pack of 3 31x23x25cm | 3 pcs b0gzf3jm5h"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0GZF3JM5H.webp" alt="AOURA 31×23×25CM Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">31x23x25CM | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 31×23×25CM Carton Boxes – Pack of 3</h3>
@@ -288,7 +325,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZF3JM5H" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 31×23×25CM Carton Boxes – Pack of 3" data-sku="31x23x25CM | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 45×45×23cm heavy duty carton boxes – pack of 3 45x45x23cm | 3 pcs b0gzf4xtmg">
+</article><article class="sku-card" data-desc="Our Light Duty Storage Carton Boxes are the ideal choice for organizing and storing items that don&#x27;t require heavy-duty protection. Perfect for home organization, office storage, or light-duty moving, these boxes offer a practical, cost-effective solution for everyday storage needs. Made from quality corrugated cardboard, they provide a…" data-stock="1" data-search="aoura 45×45×23cm heavy duty carton boxes – pack of 3 45x45x23cm | 3 pcs b0gzf4xtmg"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0GZF4XTMG.webp" alt="AOURA 45×45×23CM Heavy Duty Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">45x45x23CM | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 45×45×23CM Heavy Duty Carton Boxes – Pack of 3</h3>
@@ -296,7 +333,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZF4XTMG" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 45×45×23CM Heavy Duty Carton Boxes – Pack of 3" data-sku="45x45x23CM | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 45×45×70cm tall carton boxes – pack of 3 45x45x70 | 3 pcs b0gzdyn3d6">
+</article><article class="sku-card" data-desc="Our Light Duty Storage Carton Boxes are the ideal choice for organizing and storing items that don&#x27;t require heavy-duty protection. Perfect for home organization, office storage, or light-duty moving, these boxes offer a practical, cost-effective solution for everyday storage needs. Made from quality corrugated cardboard, they provide a…" data-stock="1" data-search="aoura 45×45×70cm tall carton boxes – pack of 3 45x45x70 | 3 pcs b0gzdyn3d6"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/45x45x70%20%7C%203%20Pcs.webp" alt="AOURA 45×45×70CM Tall Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">45x45x70 | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 45×45×70CM Tall Carton Boxes – Pack of 3</h3>
@@ -304,7 +341,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZDYN3D6" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 45×45×70CM Tall Carton Boxes – Pack of 3" data-sku="45x45x70 | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="boxes xxlarge (53x40x13) white 53x40x13crt-ag-wht b0h72xf3kd">
+</article><article class="sku-card" data-desc="Our Light Duty Storage Carton Boxes are the ideal choice for organizing and storing items that don&#x27;t require heavy-duty protection. Perfect for home organization, office storage, or light-duty moving, these boxes offer a practical, cost-effective solution for everyday storage needs. Made from quality corrugated cardboard, they provide a…" data-stock="1" data-search="boxes xxlarge (53x40x13) white 53x40x13crt-ag-wht b0h72xf3kd"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H72XF3KD.webp" alt="AOURA 53×40×13CM White Carton Boxes (XXL)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">53x40x13CRT-AG-WHT</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 53×40×13CM White Carton Boxes (XXL)</h3>
@@ -312,7 +349,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H72XF3KD" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 53×40×13CM White Carton Boxes (XXL)" data-sku="53x40x13CRT-AG-WHT">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 53x53x53cm heavy duty carton boxes – 3 pcs 53x53x53cm | 3 pcs b0gzdvxs6r">
+</article><article class="sku-card" data-desc="Our Light Duty Storage Carton Boxes are the ideal choice for organizing and storing items that don&#x27;t require heavy-duty protection. Perfect for home organization, office storage, or light-duty moving, these boxes offer a practical, cost-effective solution for everyday storage needs. Made from quality corrugated cardboard, they provide a…" data-stock="1" data-search="aoura 53x53x53cm heavy duty carton boxes – 3 pcs 53x53x53cm | 3 pcs b0gzdvxs6r"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/53x53x53CM%20%7C%203%20Pcs.webp" alt="AOURA 53×53×53CM Heavy Duty Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">53x53x53CM | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 53×53×53CM Heavy Duty Carton Boxes – Pack of 3</h3>
@@ -320,7 +357,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZDVXS6R" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 53×53×53CM Heavy Duty Carton Boxes – Pack of 3" data-sku="53x53x53CM | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 55×55×70cm extra large carton boxes – pack of 3 55x55x70cm | 3 pcs b0gzf8ptnh">
+</article><article class="sku-card" data-desc="Our Light Duty Storage Carton Boxes are the ideal choice for organizing and storing items that don&#x27;t require heavy-duty protection. Perfect for home organization, office storage, or light-duty moving, these boxes offer a practical, cost-effective solution for everyday storage needs. Made from quality corrugated cardboard, they provide a…" data-stock="1" data-search="aoura 55×55×70cm extra large carton boxes – pack of 3 55x55x70cm | 3 pcs b0gzf8ptnh"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/55x55x70CM%20%7C%203%20Pcs.webp" alt="AOURA 55×55×70CM Extra Large Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">55x55x70CM | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 55×55×70CM Extra Large Carton Boxes – Pack of 3</h3>
@@ -328,7 +365,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZF8PTNH" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 55×55×70CM Extra Large Carton Boxes – Pack of 3" data-sku="55x55x70CM | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 45x45x45cm heavy duty carton boxes – 10 pcs dbx-002 b0gsnzt7bn">
+</article><article class="sku-card" data-desc="AOURA 45x45x45CM Heavy Duty Corrugated Carton Boxes (10-Pack) provide maximum structural protection for heavy, bulky, or fragile goods during residential moves, commercial freight, and long-term storage. Crafted from 7MM thick 5-ply double-wall corrugated cardboard, these heavy-duty cartons deliver exceptional crush resistance, puncture…" data-stock="1" data-search="aoura 45x45x45cm heavy duty carton boxes – 10 pcs dbx-002 b0gsnzt7bn"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/DBX-002.webp" alt="AOURA 45×45×45CM Heavy Duty Carton Boxes – Pack of 10" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-002</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 45×45×45CM Heavy Duty Carton Boxes – Pack of 10</h3>
@@ -336,7 +373,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GSNZT7BN" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 45×45×45CM Heavy Duty Carton Boxes – Pack of 10" data-sku="DBX-002">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 60x50x40cm heavy duty carton boxes – 3 pcs dbx-1114 b0gsnyrpd7">
+</article><article class="sku-card" data-desc="AOURA 60x50x40CM Storage Carton Boxes – 3 PCS | 5-Ply Heavy Duty Corrugated The AOURA 5-Ply Heavy Duty Storage Carton Boxes are designed to provide a strong and reliable packing solution for moving, shipping, and storage needs. Made from durable 5-ply corrugated cardboard, these boxes offer excellent strength and protection, helping keep…" data-stock="1" data-search="aoura 60x50x40cm heavy duty carton boxes – 3 pcs dbx-1114 b0gsnyrpd7"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0GSNYRPD7.webp" alt="AOURA 60×50×40CM Heavy Duty Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-1114</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 60×50×40CM Heavy Duty Carton Boxes – Pack of 3</h3>
@@ -344,7 +381,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GSNYRPD7" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 60×50×40CM Heavy Duty Carton Boxes – Pack of 3" data-sku="DBX-1114">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 45x30x20cm heavy duty carton boxes – 5 pcs dbx-1185 b0gsp5vpy2">
+</article><article class="sku-card" data-desc="AOURA 45x30x20CM Heavy Duty Corrugated Carton Boxes (5-Pack) provide a dependable, versatile packaging solution designed for moving, shipping, and everyday storage. Manufactured from durable 3-ply single-wall corrugated cardboard (4MM board thickness), these cartons offer reliable structural rigidity while remaining lightweight for…" data-stock="1" data-search="aoura 45x30x20cm heavy duty carton boxes – 5 pcs dbx-1185 b0gsp5vpy2"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/DBX-1185.webp" alt="AOURA 45×30×20CM Heavy Duty Carton Boxes – Pack of 5" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-1185</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 45×30×20CM Heavy Duty Carton Boxes – Pack of 5</h3>
@@ -352,7 +389,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GSP5VPY2" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 45×30×20CM Heavy Duty Carton Boxes – Pack of 5" data-sku="DBX-1185">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 40x34x33cm heavy duty carton boxes – 5 pcs dbx-366 b09x9812m4">
+</article><article class="sku-card" data-stock="1" data-search="aoura 40x34x33cm heavy duty carton boxes – 5 pcs dbx-366 b09x9812m4"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/DBX-366.webp" alt="AOURA 40×34×33CM Heavy Duty Carton Boxes – Pack of 5" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-366</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 40×34×33CM Heavy Duty Carton Boxes – Pack of 5</h3>
@@ -360,7 +397,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B09X9812M4" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 40×34×33CM Heavy Duty Carton Boxes – Pack of 5" data-sku="DBX-366">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 58x58x78cm heavy duty carton boxes – 5 pcs dbx-995 b0gsnvwmrz">
+</article><article class="sku-card" data-desc="AOURA 58x58x78CM Storage Carton Boxes – 5 PCS | 5-Ply Heavy Duty Corrugated The AOURA 5-Ply Heavy Duty Storage Carton Boxes are designed to provide a strong and reliable packing solution for moving, shipping, and storage needs. Made from durable 5-ply corrugated cardboard, these boxes offer excellent strength and protection, helping keep…" data-stock="1" data-search="aoura 58x58x78cm heavy duty carton boxes – 5 pcs dbx-995 b0gsnvwmrz"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/DBX-995.webp" alt="AOURA 58×58×78CM Heavy Duty Carton Boxes – Pack of 5" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-995</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 58×58×78CM Heavy Duty Carton Boxes – Pack of 5</h3>
@@ -368,7 +405,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GSNVWMRZ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 58×58×78CM Heavy Duty Carton Boxes – Pack of 5" data-sku="DBX-995">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 65×40×35cm heavy duty carton boxes – 4 pcs i2-to47-uag6 b0gsp6g8tc">
+</article><article class="sku-card" data-desc="AOURA 65×40×35CM Storage Carton Boxes – 5 PCS | 3-Ply Heavy Duty Corrugated The AOURA 5-Ply Heavy Duty Storage Carton Boxes are designed to provide a strong and reliable packing solution for moving, shipping, and storage needs. Made from durable 5-ply corrugated cardboard, these boxes offer excellent strength and protection, helping keep…" data-stock="1" data-search="aoura 65×40×35cm heavy duty carton boxes – 4 pcs i2-to47-uag6 b0gsp6g8tc"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/I2-TO47-UAG6.webp" alt="AOURA 65×40×35CM Heavy Duty Carton Boxes – Pack of 4" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">I2-TO47-UAG6</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 65×40×35CM Heavy Duty Carton Boxes – Pack of 4</h3>
@@ -387,7 +424,7 @@
     <a class="all-sec-link" href="products/bubble-pouches.html">View Category →</a>
   </div>
   <div class="sku-grid">
-<article class="sku-card" data-stock="1" data-search="aoura bubble pouches 27x40cm – pack of 50 pcs (white plastic) 2c-06p3-v2m9 b0gtx84cn1">
+<article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (27x40 cm, Pack of 50 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 27x40cm – pack of 50 pcs (white plastic) 2c-06p3-v2m9 b0gtx84cn1"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/2C-06P3-V2M9.webp" alt="AOURA Bubble Pouches 27×40cm – Pack of 50 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">2C-06P3-V2M9</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 27×40cm – Pack of 50 (White Plastic)</h3>
@@ -395,7 +432,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GTX84CN1" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 27×40cm – Pack of 50 (White Plastic)" data-sku="2C-06P3-V2M9">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 27x40cm – pack of 50 pcs (kraft paper) 5p-f0co-eevv b0gv1gmv3v">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (27x40 cm, Pack of 50 PCS). Engineered with 80 GSM Heavy-Duty Recyclable Kraft Paper and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 27x40cm – pack of 50 pcs (kraft paper) 5p-f0co-eevv b0gv1gmv3v"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0GV1GMV3V.webp" alt="AOURA Bubble Pouches 27×40cm – Pack of 50 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">5P-F0CO-EEVV</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 27×40cm – Pack of 50 (Kraft Paper)</h3>
@@ -403,7 +440,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GV1GMV3V" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 27×40cm – Pack of 50 (Kraft Paper)" data-sku="5P-F0CO-EEVV">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 15x21cm – pack of 100 pcs (kraft paper) bp-15x21-ag-100p-bbm b0h6v9fwj4">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (15x21 cm, Pack of 100 PCS). Engineered with 80 GSM Heavy-Duty Recyclable Kraft Paper and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 15x21cm – pack of 100 pcs (kraft paper) bp-15x21-ag-100p-bbm b0h6v9fwj4"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6V9FWJ4.webp" alt="AOURA Bubble Pouches 15×21cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BP-15X21-AG-100P-BBM</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 15×21cm – Pack of 100 (Kraft Paper)</h3>
@@ -411,7 +448,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6V9FWJ4" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 15×21cm – Pack of 100 (Kraft Paper)" data-sku="BP-15X21-AG-100P-BBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 15x21cm – pack of 100 pcs (white plastic) bp-15x21-ag-100p-wbm b0h6v69jp6">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (15x21 cm, Pack of 100 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 15x21cm – pack of 100 pcs (white plastic) bp-15x21-ag-100p-wbm b0h6v69jp6"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6V69JP6.webp" alt="AOURA Bubble Pouches 15×21cm – Pack of 100 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BP-15X21-AG-100P-WBM</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 15×21cm – Pack of 100 (White Plastic)</h3>
@@ -419,7 +456,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6V69JP6" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 15×21cm – Pack of 100 (White Plastic)" data-sku="BP-15X21-AG-100P-WBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (white plastic) bp-18 x 26-ag-100p-wpbm b0h6t2t67s">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (18x26 cm, Pack of 100 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (white plastic) bp-18 x 26-ag-100p-wpbm b0h6t2t67s"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6T2T67S.webp" alt="AOURA Bubble Pouches 18×26cm – Pack of 100 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BP-18 x 26-AG-100P-WPBM</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 18×26cm – Pack of 100 (White Plastic)</h3>
@@ -427,7 +464,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6T2T67S" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 18×26cm – Pack of 100 (White Plastic)" data-sku="BP-18 x 26-AG-100P-WPBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (kraft paper) bp-18x26-ag-100p-bbm b0h6v6m1c7">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (18x26 cm, Pack of 100 PCS). Engineered with 80 GSM Heavy-Duty Recyclable Kraft Paper and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (kraft paper) bp-18x26-ag-100p-bbm b0h6v6m1c7"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6V6M1C7.webp" alt="AOURA Bubble Pouches 18×26cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BP-18X26-AG-100P-BBM</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 18×26cm – Pack of 100 (Kraft Paper)</h3>
@@ -435,7 +472,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6V6M1C7" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 18×26cm – Pack of 100 (Kraft Paper)" data-sku="BP-18X26-AG-100P-BBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (white) bp-18x26-ag-100p-wpbm b0h6t69tkf">
+</article><article class="sku-card" data-desc="Enhance your packaging solutions with our versatile range of Pouches, including Bubble Pouches, Foam Pouches, and Kraft Pouches. Designed to meet diverse shipping and storage needs, these pouches offer reliable protection and a professional appearance for various items, from documents and electronics to delicate goods. Whether you…" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (white) bp-18x26-ag-100p-wpbm b0h6t69tkf"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6T69TKF.webp" alt="AOURA Bubble Pouches 18×26cm – Pack of 100 (White)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BP-18X26-AG-100P-WPBM</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 18×26cm – Pack of 100 (White)</h3>
@@ -443,7 +480,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6T69TKF" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 18×26cm – Pack of 100 (White)" data-sku="BP-18X26-AG-100P-WPBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 27x36cm – pack of 50 pcs (white plastic) bp-27 x 36-ag-100p-wpbm b0h6t3z4fp">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (27x36 cm, Pack of 50 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 27x36cm – pack of 50 pcs (white plastic) bp-27 x 36-ag-100p-wpbm b0h6t3z4fp"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6T3Z4FP.webp" alt="AOURA Bubble Pouches 27×36cm – Pack of 50 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BP-27 x 36-AG-100P-WPBM</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 27×36cm – Pack of 50 (White Plastic)</h3>
@@ -451,7 +488,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6T3Z4FP" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 27×36cm – Pack of 50 (White Plastic)" data-sku="BP-27 x 36-AG-100P-WPBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 27x36cm – pack of 100 pcs (brown paper) bp-27x36-ag-100p-bbm b0h6v3tpv2">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (27x36 cm, Pack of 100 PCS). Engineered with 80 GSM Heavy-Duty Recyclable Kraft Paper and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 27x36cm – pack of 100 pcs (brown paper) bp-27x36-ag-100p-bbm b0h6v3tpv2"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6V3TPV2.webp" alt="AOURA Bubble Pouches 27×36cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BP-27X36-AG-100P-BBM</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 27×36cm – Pack of 100 (Kraft Paper)</h3>
@@ -459,7 +496,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6V3TPV2" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 27×36cm – Pack of 100 (Kraft Paper)" data-sku="BP-27X36-AG-100P-BBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 35x46cm – pack of 100 pcs (white) bp-35x46-ag-100p-wpbm b0h6syf3nf">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (35x46 cm, Pack of 100 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 35x46cm – pack of 100 pcs (white) bp-35x46-ag-100p-wpbm b0h6syf3nf"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6SYF3NF.webp" alt="AOURA Bubble Pouches 35×46cm – Pack of 100 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BP-35X46-AG-100P-WPBM</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 35×46cm – Pack of 100 (White Plastic)</h3>
@@ -467,7 +504,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6SYF3NF" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 35×46cm – Pack of 100 (White Plastic)" data-sku="BP-35X46-AG-100P-WPBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura protective bubble pouches 35x47cm – pack of 100 pcs bp-35x47-ag-100p-bbm b09pq811l2">
+</article><article class="sku-card" data-stock="1" data-search="aoura protective bubble pouches 35x47cm – pack of 100 pcs bp-35x47-ag-100p-bbm b09pq811l2"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6V3TPV2.webp" alt="AOURA Bubble Pouches 35×47cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BP-35X47-AG-100P-BBM</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 35×47cm – Pack of 100 (Kraft Paper)</h3>
@@ -475,7 +512,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B09PQ811L2" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 35×47cm – Pack of 100 (Kraft Paper)" data-sku="BP-35X47-AG-100P-BBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 10.5x18.5cm – pack of 100 pcs (kraft) bwl-10.5x18.5-ag-100pc-var b0hc3qrt77">
+</article><article class="sku-card" data-desc="Enhance your packaging solutions with our versatile range of Pouches, including Bubble Pouches, Foam Pouches, and Kraft Pouches. Designed to meet diverse shipping and storage needs, these pouches offer reliable protection and a professional appearance for various items, from documents and electronics to delicate goods. Whether you…" data-stock="1" data-search="aoura bubble pouches 10.5x18.5cm – pack of 100 pcs (kraft) bwl-10.5x18.5-ag-100pc-var b0hc3qrt77"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0HC3QRT77.webp" alt="AOURA Bubble Pouches 10.5×18.5cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BWL-10.5x18.5-AG-100PC-VAR</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 10.5×18.5cm – Pack of 100 (Kraft Paper)</h3>
@@ -483,7 +520,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HC3QRT77" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 10.5×18.5cm – Pack of 100 (Kraft Paper)" data-sku="BWL-10.5x18.5-AG-100PC-VAR">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 28x43cm – pack of 100 pcs (kraft) bwl-28x43-ag-100pc-var b0hc3mlc21">
+</article><article class="sku-card" data-desc="Enhance your packaging solutions with our versatile range of Pouches, including Bubble Pouches, Foam Pouches, and Kraft Pouches. Designed to meet diverse shipping and storage needs, these pouches offer reliable protection and a professional appearance for various items, from documents and electronics to delicate goods. Whether you…" data-stock="1" data-search="aoura bubble pouches 28x43cm – pack of 100 pcs (kraft) bwl-28x43-ag-100pc-var b0hc3mlc21"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0HC3MLC21.webp" alt="AOURA Bubble Pouches 28×43cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BWL-28x43-AG-100PC-VAR</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 28×43cm – Pack of 100 (Kraft Paper)</h3>
@@ -491,7 +528,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HC3MLC21" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 28×43cm – Pack of 100 (Kraft Paper)" data-sku="BWL-28x43-AG-100PC-VAR">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 20x25cm – pack of 50 pcs (white plastic) dbx-1119 b0gsnxmncq">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (20x25 cm, Pack of 50 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 20x25cm – pack of 50 pcs (white plastic) dbx-1119 b0gsnxmncq"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/DBX-1119.webp" alt="AOURA Bubble Pouches 20×25cm – Pack of 50 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-1119</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 20×25cm – Pack of 50 (White Plastic)</h3>
@@ -499,7 +536,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GSNXMNCQ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 20×25cm – Pack of 50 (White Plastic)" data-sku="DBX-1119">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 20x25cm – pack of 50 pcs (kraft paper) p1-xc3y-gah7 b0gtx87865">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (20x25 cm, Pack of 50 PCS). Engineered with 80 GSM Heavy-Duty Recyclable Kraft Paper and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 20x25cm – pack of 50 pcs (kraft paper) p1-xc3y-gah7 b0gtx87865"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0GTX87865.webp" alt="AOURA Bubble Pouches 20×25cm – Pack of 50 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">P1-XC3Y-GAH7</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Bubble Pouches 20×25cm – Pack of 50 (Kraft Paper)</h3>
@@ -518,7 +555,7 @@
     <a class="all-sec-link" href="products/packing-masking-tape.html">View Category →</a>
   </div>
   <div class="sku-grid">
-<article class="sku-card" data-stock="1" data-search="masking tape – 72 rolls (48mm x 10 yards) 9x-r7ph-rtrq b0ds1dptfx">
+<article class="sku-card" data-desc="Masking Tape - 72 Rolls | 48mm x 10 Yards Durable Multi-Purpose Tape for Painting, Crafting, Labeling, and Home Improvement Tackle all your projects with confidence using our high-quality masking tape. This set of 24 bulk masking tape rolls is designed to meet all your adhesive needs&amp;mdash;whether for painting, crafting, labeling, or…" data-stock="1" data-search="masking tape – 72 rolls (48mm x 10 yards) 9x-r7ph-rtrq b0ds1dptfx"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0DS1DPTFX.webp" alt="Masking Tape – 72 Rolls (48mm x 10 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">9X-R7PH-RTRQ</span><span class="sku-badge in">In Stock</span></div>
   <h3>Masking Tape – 72 Rolls (48mm x 10 Yards)</h3>
@@ -526,7 +563,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DS1DPTFX" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 72 Rolls (48mm x 10 Yards)" data-sku="9X-R7PH-RTRQ">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 100 yards) b8-4pxk-xuxs b0drfr4kdj">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 6 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior strength…" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 100 yards) b8-4pxk-xuxs b0drfr4kdj"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B8-4PXK-XUXS.webp" alt="Clear Packing Tape – 36 Rolls (48mm x 100 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">B8-4PXK-XUXS</span><span class="sku-badge in">In Stock</span></div>
   <h3>Clear Packing Tape – 36 Rolls (48mm x 100 Yards)</h3>
@@ -534,7 +571,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DRFR4KDJ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 36 Rolls (48mm x 100 Yards)" data-sku="B8-4PXK-XUXS">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 100 yards) [ag] b8-ag-4pxk-xuxs b0drfr4kdj">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 6 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior strength…" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 100 yards) [ag] b8-ag-4pxk-xuxs b0drfr4kdj"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0DRFR4KDJ.webp" alt="AOURA Clear Packing Tape – 36 Rolls (48mm × 100 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">B8-AG-4PXK-XUXS</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Clear Packing Tape – 36 Rolls (48mm × 100 Yards)</h3>
@@ -542,7 +579,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DRFR4KDJ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Clear Packing Tape – 36 Rolls (48mm × 100 Yards)" data-sku="B8-AG-4PXK-XUXS">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 50 yards) ht-2oip-tz1x b0drfqw1bt">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 36 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior…" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 50 yards) ht-2oip-tz1x b0drfqw1bt"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/HT-2OIP-TZ1X.webp" alt="Clear Packing Tape – 36 Rolls (48mm x 50 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">HT-2OIP-TZ1X</span><span class="sku-badge in">In Stock</span></div>
   <h3>Clear Packing Tape – 36 Rolls (48mm x 50 Yards)</h3>
@@ -550,7 +587,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DRFQW1BT" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 36 Rolls (48mm x 50 Yards)" data-sku="HT-2OIP-TZ1X">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="clear packing tape – 12 rolls (48mm x 50 yards) ht-2oip-tz1x-12 b0ds952tn7">
+</article><article class="sku-card" data-stock="0" data-search="clear packing tape – 12 rolls (48mm x 50 yards) ht-2oip-tz1x-12 b0ds952tn7"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/HT-2OIP-TZ1X.webp" alt="Clear Packing Tape – 12 Rolls (48mm x 50 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">HT-2OIP-TZ1X-12</span><span class="sku-badge req">On Request</span></div>
   <h3>Clear Packing Tape – 12 Rolls (48mm x 50 Yards)</h3>
@@ -558,7 +595,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DS952TN7" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 12 Rolls (48mm x 50 Yards)" data-sku="HT-2OIP-TZ1X-12">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 50 yards) [ag] ht-ag-2oip-tz1x b0drfqw1bt">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 36 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior…" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 50 yards) [ag] ht-ag-2oip-tz1x b0drfqw1bt"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0DRFQW1BT.webp" alt="AOURA Clear Packing Tape – 36 Rolls (48mm × 50 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">HT-AG-2OIP-TZ1X</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Clear Packing Tape – 36 Rolls (48mm × 50 Yards)</h3>
@@ -566,7 +603,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DRFQW1BT" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Clear Packing Tape – 36 Rolls (48mm × 50 Yards)" data-sku="HT-AG-2OIP-TZ1X">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="clear packing tape – 6 rolls (48mm x 100 yards) [ag] lf-ag-k6ow-100yd b0dr63r982">
+</article><article class="sku-card" data-desc="AOURA Heavy-Duty Clear Packing Tape (6 Rolls, 48mm x 100 Yards (91.4m)) features commercial 48-micron BOPP film and instant-grab acrylic adhesive. Designed for secure box sealing, parcel shipping, e-commerce dispatch, and household moving." data-stock="0" data-search="clear packing tape – 6 rolls (48mm x 100 yards) [ag] lf-ag-k6ow-100yd b0dr63r982"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0DR63R982.webp" alt="AOURA Clear Packing Tape – 6 Rolls (48mm × 100 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">LF-AG-K6OW-100YD</span><span class="sku-badge req">On Request</span></div>
   <h3>AOURA Clear Packing Tape – 6 Rolls (48mm × 100 Yards)</h3>
@@ -574,7 +611,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DR63R982" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Clear Packing Tape – 6 Rolls (48mm × 100 Yards)" data-sku="LF-AG-K6OW-100YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 50 yards) [ag] lf-ag-k6ow-ziqf b0dr5v43p9">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 6 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior strength…" data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 50 yards) [ag] lf-ag-k6ow-ziqf b0dr5v43p9"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0DR5V43P9.webp" alt="AOURA Clear Packing Tape – 6 Rolls (48mm × 50 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">LF-AG-K6OW-ZIQF</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Clear Packing Tape – 6 Rolls (48mm × 50 Yards)</h3>
@@ -582,7 +619,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DR5V43P9" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Clear Packing Tape – 6 Rolls (48mm × 50 Yards)" data-sku="LF-AG-K6OW-ZIQF">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 100 yards) lf-k6ow-100yd b0dr63r982">
+</article><article class="sku-card" data-desc="AOURA Heavy-Duty Clear Packing Tape (6 Rolls, 48mm x 100 Yards (91.4m)) features commercial 48-micron BOPP film and instant-grab acrylic adhesive. Designed for secure box sealing, parcel shipping, e-commerce dispatch, and household moving." data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 100 yards) lf-k6ow-100yd b0dr63r982"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/LF-K6OW-100YD.webp" alt="Clear Packing Tape – 6 Rolls (48mm x 100 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">LF-K6OW-100YD</span><span class="sku-badge in">In Stock</span></div>
   <h3>Clear Packing Tape – 6 Rolls (48mm x 100 Yards)</h3>
@@ -590,7 +627,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DR63R982" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 6 Rolls (48mm x 100 Yards)" data-sku="LF-K6OW-100YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 50 yards) lf-k6ow-ziqf b0dr5v43p9">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 6 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior strength…" data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 50 yards) lf-k6ow-ziqf b0dr5v43p9"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0DR5V43P9.webp" alt="Clear Packing Tape – 6 Rolls (48mm x 50 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">LF-K6OW-ZIQF</span><span class="sku-badge in">In Stock</span></div>
   <h3>Clear Packing Tape – 6 Rolls (48mm x 50 Yards)</h3>
@@ -598,7 +635,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DR5V43P9" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 6 Rolls (48mm x 50 Yards)" data-sku="LF-K6OW-ZIQF">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura masking tape – 24 rolls (48mm x 10 yards) mt-b24-10yd b0ds1b6jns">
+</article><article class="sku-card" data-desc="AOURA Premium Masking Tape (24 Rolls, 48mm x 10 Yards) features 130 micron conformable crepe paper and solvent-free natural rubber adhesive. Engineered for professional wall painting, clean-edge masking, light-duty bundling, and surface labeling with guaranteed residue-free clean removal." data-stock="1" data-search="aoura masking tape – 24 rolls (48mm x 10 yards) mt-b24-10yd b0ds1b6jns"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0DS1B6JNS.webp" alt="AOURA Masking Tape – 24 Rolls (48mm x 10 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">MT-B24-10YD</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Masking Tape – 24 Rolls (48mm x 10 Yards)</h3>
@@ -606,7 +643,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DS1B6JNS" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Masking Tape – 24 Rolls (48mm x 10 Yards)" data-sku="MT-B24-10YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="masking tape – 24 rolls (48mm x 25 yards) mt-b24-25yd b0fdl2q4c7">
+</article><article class="sku-card" data-desc="AOURA Premium Masking Tape (24 Rolls, 48mm x 25 Yards) features 130 micron conformable crepe paper and solvent-free natural rubber adhesive. Engineered for professional wall painting, clean-edge masking, light-duty bundling, and surface labeling with guaranteed residue-free clean removal." data-stock="1" data-search="masking tape – 24 rolls (48mm x 25 yards) mt-b24-25yd b0fdl2q4c7"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FDL2Q4C7.webp" alt="Masking Tape – 24 Rolls (48mm x 25 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">MT-B24-25YD</span><span class="sku-badge in">In Stock</span></div>
   <h3>Masking Tape – 24 Rolls (48mm x 25 Yards)</h3>
@@ -614,7 +651,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FDL2Q4C7" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 24 Rolls (48mm x 25 Yards)" data-sku="MT-B24-25YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="masking tape – 48 rolls (48mm x 25 yards) mt-b48-25yd b0ff7f4djd">
+</article><article class="sku-card" data-desc="Masking Tape - 24 Rolls | 48mm x 10 Yards Durable Multi-Purpose Tape for Painting, Crafting, Labeling, and Home Improvement Tackle all your projects with confidence using our high-quality masking tape. This set of 24 bulk masking tape rolls is designed to meet all your adhesive needs&amp;mdash;whether for painting, crafting, labeling, or…" data-stock="1" data-search="masking tape – 48 rolls (48mm x 25 yards) mt-b48-25yd b0ff7f4djd"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FF7F4DJD.webp" alt="Masking Tape – 48 Rolls (48mm x 25 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">MT-B48-25YD</span><span class="sku-badge in">In Stock</span></div>
   <h3>Masking Tape – 48 Rolls (48mm x 25 Yards)</h3>
@@ -622,7 +659,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FF7F4DJD" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 48 Rolls (48mm x 25 Yards)" data-sku="MT-B48-25YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="masking tape – 72 rolls (48mm x 25 yards) mt-b72-25yd b0ff7sjr17">
+</article><article class="sku-card" data-desc="Masking Tape - 24 Rolls | 48mm x 10 Yards Durable Multi-Purpose Tape for Painting, Crafting, Labeling, and Home Improvement Tackle all your projects with confidence using our high-quality masking tape. This set of 24 bulk masking tape rolls is designed to meet all your adhesive needs&amp;mdash;whether for painting, crafting, labeling, or…" data-stock="1" data-search="masking tape – 72 rolls (48mm x 25 yards) mt-b72-25yd b0ff7sjr17"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FF7SJR17.webp" alt="Masking Tape – 72 Rolls (48mm x 25 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">MT-B72-25YD</span><span class="sku-badge in">In Stock</span></div>
   <h3>Masking Tape – 72 Rolls (48mm x 25 Yards)</h3>
@@ -630,7 +667,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FF7SJR17" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 72 Rolls (48mm x 25 Yards)" data-sku="MT-B72-25YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="masking tape – 48 rolls (48mm x 10 yards) rg-wtpr-9bgc b0f8d1gwp4">
+</article><article class="sku-card" data-desc="Masking Tape - 48 Rolls | 48mm x 10 Yards Durable Multi-Purpose Tape for Painting, Crafting, Labeling, and Home Improvement Tackle all your projects with confidence using our high-quality masking tape. This set of 24 bulk masking tape rolls is designed to meet all your adhesive needs&amp;mdash;whether for painting, crafting, labeling, or…" data-stock="1" data-search="masking tape – 48 rolls (48mm x 10 yards) rg-wtpr-9bgc b0f8d1gwp4"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0F8D1GWP4.webp" alt="Masking Tape – 48 Rolls (48mm x 10 Yards)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">RG-WTPR-9BGC</span><span class="sku-badge in">In Stock</span></div>
   <h3>Masking Tape – 48 Rolls (48mm x 10 Yards)</h3>
@@ -649,7 +686,7 @@
     <a class="all-sec-link" href="products/stretch-shrink-film.html">View Category →</a>
   </div>
   <div class="sku-grid">
-<article class="sku-card" data-stock="1" data-search="desk essentials pof shrink film roll – 16&quot; x 1070m (19 micron) 7l-z17c-dn8i b0f9fmq1yd">
+<article class="sku-card" data-desc="Upgrade your commercial packaging line with this 16 Inch (40.5 cm) x 1070 Meter POF Heat Shrink Wrap Film Roll (19 Micron / 75 Gauge). Engineered from high-clarity centerfold polyolefin (POF), this industrial shrink film shrinks tightly and evenly to create a crystal-clear, glossy, tamper-evident protective seal that shields products…" data-stock="1" data-search="desk essentials pof shrink film roll – 16&quot; x 1070m (19 micron) 7l-z17c-dn8i b0f9fmq1yd"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0F9FMQ1YD.webp" alt="DESK ESSENTIALS POF Shrink Film Roll – 16&quot; x 1070m (19 Micron)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">7L-Z17C-DN8I</span><span class="sku-badge in">In Stock</span></div>
   <h3>DESK ESSENTIALS POF Shrink Film Roll – 16&quot; x 1070m (19 Micron)</h3>
@@ -657,7 +694,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0F9FMQ1YD" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="DESK ESSENTIALS POF Shrink Film Roll – 16&quot; x 1070m (19 Micron)" data-sku="7L-Z17C-DN8I">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="desk essentials shrink wrap roll – 18&quot; x 1070m (19 micron) bm-qb25-elaq b0f9fk369z">
+</article><article class="sku-card" data-desc="Upgrade your commercial packaging line with this 18 Inch (45.5 cm) x 1070 Meter POF Heat Shrink Wrap Film Roll (19 Micron / 75 Gauge). Engineered from high-clarity centerfold polyolefin (POF), this industrial shrink film shrinks tightly and evenly to create a crystal-clear, glossy, tamper-evident protective seal that shields products…" data-stock="1" data-search="desk essentials shrink wrap roll – 18&quot; x 1070m (19 micron) bm-qb25-elaq b0f9fk369z"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0F9FK369Z.webp" alt="DESK ESSENTIALS Shrink Wrap Roll – 18&quot; x 1070m (19 Micron)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">BM-QB25-ELAQ</span><span class="sku-badge in">In Stock</span></div>
   <h3>DESK ESSENTIALS Shrink Wrap Roll – 18&quot; x 1070m (19 Micron)</h3>
@@ -665,7 +702,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0F9FK369Z" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="DESK ESSENTIALS Shrink Wrap Roll – 18&quot; x 1070m (19 Micron)" data-sku="BM-QB25-ELAQ">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="desk essentials pof shrink wrap roll – 14&quot; x 1070m (19 micron) gs-pofs-14in b0f8f26q79">
+</article><article class="sku-card" data-desc="Upgrade your commercial packaging line with this 14 Inch (35.5 cm) x 1070 Meter POF Heat Shrink Wrap Film Roll (19 Micron / 75 Gauge). Engineered from high-clarity centerfold polyolefin (POF), this industrial shrink film shrinks tightly and evenly to create a crystal-clear, glossy, tamper-evident protective seal that shields products…" data-stock="1" data-search="desk essentials pof shrink wrap roll – 14&quot; x 1070m (19 micron) gs-pofs-14in b0f8f26q79"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0F8F26Q79.webp" alt="DESK ESSENTIALS POF Shrink Wrap Roll – 14&quot; x 1070m (19 Micron)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">GS-POFS-14IN</span><span class="sku-badge in">In Stock</span></div>
   <h3>DESK ESSENTIALS POF Shrink Wrap Roll – 14&quot; x 1070m (19 Micron)</h3>
@@ -673,7 +710,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0F8F26Q79" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="DESK ESSENTIALS POF Shrink Wrap Roll – 14&quot; x 1070m (19 Micron)" data-sku="GS-POFS-14IN">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="desk essentials stretch film – 6 rolls (1.5 kg) de-sw-1.5 b0fhbf8374">
+</article><article class="sku-card" data-desc="13KG BULK ROLL – Built for High-Volume Use Reduce roll changes and stay productive. Ideal for busy warehouses and daily pallet wrapping." data-stock="1" data-search="desk essentials stretch film – 6 rolls (1.5 kg) de-sw-1.5 b0fhbf8374"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FHBF8374.webp" alt="DESK ESSENTIALS Stretch Film – 6 Rolls (1.5 kg)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DE-SW-1.5</span><span class="sku-badge in">In Stock</span></div>
   <h3>DESK ESSENTIALS Stretch Film – 6 Rolls (1.5 kg)</h3>
@@ -681,7 +718,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FHBF8374" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="DESK ESSENTIALS Stretch Film – 6 Rolls (1.5 kg)" data-sku="DE-SW-1.5">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="desk essentials stretch film – 6 rolls (1.8 kg) de-sw-1.8 b0fhbphxjz">
+</article><article class="sku-card" data-desc="13KG BULK ROLL – Built for High-Volume Use Reduce roll changes and stay productive. Ideal for busy warehouses and daily pallet wrapping." data-stock="1" data-search="desk essentials stretch film – 6 rolls (1.8 kg) de-sw-1.8 b0fhbphxjz"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FHBPHXJZ.webp" alt="DESK ESSENTIALS Stretch Film – 6 Rolls (1.8 kg)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DE-SW-1.8</span><span class="sku-badge in">In Stock</span></div>
   <h3>DESK ESSENTIALS Stretch Film – 6 Rolls (1.8 kg)</h3>
@@ -689,7 +726,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FHBPHXJZ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="DESK ESSENTIALS Stretch Film – 6 Rolls (1.8 kg)" data-sku="DE-SW-1.8">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="desk essentials stretch film – 6 rolls (2.0 kg) de-sw-2.0 b0fhbsydbv">
+</article><article class="sku-card" data-desc="13KG BULK ROLL – Built for High-Volume Use Reduce roll changes and stay productive. Ideal for busy warehouses and daily pallet wrapping." data-stock="1" data-search="desk essentials stretch film – 6 rolls (2.0 kg) de-sw-2.0 b0fhbsydbv"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FHBSYDBV.webp" alt="DESK ESSENTIALS Stretch Film – 6 Rolls (2.0 kg)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DE-SW-2.0</span><span class="sku-badge in">In Stock</span></div>
   <h3>DESK ESSENTIALS Stretch Film – 6 Rolls (2.0 kg)</h3>
@@ -697,7 +734,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FHBSYDBV" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="DESK ESSENTIALS Stretch Film – 6 Rolls (2.0 kg)" data-sku="DE-SW-2.0">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="desk essentials stretch film – 6 rolls (2.3 kg) de-sw-2.3 b0fhbptttb">
+</article><article class="sku-card" data-desc="13KG BULK ROLL – Built for High-Volume Use Reduce roll changes and stay productive. Ideal for busy warehouses and daily pallet wrapping." data-stock="1" data-search="desk essentials stretch film – 6 rolls (2.3 kg) de-sw-2.3 b0fhbptttb"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FHBPTTTB.webp" alt="DESK ESSENTIALS Stretch Film – 6 Rolls (2.3 kg)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DE-SW-2.3</span><span class="sku-badge in">In Stock</span></div>
   <h3>DESK ESSENTIALS Stretch Film – 6 Rolls (2.3 kg)</h3>
@@ -705,7 +742,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FHBPTTTB" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="DESK ESSENTIALS Stretch Film – 6 Rolls (2.3 kg)" data-sku="DE-SW-2.3">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="desk essentials stretch film – 6 rolls (3.0 kg) de-sw-3.0 b0fhbpndfq">
+</article><article class="sku-card" data-desc="13KG BULK ROLL – Built for High-Volume Use Reduce roll changes and stay productive. Ideal for busy warehouses and daily pallet wrapping." data-stock="1" data-search="desk essentials stretch film – 6 rolls (3.0 kg) de-sw-3.0 b0fhbpndfq"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FHBPNDFQ.webp" alt="DESK ESSENTIALS Stretch Film – 6 Rolls (3.0 kg)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DE-SW-3.0</span><span class="sku-badge in">In Stock</span></div>
   <h3>DESK ESSENTIALS Stretch Film – 6 Rolls (3.0 kg)</h3>
@@ -713,7 +750,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FHBPNDFQ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="DESK ESSENTIALS Stretch Film – 6 Rolls (3.0 kg)" data-sku="DE-SW-3.0">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="desk essentials machine grade stretch film – 13kg roll yk-huvt-iye3 b0ffdp9nz2">
+</article><article class="sku-card" data-desc="Secure your shipments with confidence using our Machine Grade Stretch Film, engineered specifically for high-speed pallet wrapping applications. Each roll weighs 13kg including a 1.8kg core, making it ideal for demanding industrial environments where durability and efficiency are essential. With a 23-micron thickness, this heavy-duty…" data-stock="1" data-search="desk essentials machine grade stretch film – 13kg roll yk-huvt-iye3 b0ffdp9nz2"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FFDP9NZ2.webp" alt="DESK ESSENTIALS Machine Grade Stretch Film – 13kg Roll" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">YK-HUVT-IYE3</span><span class="sku-badge in">In Stock</span></div>
   <h3>DESK ESSENTIALS Machine Grade Stretch Film – 13kg Roll</h3>
@@ -721,7 +758,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FFDP9NZ2" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="DESK ESSENTIALS Machine Grade Stretch Film – 13kg Roll" data-sku="YK-HUVT-IYE3">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="desk essentials honeycomb packing paper roll – 50cm x 50m gs-hc-50brwn b0fl12486n">
+</article><article class="sku-card" data-desc="Honeycomb Packing Paper Roll – 80 GSM | 510mm Width x 250m Length | Protective Cushioning Wrap for Shipping, Packaging &amp; Moving (10kg Roll) Protect your products the smart and sustainable way with our high-performance honeycomb packing paper. Designed for eco-conscious businesses and careful shippers, this 80 GSM kraft paper roll offers…" data-stock="1" data-search="desk essentials honeycomb packing paper roll – 50cm x 50m gs-hc-50brwn b0fl12486n"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/GS-HC-50BRWN.webp" alt="DESK ESSENTIALS Honeycomb Packing Paper Roll – 50cm x 50m" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">GS-HC-50BRWN</span><span class="sku-badge in">In Stock</span></div>
   <h3>DESK ESSENTIALS Honeycomb Packing Paper Roll – 50cm x 50m</h3>
@@ -740,7 +777,7 @@
     <a class="all-sec-link" href="products/copy-paper.html">View Category →</a>
   </div>
   <div class="sku-grid">
-<article class="sku-card" data-stock="0" data-search="double a premium a3 80 gsm (1 ream) dbl-a3-1r b00ob6sj5w">
+<article class="sku-card" data-stock="0" data-search="double a premium a3 80 gsm (1 ream) dbl-a3-1r b00ob6sj5w"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B00OB6SJ5W.webp" alt="Double A Premium A3 Paper 80 GSM – 1 Ream" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBL-A3-1R</span><span class="sku-badge req">On Request</span></div>
   <h3>Double A Premium A3 Paper 80 GSM – 1 Ream</h3>
@@ -748,7 +785,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B00OB6SJ5W" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Double A Premium A3 Paper 80 GSM – 1 Ream" data-sku="DBL-A3-1R">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="double a a3 paper – box of 5 reams dbl-a4-b5 b0fp9sfyzv">
+</article><article class="sku-card" data-desc="Upgrade your printing experience with Double A A3 Copy Paper, the trusted choice for professionals, schools, and home offices. Known worldwide for its superior smoothness and brightness, this high-quality 80 GSM paper ensures sharp text, vibrant colors, and a flawless printing finish every time. Whether you’re printing important business…" data-stock="0" data-search="double a a3 paper – box of 5 reams dbl-a4-b5 b0fp9sfyzv"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/DBL-A4-B5.webp" alt="Double A A3 Paper – Box of 5 Reams" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBL-A4-B5</span><span class="sku-badge req">On Request</span></div>
   <h3>Double A A3 Paper – Box of 5 Reams</h3>
@@ -756,7 +793,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FP9SFYZV" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Double A A3 Paper – Box of 5 Reams" data-sku="DBL-A4-B5">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="double a a4 paper – box of 5 reams dbl-a4-b5-o b0frjtc6g9">
+</article><article class="sku-card" data-desc="Upgrade your printing experience with Double A A4 Copy Paper, the trusted choice for professionals, schools, and home offices. Known worldwide for its superior smoothness and brightness, this high-quality 80 GSM paper ensures sharp text, vibrant colors, and a flawless printing finish every time. Whether you’re printing important business…" data-stock="1" data-search="double a a4 paper – box of 5 reams dbl-a4-b5-o b0frjtc6g9"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/DBL-A4-B5-O.webp" alt="Double A A4 Paper – Box of 5 Reams" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBL-A4-B5-O</span><span class="sku-badge in">In Stock</span></div>
   <h3>Double A A4 Paper – Box of 5 Reams</h3>
@@ -764,7 +801,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FRJTC6G9" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Double A A4 Paper – Box of 5 Reams" data-sku="DBL-A4-B5-O">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="hp everyday a4 printer paper 75gsm – 5 reams hp-a4-5bx b0frrdmrfz">
+</article><article class="sku-card" data-desc="Engineered for everyday excellence, HP Everyday A4 Printer Paper is the reliable choice for smooth printing at home, school, and office environments. Backed by HP’s trusted expertise in print technology, this paper delivers consistent performance, sharp text, and clean results across printers, copiers, and fax machines. Crafted to…" data-stock="1" data-search="hp everyday a4 printer paper 75gsm – 5 reams hp-a4-5bx b0frrdmrfz"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/HP-A4-5BX.webp" alt="HP Everyday A4 Paper 75 GSM – Box of 5 Reams" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">HP-A4-5BX</span><span class="sku-badge in">In Stock</span></div>
   <h3>HP Everyday A4 Paper 75 GSM – Box of 5 Reams</h3>
@@ -772,7 +809,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FRRDMRFZ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="HP Everyday A4 Paper 75 GSM – Box of 5 Reams" data-sku="HP-A4-5BX">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="hp everyday a4 paper 75gsm – 1 ream hp-a4-75gsm-1rm b0spbh1a8">
+</article><article class="sku-card" data-stock="1" data-search="hp everyday a4 paper 75gsm – 1 ream hp-a4-75gsm-1rm b0spbh1a8"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/HP-A4-5BX.webp" alt="HP Everyday A4 Paper 75 GSM – 1 Ream" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">HP-A4-75GSM-1RM</span><span class="sku-badge in">In Stock</span></div>
   <h3>HP Everyday A4 Paper 75 GSM – 1 Ream</h3>
@@ -780,7 +817,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0SPBH1A8" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="HP Everyday A4 Paper 75 GSM – 1 Ream" data-sku="HP-A4-75GSM-1RM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="hp everyday a4 paper 75gsm – 5 ream carton hp-a4-75gsm-5r b002vpd1ai">
+</article><article class="sku-card" data-stock="0" data-search="hp everyday a4 paper 75gsm – 5 ream carton hp-a4-75gsm-5r b002vpd1ai"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B002VPD1AI.webp" alt="HP Everyday A4 Paper 75 GSM – 5 Ream Carton" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">HP-A4-75GSM-5R</span><span class="sku-badge req">On Request</span></div>
   <h3>HP Everyday A4 Paper 75 GSM – 5 Ream Carton</h3>
@@ -788,7 +825,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B002VPD1AI" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="HP Everyday A4 Paper 75 GSM – 5 Ream Carton" data-sku="HP-A4-75GSM-5R">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="hp everyday a4 paper 75gsm – 1 ream (variant) hp-a4-75gsm-5ra b00spbh1a8">
+</article><article class="sku-card" data-stock="0" data-search="hp everyday a4 paper 75gsm – 1 ream (variant) hp-a4-75gsm-5ra b00spbh1a8"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B00SPBH1A8.webp" alt="HP Everyday A4 Paper 75 GSM – 1 Ream (Single Pack)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">HP-A4-75GSM-5RA</span><span class="sku-badge req">On Request</span></div>
   <h3>HP Everyday A4 Paper 75 GSM – 1 Ream (Single Pack)</h3>
@@ -796,7 +833,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B00SPBH1A8" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="HP Everyday A4 Paper 75 GSM – 1 Ream (Single Pack)" data-sku="HP-A4-75GSM-5RA">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="isopack a5 copy paper 80 gsm – 5 reams iso-a5-5rm b0hrpjw86h">
+</article><article class="sku-card" data-desc="Upgrade your office and clinic operations with ISOPACK A5 80 GSM Multipurpose Copy Paper. Precision-cut to 148 x 210 mm, this premium bright white paper delivers reliable, jam-free high-speed performance across laser printers, inkjet copiers, and fax machines. Pack contains 5 reams (2,500 total sheets)." data-stock="1" data-search="isopack a5 copy paper 80 gsm – 5 reams iso-a5-5rm b0hrpjw86h"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0HRPJW86H.webp" alt="ISOPACK A5 Copy Paper 80 GSM – 5 Reams" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">ISO-A5-5RM</span><span class="sku-badge in">In Stock</span></div>
   <h3>ISOPACK A5 Copy Paper 80 GSM – 5 Reams</h3>
@@ -804,7 +841,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HRPJW86H" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="ISOPACK A5 Copy Paper 80 GSM – 5 Reams" data-sku="ISO-A5-5RM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="isopack a5 copy paper 80 gsm – 10 reams iso-a5-10rm b0hrpwhy1z">
+</article><article class="sku-card" data-desc="Upgrade your office and clinic operations with ISOPACK A5 80 GSM Multipurpose Copy Paper. Precision-cut to 148 x 210 mm, this premium bright white paper delivers reliable, jam-free high-speed performance across laser printers, inkjet copiers, and fax machines. Pack contains 10 reams (5,000 total sheets)." data-stock="1" data-search="isopack a5 copy paper 80 gsm – 10 reams iso-a5-10rm b0hrpwhy1z"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0HRPWHY1Z.webp" alt="ISOPACK A5 Copy Paper 80 GSM – 10 Reams" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">ISO-A5-10RM</span><span class="sku-badge in">In Stock</span></div>
   <h3>ISOPACK A5 Copy Paper 80 GSM – 10 Reams</h3>
@@ -812,7 +849,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HRPWHY1Z" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="ISOPACK A5 Copy Paper 80 GSM – 10 Reams" data-sku="ISO-A5-10RM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="isopack a5 copy paper 80 gsm – 20 reams iso-a5-20rm b0hrpml8jj">
+</article><article class="sku-card" data-desc="Upgrade your office and clinic operations with ISOPACK A5 80 GSM Multipurpose Copy Paper. Precision-cut to 148 x 210 mm, this premium bright white paper delivers reliable, jam-free high-speed performance across laser printers, inkjet copiers, and fax machines. Pack contains 20 reams (10,000 total sheets)." data-stock="1" data-search="isopack a5 copy paper 80 gsm – 20 reams iso-a5-20rm b0hrpml8jj"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0HRPML8JJ.webp" alt="ISOPACK A5 Copy Paper 80 GSM – 20 Reams" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">ISO-A5-20RM</span><span class="sku-badge in">In Stock</span></div>
   <h3>ISOPACK A5 Copy Paper 80 GSM – 20 Reams</h3>
@@ -820,7 +857,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HRPML8JJ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="ISOPACK A5 Copy Paper 80 GSM – 20 Reams" data-sku="ISO-A5-20RM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="jk copier a3 paper – box of 5 reams jk-a3-b5 b0fp9w6jxg">
+</article><article class="sku-card" data-desc="Upgrade your printing experience with Double A A3 Copy Paper, the trusted choice for professionals, schools, and home offices. Known worldwide for its superior smoothness and brightness, this high-quality 80 GSM paper ensures sharp text, vibrant colors, and a flawless printing finish every time. Whether you’re printing important business…" data-stock="0" data-search="jk copier a3 paper – box of 5 reams jk-a3-b5 b0fp9w6jxg"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/JK-A3-B5.webp" alt="JK Copier A3 Paper 80 GSM – Box of 5 Reams" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">JK-A3-B5</span><span class="sku-badge req">On Request</span></div>
   <h3>JK Copier A3 Paper 80 GSM – Box of 5 Reams</h3>
@@ -828,7 +865,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FP9W6JXG" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="JK Copier A3 Paper 80 GSM – Box of 5 Reams" data-sku="JK-A3-B5">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="jk copier a4 80 gsm – box of 5 reams jk-a4-5rms b0cxxxsxpl">
+</article><article class="sku-card" data-stock="1" data-search="jk copier a4 80 gsm – box of 5 reams jk-a4-5rms b0cxxxsxpl"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0CXXXSXPL.webp" alt="JK Copier A4 Paper 80 GSM – Box of 5 Reams" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">JK-A4-5RMS</span><span class="sku-badge in">In Stock</span></div>
   <h3>JK Copier A4 Paper 80 GSM – Box of 5 Reams</h3>
@@ -836,7 +873,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0CXXXSXPL" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="JK Copier A4 Paper 80 GSM – Box of 5 Reams" data-sku="JK-A4-5RMS">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="omnia a3 copy paper 80 gsm – box of 5 reams omn-a3-b5 b0hbq811hr">
+</article><article class="sku-card" data-desc="Upgrade your printing experience with Double A A3 Copy Paper, the trusted choice for professionals, schools, and home offices. Known worldwide for its superior smoothness and brightness, this high-quality 80 GSM paper ensures sharp text, vibrant colors, and a flawless printing finish every time. Whether you’re printing important business…" data-stock="1" data-search="omnia a3 copy paper 80 gsm – box of 5 reams omn-a3-b5 b0hbq811hr"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0HBQ811HR.webp" alt="OMNIA A3 Copy Paper 80 GSM – Box of 5 Reams" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">OMN-A3-B5</span><span class="sku-badge in">In Stock</span></div>
   <h3>OMNIA A3 Copy Paper 80 GSM – Box of 5 Reams</h3>
@@ -844,7 +881,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HBQ811HR" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="OMNIA A3 Copy Paper 80 GSM – Box of 5 Reams" data-sku="OMN-A3-B5">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="maram red a4 copy paper 80 gsm – box of 5 reams prj-a4-5bx b0fjrrqrnx">
+</article><article class="sku-card" data-desc="Engineered for excellence, PROJECTA A4 Copy Paper is the ideal choice for high-performance printing in professional and personal environments. Manufactured in Russia by the renowned JSC Syktyvkarskiy LPK using advanced European technology, this paper guarantees consistent quality, eco-conscious production, and flawless results. Crafted…" data-stock="1" data-search="maram red a4 copy paper 80 gsm – box of 5 reams prj-a4-5bx b0fjrrqrnx"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FJRRQRNX.webp" alt="MARAM Red A4 Copy Paper 80 GSM – Box of 5 Reams" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">PRJ-A4-5BX</span><span class="sku-badge in">In Stock</span></div>
   <h3>MARAM Red A4 Copy Paper 80 GSM – Box of 5 Reams</h3>
@@ -863,7 +900,7 @@
     <a class="all-sec-link" href="products/tools-hardware.html">View Category →</a>
   </div>
   <div class="sku-grid">
-<article class="sku-card" data-stock="0" data-search="stanley stht10323-800 snap off knife 18mm stnly-18mm b07j4r74p5">
+<article class="sku-card" data-stock="0" data-search="stanley stht10323-800 snap off knife 18mm stnly-18mm b07j4r74p5"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B07J4R74P5.webp" alt="Stanley® STHT10323-800 Snap-Off Knife 18mm" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">STNLY-18mm</span><span class="sku-badge req">On Request</span></div>
   <h3>Stanley® STHT10323-800 Snap-Off Knife 18mm</h3>
@@ -871,7 +908,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B07J4R74P5" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Stanley® STHT10323-800 Snap-Off Knife 18mm" data-sku="STNLY-18mm">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="stanley torpedo level 20cm stnly-200mm-lvl b0001grvaa">
+</article><article class="sku-card" data-desc="Level up your craft with the Stanley 200mm (8-Inch) Torpedo Level (Model 0-42-294). Built for both professional tradesmen and DIY enthusiasts, this compact spirit level features a lightweight, injection-molded ABS plastic body designed for maximum durability and easy portability in tight spots. It is equipped with three clear, tubular…" data-stock="0" data-search="stanley torpedo level 20cm stnly-200mm-lvl b0001grvaa"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0001GRVAA.webp" alt="Stanley® Torpedo Level 20cm" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">STNLY-200mm-LVL</span><span class="sku-badge req">On Request</span></div>
   <h3>Stanley® Torpedo Level 20cm</h3>
@@ -879,7 +916,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0001GRVAA" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Stanley® Torpedo Level 20cm" data-sku="STNLY-200mm-LVL">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="stanley 5-pieces heavy duty knife blade (0-11-921) stnly-5pcs-knf-bld-921 b0001iwdce">
+</article><article class="sku-card" data-stock="1" data-search="stanley 5-pieces heavy duty knife blade (0-11-921) stnly-5pcs-knf-bld-921 b0001iwdce"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0001IWDCE.webp" alt="Stanley® 0-11-921 Heavy Duty Knife Blades – Pack of 5" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">STNLY-5PCS-KNF-BLD-921</span><span class="sku-badge in">In Stock</span></div>
   <h3>Stanley® 0-11-921 Heavy Duty Knife Blades – Pack of 5</h3>
@@ -887,7 +924,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0001IWDCE" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Stanley® 0-11-921 Heavy Duty Knife Blades – Pack of 5" data-sku="STNLY-5PCS-KNF-BLD-921">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="stanley measuring tape 5m stnly-mt-5m b07blz8shk">
+</article><article class="sku-card" data-stock="1" data-search="stanley measuring tape 5m stnly-mt-5m b07blz8shk"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B07BLZ8SHK.webp" alt="Stanley® Measuring Tape 5m" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">STNLY-MT-5M</span><span class="sku-badge in">In Stock</span></div>
   <h3>Stanley® Measuring Tape 5m</h3>
@@ -895,7 +932,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B07BLZ8SHK" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Stanley® Measuring Tape 5m" data-sku="STNLY-MT-5M">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="aoura 5-piece utility knife set jml-uknfe-2pc b0h2n7xw5p">
+</article><article class="sku-card" data-desc="The Jumlee Utility Knife is a professional-grade heavy-duty box cutter built for the demands of construction, trades, and everyday cutting tasks. Designed with a retractable razor blade mechanism, this knife offers both safety and convenience, allowing you to extend or retract the blade with ease when not in use. The sturdy, ergonomic…" data-stock="0" data-search="aoura 5-piece utility knife set jml-uknfe-2pc b0h2n7xw5p"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H2N7XW5P.webp" alt="AOURA 5-Piece Utility Knife Set" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">JML-UKNFE-2PC</span><span class="sku-badge req">On Request</span></div>
   <h3>AOURA 5-Piece Utility Knife Set</h3>
@@ -903,7 +940,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H2N7XW5P" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 5-Piece Utility Knife Set" data-sku="JML-UKNFE-2PC">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="jumlee hp heavy duty retractable utility knife vrl-knf-utl5 b0h3qm8m4f">
+</article><article class="sku-card" data-desc="The Jumlee Utility Knife is a professional-grade heavy-duty box cutter built for the demands of construction, trades, and everyday cutting tasks. Designed with a retractable razor blade mechanism, this knife offers both safety and convenience, allowing you to extend or retract the blade with ease when not in use. The sturdy, ergonomic…" data-stock="0" data-search="jumlee hp heavy duty retractable utility knife vrl-knf-utl5 b0h3qm8m4f"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H3QM8M4F.webp" alt="Jumlee HP Heavy Duty Retractable Utility Knife" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">VRL-KNF-UTL5</span><span class="sku-badge req">On Request</span></div>
   <h3>Jumlee HP Heavy Duty Retractable Utility Knife</h3>
@@ -911,7 +948,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H3QM8M4F" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Jumlee HP Heavy Duty Retractable Utility Knife" data-sku="VRL-KNF-UTL5">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="desk essentials screws &amp; nails assortment kit (8 types) de-ns01 b0fh75b1d6">
+</article><article class="sku-card" data-stock="0" data-search="desk essentials screws &amp; nails assortment kit (8 types) de-ns01 b0fh75b1d6"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FHB1C6NY.webp" alt="DESK ESSENTIALS Screws &amp; Nails Assortment Kit (8 Types)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DE-NS01</span><span class="sku-badge req">On Request</span></div>
   <h3>DESK ESSENTIALS Screws &amp; Nails Assortment Kit (8 Types)</h3>
@@ -919,7 +956,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FH75B1D6" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="DESK ESSENTIALS Screws &amp; Nails Assortment Kit (8 Types)" data-sku="DE-NS01">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="accureth 200 pcs screws &amp; nails kit (8 types) de-nss01 b0fhb1c6ny">
+</article><article class="sku-card" data-desc="Upgrade your toolkit with this all-in-one Self-Drilling Screw and Nail Assortment Kit, featuring 8 essential types of high-quality fasteners for wood, wall, and general-purpose use. Whether you&#x27;re hanging shelves, assembling furniture, or handling DIY home repairs, this set provides the perfect combination of durability, convenience, and…" data-stock="0" data-search="accureth 200 pcs screws &amp; nails kit (8 types) de-nss01 b0fhb1c6ny"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FHB1C6NY.webp" alt="ACCURETH 200 Pcs Screws &amp; Nails Kit (8 Types)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DE-NSS01</span><span class="sku-badge req">On Request</span></div>
   <h3>ACCURETH 200 Pcs Screws &amp; Nails Kit (8 Types)</h3>
@@ -927,7 +964,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FHB1C6NY" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="ACCURETH 200 Pcs Screws &amp; Nails Kit (8 Types)" data-sku="DE-NSS01">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="laser protective lens d18x2mm 1064nm – pack of 3 lpl-ag-d18-2mm-15pcs b0h34rbkn7">
+</article><article class="sku-card" data-desc="This Laser Protective Lens is a precision-engineered optical component designed for use with 1000–3000W 4-in-1 handheld laser welding machines. Measuring 18mm in diameter and 2mm in thickness, this compact yet robust lens offers reliable protection for your laser system&#x27;s internal optics during welding operations. Compatible with a…" data-stock="1" data-search="laser protective lens d18x2mm 1064nm – pack of 3 lpl-ag-d18-2mm-15pcs b0h34rbkn7"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/laser-lens-1.webp" alt="AOURA Laser Protective Lens D18×2mm 1064nm – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">LPL-AG-D18-2MM-15PCS</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Laser Protective Lens D18×2mm 1064nm – Pack of 3</h3>
@@ -935,7 +972,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H34RBKN7" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Laser Protective Lens D18×2mm 1064nm – Pack of 3" data-sku="LPL-AG-D18-2MM-15PCS">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura laser protective lens d18x2mm 1064nm – pack of 2 lpl-ag-d18-2mm-2pcs b0h3qz7g6l">
+</article><article class="sku-card" data-desc="Upgrade and protect your laser welding equipment with the Aoura Laser Protective Lens D18 x 2mm 1064nm, a high-quality replacement window glass designed for handheld fiber laser welding machines. Engineered for compatibility with most 1000W, 1500W, 2000W, and 3000W fiber laser welders, this protective lens provides reliable performance…" data-stock="1" data-search="aoura laser protective lens d18x2mm 1064nm – pack of 2 lpl-ag-d18-2mm-2pcs b0h3qz7g6l"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/laser-lens-1.webp" alt="AOURA Laser Protective Lens D18×2mm 1064nm – Pack of 2" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">LPL-AG-D18-2MM-2PCS</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA Laser Protective Lens D18×2mm 1064nm – Pack of 2</h3>
@@ -954,7 +991,7 @@
     <a class="all-sec-link" href="products/tissues-hygiene.html">View Category →</a>
   </div>
   <div class="sku-grid">
-<article class="sku-card" data-stock="0" data-search="toilet paper rolls – 50 rolls (400 sheets/roll) tr400-50r2 b0h3x1lpfx">
+<article class="sku-card" data-desc="Bulk 2-ply toilet paper rolls (50 Rolls × 400 Sheets (20,000 Sheets Total)) engineered for softness, strength, and commercial value. Septic-safe, absorbent, and hygienically packed for offices, hotels, restaurants, clinics, and homes." data-stock="0" data-search="toilet paper rolls – 50 rolls (400 sheets/roll) tr400-50r2 b0h3x1lpfx"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H3X1LPFX.webp" alt="Toilet Paper Rolls – 50 Rolls (400 Sheets/Roll)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">TR400-50R2</span><span class="sku-badge req">On Request</span></div>
   <h3>Toilet Paper Rolls – 50 Rolls (400 Sheets/Roll)</h3>
@@ -962,7 +999,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H3X1LPFX" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Toilet Paper Rolls – 50 Rolls (400 Sheets/Roll)" data-sku="TR400-50R2">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="zaina tissues 600 sheets (pack of 30 boxes) zna-nyl-600-30pk b0hj419rfj">
+</article><article class="sku-card" data-desc="Experience superior softness, absorbency, and hygiene with our 2-ply facial tissue paper. Crafted for premium comfort, these gentle yet durable disposable tissues are perfect for sensitive skin, everyday facial care, and hand drying. Each highly absorbent sheet quickly soaks up moisture to keep your hands and face clean and dry. This…" data-stock="1" data-search="zaina tissues 600 sheets (pack of 30 boxes) zna-nyl-600-30pk b0hj419rfj"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0HJ419RFJ.webp" alt="Zaina Facial Tissues 600 Sheets – Pack of 30 Boxes" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">ZNA-NYL-600-30PK</span><span class="sku-badge in">In Stock</span></div>
   <h3>Zaina Facial Tissues 600 Sheets – Pack of 30 Boxes</h3>
@@ -981,7 +1018,7 @@
     <a class="all-sec-link" href="products/thermal-labels-stationery.html">View Category →</a>
   </div>
   <div class="sku-grid">
-<article class="sku-card" data-stock="1" data-search="aoura 110×50 mm thermal label rolls – 50 rolls jcr-110x50-50r b0h4x37k7q">
+<article class="sku-card" data-desc="Power your logistics dispatch, courier shipping, and commercial operations with AOURA 110×50 mm Continuous Direct Thermal Paper Rolls. Packed in a wholesale box of 50 rolls, this bulk supply is tailored for high-volume shipping departments, 3PL logistics warehouses, commercial freight hubs, and wide-format retail POS weighing stations.…" data-stock="1" data-search="aoura 110×50 mm thermal label rolls – 50 rolls jcr-110x50-50r b0h4x37k7q"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H4X37K7Q.webp" alt="AOURA 110×50mm Thermal Label Rolls – 50 Rolls" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">JCR-110x50-50R</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 110×50mm Thermal Label Rolls – 50 Rolls</h3>
@@ -989,7 +1026,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H4X37K7Q" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 110×50mm Thermal Label Rolls – 50 Rolls" data-sku="JCR-110x50-50R">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 58x39 mm label rolls – 700 labels stkr-vr-800 b0frrl4zcs">
+</article><article class="sku-card" data-desc="Maximize retail efficiency and supermarket checkout speed with AOURA 58×39 mm Direct Thermal Scale Label Rolls. Supplied in a heavy-duty commercial master carton containing 60 rolls (800 labels per roll, giving 48,000 labels total per box), this bulk package delivers unbeatable wholesale economy for busy supermarkets, hypermarkets,…" data-stock="1" data-search="aoura 58x39 mm label rolls – 700 labels stkr-vr-800 b0frrl4zcs"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FRRL4ZCS.webp" alt="AOURA 58×39mm Thermal Label Roll – 700 Labels" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">STKR-VR-800</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 58×39mm Thermal Label Roll – 700 Labels</h3>
@@ -997,7 +1034,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FRRL4ZCS" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 58×39mm Thermal Label Roll – 700 Labels" data-sku="STKR-VR-800">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 38×25 mm thermal barcode labels – 1000 labels stkr-vr38-1000 b0frr73klk">
+</article><article class="sku-card" data-desc="Streamline your e-commerce fulfillment and inventory tracking with AOURA 38×25 mm (1.5&quot; × 1&quot;) Direct Thermal Barcode Labels. Packed in a full master carton of 60 rolls with 1,000 labels per roll (60,000 labels total per box), this commercial bulk pack provides extraordinary value for logistics warehouses, Amazon FBA prep hubs, retail…" data-stock="1" data-search="aoura 38×25 mm thermal barcode labels – 1000 labels stkr-vr38-1000 b0frr73klk"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0FRR73KLK.webp" alt="AOURA 38×25mm Thermal Barcode Labels – 1000 Labels" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">STKR-VR38-1000</span><span class="sku-badge in">In Stock</span></div>
   <h3>AOURA 38×25mm Thermal Barcode Labels – 1000 Labels</h3>
@@ -1005,7 +1042,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FRR73KLK" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 38×25mm Thermal Barcode Labels – 1000 Labels" data-sku="STKR-VR38-1000">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="aoura 57x40 mm thermal label rolls – 10 rolls trml-48-10 b0h5rq3wx2">
+</article><article class="sku-card" data-desc="Upgrade your POS receipt printing with AOURA 57x40 mm Premium 55 GSM Thermal Paper Rolls. Specially engineered for all UAE credit card and payment terminals including Network International, Geidea, Ingenico, Verifone, Sunmi, and Pax. Each roll provides high-density, jam-free thermal printing with dark, fade-resistant text. 100% BPA-Free…" data-stock="0" data-search="aoura 57x40 mm thermal label rolls – 10 rolls trml-48-10 b0h5rq3wx2"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H5RQ3WX2.webp" alt="AOURA 57×40mm Thermal Label Rolls – 10 Rolls" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">TRML-48-10</span><span class="sku-badge req">On Request</span></div>
   <h3>AOURA 57×40mm Thermal Label Rolls – 10 Rolls</h3>
@@ -1013,7 +1050,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H5RQ3WX2" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 57×40mm Thermal Label Rolls – 10 Rolls" data-sku="TRML-48-10">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="enpitsu glue stick 36g – box of 24 (12p) enp-gs-ag-12p b0h6gz818f">
+</article><article class="sku-card" data-desc="The ENPITSU Glue Stick is a reliable and versatile adhesive solution, perfect for school projects, office tasks, and creative crafts alike. Each stick weighs 36g and comes in a convenient pack of 12, ensuring you always have a spare on hand. Specially formulated to be non-toxic and washable, this glue stick is safe for children and…" data-stock="1" data-search="enpitsu glue stick 36g – box of 24 (12p) enp-gs-ag-12p b0h6gz818f"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6GZ818F.webp" alt="ENPITSU Glue Stick 36g – Box of 24 (12P)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">ENP-GS-AG-12P</span><span class="sku-badge in">In Stock</span></div>
   <h3>ENPITSU Glue Stick 36g – Box of 24 (12P)</h3>
@@ -1021,7 +1058,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6GZ818F" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="ENPITSU Glue Stick 36g – Box of 24 (12P)" data-sku="ENP-GS-AG-12P">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="enpitsu glue stick 36g – box of 24 (24p) enp-gs-ag-24p b0h6gz818f">
+</article><article class="sku-card" data-desc="The ENPITSU Glue Stick is a reliable and versatile adhesive solution, perfect for school projects, office tasks, and creative crafts alike. Each stick weighs 36g and comes in a convenient pack of 12, ensuring you always have a spare on hand. Specially formulated to be non-toxic and washable, this glue stick is safe for children and…" data-stock="1" data-search="enpitsu glue stick 36g – box of 24 (24p) enp-gs-ag-24p b0h6gz818f"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/B0H6GZ818F.webp" alt="ENPITSU Glue Stick 36g – Box of 24 (24P)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">ENP-GS-AG-24P</span><span class="sku-badge in">In Stock</span></div>
   <h3>ENPITSU Glue Stick 36g – Box of 24 (24P)</h3>
@@ -1029,7 +1066,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6GZ818F" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="ENPITSU Glue Stick 36g – Box of 24 (24P)" data-sku="ENP-GS-AG-24P">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="deli 3891 laminator machine (a4) dl-lm-3891 b0g4k1jyq1">
+</article><article class="sku-card" data-desc="The DELI 3891 A4 &amp; A3 Laminator Machine is a reliable, medium-duty laminating solution designed for home, school, and office use. Engineered for smooth performance, this laminator supports 80–200 micron pouches, delivering crisp, bubble-free results every time. Whether you&#x27;re protecting important documents or creating vibrant visual…" data-stock="0" data-search="deli 3891 laminator machine (a4) dl-lm-3891 b0g4k1jyq1"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="images/DL-LM-3891.webp" alt="DELI 3891 Laminator Machine (A4)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DL-LM-3891</span><span class="sku-badge req">On Request</span></div>
   <h3>DELI 3891 Laminator Machine (A4)</h3>
@@ -1162,6 +1199,116 @@
   });
   enqClose.addEventListener('click',function(){enqModal.classList.remove('open');});document.addEventListener('keydown',function(e){if(e.key==='Escape'){enqModal.classList.remove('open');if(drawer)drawer.classList.remove('open');}});
   enqModal.addEventListener('click',function(e){if(e.target===enqModal)enqModal.classList.remove('open');});
+})();
+</script>
+
+<div class="qv-backdrop" id="qvModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" aria-hidden="true">
+  <div class="qv-dialog">
+    <button type="button" class="qv-close" id="qvClose" aria-label="Close product details">&times;</button>
+    <div class="qv-media"><img id="qvImg" src="" alt="" loading="lazy" decoding="async"/></div>
+    <div class="qv-body">
+      <div class="qv-meta">
+        <span class="qv-chip" id="qvStock"></span>
+        <span class="qv-chip" id="qvSku"></span>
+        <span class="qv-chip" id="qvAsin"></span>
+      </div>
+      <h3 class="qv-title" id="qvTitle"></h3>
+      <p class="qv-desc" id="qvDesc"></p>
+      <div class="qv-trust">
+        <span>Dubai &amp; Sharjah Stock</span>
+        <span>UAE-Wide Delivery</span>
+        <span>B2B VAT Invoice</span>
+      </div>
+      <div class="qv-actions">
+        <a class="btn-quote" id="qvAmazon" href="#" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        <button type="button" class="btn-email" id="qvEnquire">Enquire Now</button>
+      </div>
+      <a class="qv-guide-link" id="qvGuide" href="#" hidden>View Full Specs &amp; Guide &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script id="qvScript">
+(function(){
+  var qv=document.getElementById('qvModal');
+  if(!qv)return;
+  var qvClose=document.getElementById('qvClose');
+  var qvImg=document.getElementById('qvImg');
+  var qvStock=document.getElementById('qvStock');
+  var qvSku=document.getElementById('qvSku');
+  var qvAsin=document.getElementById('qvAsin');
+  var qvTitle=document.getElementById('qvTitle');
+  var qvDesc=document.getElementById('qvDesc');
+  var qvAmazon=document.getElementById('qvAmazon');
+  var qvEnquire=document.getElementById('qvEnquire');
+  var qvGuide=document.getElementById('qvGuide');
+  var activeCard=null;
+
+  function openQV(card){
+    activeCard=card;
+    var img=card.querySelector('.sp-img-wrap img');
+    var h2=card.querySelector('h2');
+    var skuEl=card.querySelector('.sku-code');
+    var badge=card.querySelector('.sku-badge');
+    var amz=card.querySelector('.sku-actions a.btn-quote');
+    var enqBtn=card.querySelector('.sku-actions button.enq-trigger');
+    var guideA=card.querySelector('.sp-img-wrap a, h2 a');
+
+    var title=(enqBtn&&enqBtn.dataset.title)||(h2?h2.textContent.trim():'');
+    var sku=(enqBtn&&enqBtn.dataset.sku)||(skuEl?skuEl.textContent.trim():'');
+    var amzHref=amz?amz.getAttribute('href'):'';
+    var asinMatch=amzHref.match(/\/dp\/([A-Z0-9]{10})/);
+    var asin=asinMatch?asinMatch[1]:'';
+    var desc=card.dataset.desc||'Genuine UAE-stocked product available for single-unit orders on Amazon.ae or wholesale B2B quotes delivered across Dubai, Sharjah, and all Emirates.';
+
+    if(img){qvImg.setAttribute('src',img.getAttribute('src')||'');qvImg.setAttribute('alt',title);}
+    qvTitle.textContent=title;
+    qvDesc.textContent=desc;
+
+    var inStock=badge&&badge.classList.contains('in');
+    qvStock.textContent=badge?badge.textContent.trim():(card.dataset.stock==='1'?'In Stock':'On Request');
+    qvStock.className='qv-chip'+(inStock?' in':'');
+    qvSku.textContent=sku?'SKU: '+sku:'';
+    qvSku.hidden=!sku;
+    qvAsin.textContent=asin?'ASIN: '+asin:'';
+    qvAsin.hidden=!asin;
+
+    if(amzHref){qvAmazon.setAttribute('href',amzHref);qvAmazon.hidden=false;}else{qvAmazon.hidden=true;}
+
+    if(guideA){qvGuide.setAttribute('href',guideA.getAttribute('href'));qvGuide.hidden=false;}
+    else{qvGuide.hidden=true;}
+
+    qv.classList.add('open');
+    qv.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+
+  function closeQV(){
+    qv.classList.remove('open');
+    qv.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+
+  document.addEventListener('click',function(e){
+    var card=e.target.closest('.sku-card');
+    if(!card)return;
+    // Let direct Buy on Amazon / Enquire Now buttons behave normally
+    if(e.target.closest('.sku-actions'))return;
+    // Intercept image/title clicks to open fancy Quick View modal
+    if(e.target.closest('a'))e.preventDefault();
+    openQV(card);
+  });
+
+  qvEnquire.addEventListener('click',function(){
+    if(!activeCard)return;
+    var btn=activeCard.querySelector('.enq-trigger');
+    closeQV();
+    if(btn)btn.click();
+  });
+
+  qvClose.addEventListener('click',closeQV);
+  qv.addEventListener('click',function(e){if(e.target===qv)closeQV();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&qv.classList.contains('open'))closeQV();});
 })();
 </script>
 </body>

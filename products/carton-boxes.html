@@ -176,6 +176,43 @@
   #location .reveal[style*="min-height: 350px"]{min-height:220px !important}
   section#insights{padding:44px 14px !important}
 }
+
+/* Fancy Product Quick View Modal */
+.sku-card{cursor:pointer}
+.sku-card .qv-hint{position:absolute;top:14px;right:14px;z-index:2;background:rgba(255,255,255,.92);border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.62rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--black);opacity:0;transform:translateY(-4px);transition:opacity .22s ease,transform .22s ease;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+@media(hover:hover){.sku-card:hover .qv-hint{opacity:1;transform:translateY(0)}}
+.qv-backdrop{position:fixed;inset:0;background:rgba(10,10,10,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:2100;display:none;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .24s ease}
+.qv-backdrop.open{display:flex;opacity:1}
+.qv-dialog{background:var(--white);border:1px solid rgba(0,0,0,.08);border-radius:22px;max-width:860px;width:100%;max-height:90dvh;overflow:hidden;box-shadow:0 32px 80px rgba(0,0,0,.28),0 4px 16px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1.15fr;position:relative;transform:translateY(18px) scale(.96);opacity:0;transition:transform .28s cubic-bezier(.16,1,.3,1),opacity .24s ease}
+.qv-backdrop.open .qv-dialog{transform:translateY(0) scale(1);opacity:1}
+.qv-close{position:absolute;top:14px;right:14px;z-index:5;width:38px;height:38px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.94);color:var(--black);font-size:1.3rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .18s,transform .18s}
+.qv-close:hover{background:var(--black);color:var(--white);transform:rotate(90deg)}
+.qv-media{background:linear-gradient(145deg,#fafafa 0%,#f0f1f3 100%);display:flex;align-items:center;justify-content:center;padding:34px;position:relative;min-height:320px}
+.qv-media img{max-width:100%;max-height:340px;object-fit:contain;filter:drop-shadow(0 16px 32px rgba(0,0,0,.1));transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.qv-media:hover img{transform:scale(1.04)}
+.qv-body{padding:34px 32px 30px;display:flex;flex-direction:column;overflow-y:auto;max-height:90dvh}
+.qv-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;padding-right:36px}
+.qv-chip{font-size:.66rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--grey-100);color:var(--grey-600)}
+.qv-chip.in{background:#eef9f2;color:#146c37}
+.qv-title{font-family:var(--font-display);font-size:clamp(1.25rem,2.2vw,1.65rem);font-weight:500;line-height:1.22;color:var(--black);margin-bottom:14px}
+.qv-desc{font-size:.9rem;line-height:1.68;color:var(--grey-600);margin-bottom:18px}
+.qv-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.qv-trust span{background:var(--grey-100);border:1px solid var(--border);border-radius:10px;padding:9px 8px;text-align:center;font-size:.7rem;font-weight:500;color:var(--black);line-height:1.3}
+.qv-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.qv-actions .btn-quote,.qv-actions .btn-email{min-height:46px;font-size:.76rem;font-weight:600;cursor:pointer}
+.qv-guide-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;padding:10px 16px;border-radius:999px;border:1px dashed rgba(0,0,0,.22);font-size:.76rem;font-weight:500;color:var(--black);transition:all .2s;text-decoration:none}
+.qv-guide-link:hover{border-style:solid;border-color:var(--black);background:var(--grey-100)}
+.qv-guide-link[hidden]{display:none}
+@media(max-width:740px){
+  .qv-backdrop{padding:10px;align-items:flex-end}
+  .qv-dialog{grid-template-columns:1fr;border-radius:20px 20px 14px 14px;max-height:92dvh}
+  .qv-media{min-height:190px;max-height:230px;padding:20px}
+  .qv-media img{max-height:175px}
+  .qv-body{padding:20px 18px 22px;max-height:calc(92dvh - 210px)}
+  .qv-trust{grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}
+  .qv-trust span{font-size:.64rem;padding:7px 4px}
+  .qv-actions{grid-template-columns:1fr}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://products.aouragrp.com/"}, {"@type": "ListItem", "position": 2, "name": "Carton & Gift Boxes", "item": "https://products.aouragrp.com/products/carton-boxes.html"}]}, {"@type": "ItemList", "name": "Carton & Gift Boxes", "numberOfItems": 13, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Thing", "name": "AOURA 20×17×17CM Small Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/20x17x17CM%20%7C%203%20Pcs.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Thing", "name": "AOURA 31×23×25CM Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/B0GZF3JM5H.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Thing", "name": "AOURA 45×45×23CM Heavy Duty Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/B0GZF4XTMG.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Thing", "name": "AOURA 45×45×70CM Tall Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/45x45x70%20%7C%203%20Pcs.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Thing", "name": "AOURA 53×40×13CM White Carton Boxes (XXL)", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/B0H72XF3KD.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Thing", "name": "AOURA 53×53×53CM Heavy Duty Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/53x53x53CM%20%7C%203%20Pcs.jpg"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Thing", "name": "AOURA 55×55×70CM Extra Large Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/55x55x70CM%20%7C%203%20Pcs.jpg"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Thing", "name": "AOURA 45×45×45CM Heavy Duty Carton Boxes – Pack of 10", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/DBX-002.jpg"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Thing", "name": "AOURA 60×50×40CM Heavy Duty Carton Boxes – Pack of 3", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/B0GSNYRPD7.jpg"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Thing", "name": "AOURA 45×30×20CM Heavy Duty Carton Boxes – Pack of 5", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/DBX-1185.jpg"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Thing", "name": "AOURA 40×34×33CM Heavy Duty Carton Boxes – Pack of 5", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/DBX-366.jpg"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Thing", "name": "AOURA 58×58×78CM Heavy Duty Carton Boxes – Pack of 5", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/DBX-995.jpg"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Thing", "name": "AOURA 65×40×35CM Heavy Duty Carton Boxes – Pack of 4", "url": "https://products.aouragrp.com/products/carton-boxes.html", "image": "https://products.aouragrp.com/images/I2-TO47-UAG6.jpg"}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What carton box sizes do you stock in Dubai & Sharjah?", "acceptedAnswer": {"@type": "Answer", "text": "We stock heavy-duty corrugated carton boxes from 20×17×17 cm up to 65×40×35 cm and 58×58×78 cm in our Dubai and Sharjah warehouses."}}, {"@type": "Question", "name": "Can businesses order wholesale carton boxes in bulk?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Email customer@aouragrp.com or click Enquire Now on any carton size for B2B wholesale pricing across the UAE. All emails are answered within 24 hours."}}, {"@type": "Question", "name": "Are these carton boxes suitable for Amazon FBA and Noon shipping?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, our corrugated cartons are heavy-duty single/double-wall shipping boxes designed for Amazon FBA, Noon, e-commerce, and commercial moving in the UAE."}}]}, {"@type": "WebPage", "url": "https://products.aouragrp.com/products/carton-boxes.html", "inLanguage": "en-AE", "publisher": {"@type": "Organization", "name": "Aoura Products", "url": "https://products.aouragrp.com/", "parentOrganization": {"@type": "Organization", "name": "Aoura Group", "url": "https://aouragrp.com/"}}}]}</script>
 <meta content="AE-DU" name="geo.region"/>
@@ -236,7 +273,7 @@
 <button id="stockBtn" class="cat-filter" type="button">In Stock Only</button>
 </div>
 <div class="sku-grid" id="grid">
-<article class="sku-card" data-stock="1" data-search="aoura 20×17×17cm small carton boxes – pack of 3 20x17x17cm | 3 pcs b0gzfbvlvg">
+<article class="sku-card" data-desc="AOURA 20×17×17CM Small Corrugated Carton Boxes (3-Pack) offer a compact, lightweight, and protective packaging solution tailored for e-commerce dispatch, courier shipping, and organizing small goods. Constructed from sturdy 3-ply single-wall corrugated board (4MM thickness), these small cubes prevent shifting and impact damage for…" data-stock="1" data-search="aoura 20×17×17cm small carton boxes – pack of 3 20x17x17cm | 3 pcs b0gzfbvlvg"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/20x17x17CM%20%7C%203%20Pcs.webp" alt="AOURA 20×17×17CM Small Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">20x17x17CM | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 20×17×17CM Small Carton Boxes – Pack of 3</h2>
@@ -244,7 +281,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZFBVLVG" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 20×17×17CM Small Carton Boxes – Pack of 3" data-sku="20x17x17CM | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 31×23×25cm carton boxes – pack of 3 31x23x25cm | 3 pcs b0gzf3jm5h">
+</article><article class="sku-card" data-desc="AOURA 31×23×25CM Corrugated Carton Boxes (3-Pack) provide a dependable, multi-purpose packaging solution designed for courier shipping, moving, and everyday home or office storage. Constructed from high-quality 3-ply single-wall corrugated cardboard (4MM board thickness), these medium cartons balance structural strength with low tare…" data-stock="1" data-search="aoura 31×23×25cm carton boxes – pack of 3 31x23x25cm | 3 pcs b0gzf3jm5h"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0GZF3JM5H.webp" alt="AOURA 31×23×25CM Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">31x23x25CM | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 31×23×25CM Carton Boxes – Pack of 3</h2>
@@ -252,7 +289,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZF3JM5H" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 31×23×25CM Carton Boxes – Pack of 3" data-sku="31x23x25CM | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 45×45×23cm heavy duty carton boxes – pack of 3 45x45x23cm | 3 pcs b0gzf4xtmg">
+</article><article class="sku-card" data-desc="Our Light Duty Storage Carton Boxes are the ideal choice for organizing and storing items that don&#x27;t require heavy-duty protection. Perfect for home organization, office storage, or light-duty moving, these boxes offer a practical, cost-effective solution for everyday storage needs. Made from quality corrugated cardboard, they provide a…" data-stock="1" data-search="aoura 45×45×23cm heavy duty carton boxes – pack of 3 45x45x23cm | 3 pcs b0gzf4xtmg"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0GZF4XTMG.webp" alt="AOURA 45×45×23CM Heavy Duty Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">45x45x23CM | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 45×45×23CM Heavy Duty Carton Boxes – Pack of 3</h2>
@@ -260,7 +297,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZF4XTMG" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 45×45×23CM Heavy Duty Carton Boxes – Pack of 3" data-sku="45x45x23CM | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 45×45×70cm tall carton boxes – pack of 3 45x45x70 | 3 pcs b0gzdyn3d6">
+</article><article class="sku-card" data-desc="Our Light Duty Storage Carton Boxes are the ideal choice for organizing and storing items that don&#x27;t require heavy-duty protection. Perfect for home organization, office storage, or light-duty moving, these boxes offer a practical, cost-effective solution for everyday storage needs. Made from quality corrugated cardboard, they provide a…" data-stock="1" data-search="aoura 45×45×70cm tall carton boxes – pack of 3 45x45x70 | 3 pcs b0gzdyn3d6"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/45x45x70%20%7C%203%20Pcs.webp" alt="AOURA 45×45×70CM Tall Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">45x45x70 | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 45×45×70CM Tall Carton Boxes – Pack of 3</h2>
@@ -268,7 +305,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZDYN3D6" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 45×45×70CM Tall Carton Boxes – Pack of 3" data-sku="45x45x70 | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="boxes xxlarge (53x40x13) white 53x40x13crt-ag-wht b0h72xf3kd">
+</article><article class="sku-card" data-desc="Our Light Duty Storage Carton Boxes are the ideal choice for organizing and storing items that don&#x27;t require heavy-duty protection. Perfect for home organization, office storage, or light-duty moving, these boxes offer a practical, cost-effective solution for everyday storage needs. Made from quality corrugated cardboard, they provide a…" data-stock="1" data-search="boxes xxlarge (53x40x13) white 53x40x13crt-ag-wht b0h72xf3kd"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0H72XF3KD.webp" alt="AOURA 53×40×13CM White Carton Boxes (XXL)" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">53x40x13CRT-AG-WHT</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 53×40×13CM White Carton Boxes (XXL)</h2>
@@ -276,7 +313,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H72XF3KD" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 53×40×13CM White Carton Boxes (XXL)" data-sku="53x40x13CRT-AG-WHT">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 53x53x53cm heavy duty carton boxes – 3 pcs 53x53x53cm | 3 pcs b0gzdvxs6r">
+</article><article class="sku-card" data-desc="Our Light Duty Storage Carton Boxes are the ideal choice for organizing and storing items that don&#x27;t require heavy-duty protection. Perfect for home organization, office storage, or light-duty moving, these boxes offer a practical, cost-effective solution for everyday storage needs. Made from quality corrugated cardboard, they provide a…" data-stock="1" data-search="aoura 53x53x53cm heavy duty carton boxes – 3 pcs 53x53x53cm | 3 pcs b0gzdvxs6r"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/53x53x53CM%20%7C%203%20Pcs.webp" alt="AOURA 53×53×53CM Heavy Duty Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">53x53x53CM | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 53×53×53CM Heavy Duty Carton Boxes – Pack of 3</h2>
@@ -284,7 +321,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZDVXS6R" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 53×53×53CM Heavy Duty Carton Boxes – Pack of 3" data-sku="53x53x53CM | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 55×55×70cm extra large carton boxes – pack of 3 55x55x70cm | 3 pcs b0gzf8ptnh">
+</article><article class="sku-card" data-desc="Our Light Duty Storage Carton Boxes are the ideal choice for organizing and storing items that don&#x27;t require heavy-duty protection. Perfect for home organization, office storage, or light-duty moving, these boxes offer a practical, cost-effective solution for everyday storage needs. Made from quality corrugated cardboard, they provide a…" data-stock="1" data-search="aoura 55×55×70cm extra large carton boxes – pack of 3 55x55x70cm | 3 pcs b0gzf8ptnh"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/55x55x70CM%20%7C%203%20Pcs.webp" alt="AOURA 55×55×70CM Extra Large Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">55x55x70CM | 3 Pcs</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 55×55×70CM Extra Large Carton Boxes – Pack of 3</h2>
@@ -292,7 +329,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GZF8PTNH" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 55×55×70CM Extra Large Carton Boxes – Pack of 3" data-sku="55x55x70CM | 3 Pcs">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 45x45x45cm heavy duty carton boxes – 10 pcs dbx-002 b0gsnzt7bn">
+</article><article class="sku-card" data-desc="AOURA 45x45x45CM Heavy Duty Corrugated Carton Boxes (10-Pack) provide maximum structural protection for heavy, bulky, or fragile goods during residential moves, commercial freight, and long-term storage. Crafted from 7MM thick 5-ply double-wall corrugated cardboard, these heavy-duty cartons deliver exceptional crush resistance, puncture…" data-stock="1" data-search="aoura 45x45x45cm heavy duty carton boxes – 10 pcs dbx-002 b0gsnzt7bn"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/DBX-002.webp" alt="AOURA 45×45×45CM Heavy Duty Carton Boxes – Pack of 10" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-002</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 45×45×45CM Heavy Duty Carton Boxes – Pack of 10</h2>
@@ -300,7 +337,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GSNZT7BN" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 45×45×45CM Heavy Duty Carton Boxes – Pack of 10" data-sku="DBX-002">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 60x50x40cm heavy duty carton boxes – 3 pcs dbx-1114 b0gsnyrpd7">
+</article><article class="sku-card" data-desc="AOURA 60x50x40CM Storage Carton Boxes – 3 PCS | 5-Ply Heavy Duty Corrugated The AOURA 5-Ply Heavy Duty Storage Carton Boxes are designed to provide a strong and reliable packing solution for moving, shipping, and storage needs. Made from durable 5-ply corrugated cardboard, these boxes offer excellent strength and protection, helping keep…" data-stock="1" data-search="aoura 60x50x40cm heavy duty carton boxes – 3 pcs dbx-1114 b0gsnyrpd7"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0GSNYRPD7.webp" alt="AOURA 60×50×40CM Heavy Duty Carton Boxes – Pack of 3" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-1114</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 60×50×40CM Heavy Duty Carton Boxes – Pack of 3</h2>
@@ -308,7 +345,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GSNYRPD7" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 60×50×40CM Heavy Duty Carton Boxes – Pack of 3" data-sku="DBX-1114">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 45x30x20cm heavy duty carton boxes – 5 pcs dbx-1185 b0gsp5vpy2">
+</article><article class="sku-card" data-desc="AOURA 45x30x20CM Heavy Duty Corrugated Carton Boxes (5-Pack) provide a dependable, versatile packaging solution designed for moving, shipping, and everyday storage. Manufactured from durable 3-ply single-wall corrugated cardboard (4MM board thickness), these cartons offer reliable structural rigidity while remaining lightweight for…" data-stock="1" data-search="aoura 45x30x20cm heavy duty carton boxes – 5 pcs dbx-1185 b0gsp5vpy2"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/DBX-1185.webp" alt="AOURA 45×30×20CM Heavy Duty Carton Boxes – Pack of 5" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-1185</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 45×30×20CM Heavy Duty Carton Boxes – Pack of 5</h2>
@@ -316,7 +353,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GSP5VPY2" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 45×30×20CM Heavy Duty Carton Boxes – Pack of 5" data-sku="DBX-1185">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 40x34x33cm heavy duty carton boxes – 5 pcs dbx-366 b09x9812m4">
+</article><article class="sku-card" data-stock="1" data-search="aoura 40x34x33cm heavy duty carton boxes – 5 pcs dbx-366 b09x9812m4"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/DBX-366.webp" alt="AOURA 40×34×33CM Heavy Duty Carton Boxes – Pack of 5" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-366</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 40×34×33CM Heavy Duty Carton Boxes – Pack of 5</h2>
@@ -324,7 +361,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B09X9812M4" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 40×34×33CM Heavy Duty Carton Boxes – Pack of 5" data-sku="DBX-366">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 58x58x78cm heavy duty carton boxes – 5 pcs dbx-995 b0gsnvwmrz">
+</article><article class="sku-card" data-desc="AOURA 58x58x78CM Storage Carton Boxes – 5 PCS | 5-Ply Heavy Duty Corrugated The AOURA 5-Ply Heavy Duty Storage Carton Boxes are designed to provide a strong and reliable packing solution for moving, shipping, and storage needs. Made from durable 5-ply corrugated cardboard, these boxes offer excellent strength and protection, helping keep…" data-stock="1" data-search="aoura 58x58x78cm heavy duty carton boxes – 5 pcs dbx-995 b0gsnvwmrz"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/DBX-995.webp" alt="AOURA 58×58×78CM Heavy Duty Carton Boxes – Pack of 5" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">DBX-995</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 58×58×78CM Heavy Duty Carton Boxes – Pack of 5</h2>
@@ -332,7 +369,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GSNVWMRZ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA 58×58×78CM Heavy Duty Carton Boxes – Pack of 5" data-sku="DBX-995">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura 65×40×35cm heavy duty carton boxes – 4 pcs i2-to47-uag6 b0gsp6g8tc">
+</article><article class="sku-card" data-desc="AOURA 65×40×35CM Storage Carton Boxes – 5 PCS | 3-Ply Heavy Duty Corrugated The AOURA 5-Ply Heavy Duty Storage Carton Boxes are designed to provide a strong and reliable packing solution for moving, shipping, and storage needs. Made from durable 5-ply corrugated cardboard, these boxes offer excellent strength and protection, helping keep…" data-stock="1" data-search="aoura 65×40×35cm heavy duty carton boxes – 4 pcs i2-to47-uag6 b0gsp6g8tc"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/I2-TO47-UAG6.webp" alt="AOURA 65×40×35CM Heavy Duty Carton Boxes – Pack of 4" loading="lazy" decoding="async" width="600" height="600"/></div>
   <div class="sku-meta"><span class="sku-code">I2-TO47-UAG6</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA 65×40×35CM Heavy Duty Carton Boxes – Pack of 4</h2>
@@ -506,6 +543,116 @@
   });
   enqClose.addEventListener('click',function(){enqModal.classList.remove('open');});document.addEventListener('keydown',function(e){if(e.key==='Escape'){enqModal.classList.remove('open');if(drawer)drawer.classList.remove('open');}});
   enqModal.addEventListener('click',function(e){if(e.target===enqModal)enqModal.classList.remove('open');});
+})();
+</script>
+
+<div class="qv-backdrop" id="qvModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" aria-hidden="true">
+  <div class="qv-dialog">
+    <button type="button" class="qv-close" id="qvClose" aria-label="Close product details">&times;</button>
+    <div class="qv-media"><img id="qvImg" src="" alt="" loading="lazy" decoding="async"/></div>
+    <div class="qv-body">
+      <div class="qv-meta">
+        <span class="qv-chip" id="qvStock"></span>
+        <span class="qv-chip" id="qvSku"></span>
+        <span class="qv-chip" id="qvAsin"></span>
+      </div>
+      <h3 class="qv-title" id="qvTitle"></h3>
+      <p class="qv-desc" id="qvDesc"></p>
+      <div class="qv-trust">
+        <span>Dubai &amp; Sharjah Stock</span>
+        <span>UAE-Wide Delivery</span>
+        <span>B2B VAT Invoice</span>
+      </div>
+      <div class="qv-actions">
+        <a class="btn-quote" id="qvAmazon" href="#" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        <button type="button" class="btn-email" id="qvEnquire">Enquire Now</button>
+      </div>
+      <a class="qv-guide-link" id="qvGuide" href="#" hidden>View Full Specs &amp; Guide &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script id="qvScript">
+(function(){
+  var qv=document.getElementById('qvModal');
+  if(!qv)return;
+  var qvClose=document.getElementById('qvClose');
+  var qvImg=document.getElementById('qvImg');
+  var qvStock=document.getElementById('qvStock');
+  var qvSku=document.getElementById('qvSku');
+  var qvAsin=document.getElementById('qvAsin');
+  var qvTitle=document.getElementById('qvTitle');
+  var qvDesc=document.getElementById('qvDesc');
+  var qvAmazon=document.getElementById('qvAmazon');
+  var qvEnquire=document.getElementById('qvEnquire');
+  var qvGuide=document.getElementById('qvGuide');
+  var activeCard=null;
+
+  function openQV(card){
+    activeCard=card;
+    var img=card.querySelector('.sp-img-wrap img');
+    var h2=card.querySelector('h2');
+    var skuEl=card.querySelector('.sku-code');
+    var badge=card.querySelector('.sku-badge');
+    var amz=card.querySelector('.sku-actions a.btn-quote');
+    var enqBtn=card.querySelector('.sku-actions button.enq-trigger');
+    var guideA=card.querySelector('.sp-img-wrap a, h2 a');
+
+    var title=(enqBtn&&enqBtn.dataset.title)||(h2?h2.textContent.trim():'');
+    var sku=(enqBtn&&enqBtn.dataset.sku)||(skuEl?skuEl.textContent.trim():'');
+    var amzHref=amz?amz.getAttribute('href'):'';
+    var asinMatch=amzHref.match(/\/dp\/([A-Z0-9]{10})/);
+    var asin=asinMatch?asinMatch[1]:'';
+    var desc=card.dataset.desc||'Genuine UAE-stocked product available for single-unit orders on Amazon.ae or wholesale B2B quotes delivered across Dubai, Sharjah, and all Emirates.';
+
+    if(img){qvImg.setAttribute('src',img.getAttribute('src')||'');qvImg.setAttribute('alt',title);}
+    qvTitle.textContent=title;
+    qvDesc.textContent=desc;
+
+    var inStock=badge&&badge.classList.contains('in');
+    qvStock.textContent=badge?badge.textContent.trim():(card.dataset.stock==='1'?'In Stock':'On Request');
+    qvStock.className='qv-chip'+(inStock?' in':'');
+    qvSku.textContent=sku?'SKU: '+sku:'';
+    qvSku.hidden=!sku;
+    qvAsin.textContent=asin?'ASIN: '+asin:'';
+    qvAsin.hidden=!asin;
+
+    if(amzHref){qvAmazon.setAttribute('href',amzHref);qvAmazon.hidden=false;}else{qvAmazon.hidden=true;}
+
+    if(guideA){qvGuide.setAttribute('href',guideA.getAttribute('href'));qvGuide.hidden=false;}
+    else{qvGuide.hidden=true;}
+
+    qv.classList.add('open');
+    qv.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+
+  function closeQV(){
+    qv.classList.remove('open');
+    qv.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+
+  document.addEventListener('click',function(e){
+    var card=e.target.closest('.sku-card');
+    if(!card)return;
+    // Let direct Buy on Amazon / Enquire Now buttons behave normally
+    if(e.target.closest('.sku-actions'))return;
+    // Intercept image/title clicks to open fancy Quick View modal
+    if(e.target.closest('a'))e.preventDefault();
+    openQV(card);
+  });
+
+  qvEnquire.addEventListener('click',function(){
+    if(!activeCard)return;
+    var btn=activeCard.querySelector('.enq-trigger');
+    closeQV();
+    if(btn)btn.click();
+  });
+
+  qvClose.addEventListener('click',closeQV);
+  qv.addEventListener('click',function(e){if(e.target===qv)closeQV();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&qv.classList.contains('open'))closeQV();});
 })();
 </script>
 </body>

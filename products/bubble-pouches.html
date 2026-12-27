@@ -176,6 +176,43 @@
   #location .reveal[style*="min-height: 350px"]{min-height:220px !important}
   section#insights{padding:44px 14px !important}
 }
+
+/* Fancy Product Quick View Modal */
+.sku-card{cursor:pointer}
+.sku-card .qv-hint{position:absolute;top:14px;right:14px;z-index:2;background:rgba(255,255,255,.92);border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.62rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--black);opacity:0;transform:translateY(-4px);transition:opacity .22s ease,transform .22s ease;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+@media(hover:hover){.sku-card:hover .qv-hint{opacity:1;transform:translateY(0)}}
+.qv-backdrop{position:fixed;inset:0;background:rgba(10,10,10,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:2100;display:none;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .24s ease}
+.qv-backdrop.open{display:flex;opacity:1}
+.qv-dialog{background:var(--white);border:1px solid rgba(0,0,0,.08);border-radius:22px;max-width:860px;width:100%;max-height:90dvh;overflow:hidden;box-shadow:0 32px 80px rgba(0,0,0,.28),0 4px 16px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1.15fr;position:relative;transform:translateY(18px) scale(.96);opacity:0;transition:transform .28s cubic-bezier(.16,1,.3,1),opacity .24s ease}
+.qv-backdrop.open .qv-dialog{transform:translateY(0) scale(1);opacity:1}
+.qv-close{position:absolute;top:14px;right:14px;z-index:5;width:38px;height:38px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.94);color:var(--black);font-size:1.3rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .18s,transform .18s}
+.qv-close:hover{background:var(--black);color:var(--white);transform:rotate(90deg)}
+.qv-media{background:linear-gradient(145deg,#fafafa 0%,#f0f1f3 100%);display:flex;align-items:center;justify-content:center;padding:34px;position:relative;min-height:320px}
+.qv-media img{max-width:100%;max-height:340px;object-fit:contain;filter:drop-shadow(0 16px 32px rgba(0,0,0,.1));transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.qv-media:hover img{transform:scale(1.04)}
+.qv-body{padding:34px 32px 30px;display:flex;flex-direction:column;overflow-y:auto;max-height:90dvh}
+.qv-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;padding-right:36px}
+.qv-chip{font-size:.66rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--grey-100);color:var(--grey-600)}
+.qv-chip.in{background:#eef9f2;color:#146c37}
+.qv-title{font-family:var(--font-display);font-size:clamp(1.25rem,2.2vw,1.65rem);font-weight:500;line-height:1.22;color:var(--black);margin-bottom:14px}
+.qv-desc{font-size:.9rem;line-height:1.68;color:var(--grey-600);margin-bottom:18px}
+.qv-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.qv-trust span{background:var(--grey-100);border:1px solid var(--border);border-radius:10px;padding:9px 8px;text-align:center;font-size:.7rem;font-weight:500;color:var(--black);line-height:1.3}
+.qv-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.qv-actions .btn-quote,.qv-actions .btn-email{min-height:46px;font-size:.76rem;font-weight:600;cursor:pointer}
+.qv-guide-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;padding:10px 16px;border-radius:999px;border:1px dashed rgba(0,0,0,.22);font-size:.76rem;font-weight:500;color:var(--black);transition:all .2s;text-decoration:none}
+.qv-guide-link:hover{border-style:solid;border-color:var(--black);background:var(--grey-100)}
+.qv-guide-link[hidden]{display:none}
+@media(max-width:740px){
+  .qv-backdrop{padding:10px;align-items:flex-end}
+  .qv-dialog{grid-template-columns:1fr;border-radius:20px 20px 14px 14px;max-height:92dvh}
+  .qv-media{min-height:190px;max-height:230px;padding:20px}
+  .qv-media img{max-height:175px}
+  .qv-body{padding:20px 18px 22px;max-height:calc(92dvh - 210px)}
+  .qv-trust{grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}
+  .qv-trust span{font-size:.64rem;padding:7px 4px}
+  .qv-actions{grid-template-columns:1fr}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://products.aouragrp.com/"}, {"@type": "ListItem", "position": 2, "name": "Bubble Pouches & Padded Mailers", "item": "https://products.aouragrp.com/products/bubble-pouches.html"}]}, {"@type": "ItemList", "name": "Bubble Pouches & Padded Mailers", "numberOfItems": 15, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 27×40cm – Pack of 50 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/2C-06P3-V2M9.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 27×40cm – Pack of 50 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0GV1GMV3V.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 15×21cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6V9FWJ4.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 15×21cm – Pack of 100 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6V69JP6.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 18×26cm – Pack of 100 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6T2T67S.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 18×26cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6V6M1C7.jpg"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 18×26cm – Pack of 100 (White)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6T69TKF.jpg"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 27×36cm – Pack of 50 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6T3Z4FP.jpg"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 27×36cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6V3TPV2.jpg"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 35×46cm – Pack of 100 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6SYF3NF.jpg"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 35×47cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0H6V3TPV2.jpg"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 10.5×18.5cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0HC3QRT77.jpg"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 28×43cm – Pack of 100 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0HC3MLC21.jpg"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 20×25cm – Pack of 50 (White Plastic)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/DBX-1119.jpg"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "Thing", "name": "AOURA Bubble Pouches 20×25cm – Pack of 50 (Kraft Paper)", "url": "https://products.aouragrp.com/products/bubble-pouches.html", "image": "https://products.aouragrp.com/images/B0GTX87865.jpg"}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What sizes of bubble pouches and padded mailers are available?", "acceptedAnswer": {"@type": "Answer", "text": "We carry Kraft paper and white poly self-seal bubble pouches from 10.5×18.5 cm up to 35×47 cm in 50-pack and 100-pack bundles."}}, {"@type": "Question", "name": "Should I choose Kraft paper or white plastic bubble mailers?", "acceptedAnswer": {"@type": "Answer", "text": "Kraft paper mailers offer a rigid, eco-friendly paper exterior, while white plastic poly bubble mailers provide water and tear resistance for courier shipping."}}, {"@type": "Question", "name": "How do I request a B2B bulk quote for bubble mailers?", "acceptedAnswer": {"@type": "Answer", "text": "Click Enquire Now on any size or email customer@aouragrp.com with your required dimensions and pack quantities."}}]}]}</script>
 <meta content="AE-DU" name="geo.region"/>
@@ -236,7 +273,7 @@
 <button id="stockBtn" class="cat-filter" type="button">In Stock Only</button>
 </div>
 <div class="sku-grid" id="grid">
-<article class="sku-card" data-stock="1" data-search="aoura bubble pouches 27x40cm – pack of 50 pcs (white plastic) 2c-06p3-v2m9 b0gtx84cn1">
+<article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (27x40 cm, Pack of 50 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 27x40cm – pack of 50 pcs (white plastic) 2c-06p3-v2m9 b0gtx84cn1"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/2C-06P3-V2M9.webp" alt="AOURA Bubble Pouches 27×40cm – Pack of 50 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">2C-06P3-V2M9</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 27×40cm – Pack of 50 (White Plastic)</a></h2>
@@ -244,7 +281,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GTX84CN1" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 27×40cm – Pack of 50 (White Plastic)" data-sku="2C-06P3-V2M9">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 27x40cm – pack of 50 pcs (kraft paper) 5p-f0co-eevv b0gv1gmv3v">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (27x40 cm, Pack of 50 PCS). Engineered with 80 GSM Heavy-Duty Recyclable Kraft Paper and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 27x40cm – pack of 50 pcs (kraft paper) 5p-f0co-eevv b0gv1gmv3v"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0GV1GMV3V.webp" alt="AOURA Bubble Pouches 27×40cm – Pack of 50 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">5P-F0CO-EEVV</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 27×40cm – Pack of 50 (Kraft Paper)</a></h2>
@@ -252,7 +289,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GV1GMV3V" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 27×40cm – Pack of 50 (Kraft Paper)" data-sku="5P-F0CO-EEVV">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 15x21cm – pack of 100 pcs (kraft paper) bp-15x21-ag-100p-bbm b0h6v9fwj4">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (15x21 cm, Pack of 100 PCS). Engineered with 80 GSM Heavy-Duty Recyclable Kraft Paper and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 15x21cm – pack of 100 pcs (kraft paper) bp-15x21-ag-100p-bbm b0h6v9fwj4"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0H6V9FWJ4.webp" alt="AOURA Bubble Pouches 15×21cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BP-15X21-AG-100P-BBM</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 15×21cm – Pack of 100 (Kraft Paper)</a></h2>
@@ -260,7 +297,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6V9FWJ4" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 15×21cm – Pack of 100 (Kraft Paper)" data-sku="BP-15X21-AG-100P-BBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 15x21cm – pack of 100 pcs (white plastic) bp-15x21-ag-100p-wbm b0h6v69jp6">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (15x21 cm, Pack of 100 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 15x21cm – pack of 100 pcs (white plastic) bp-15x21-ag-100p-wbm b0h6v69jp6"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0H6V69JP6.webp" alt="AOURA Bubble Pouches 15×21cm – Pack of 100 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BP-15X21-AG-100P-WBM</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 15×21cm – Pack of 100 (White Plastic)</a></h2>
@@ -268,7 +305,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6V69JP6" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 15×21cm – Pack of 100 (White Plastic)" data-sku="BP-15X21-AG-100P-WBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (white plastic) bp-18 x 26-ag-100p-wpbm b0h6t2t67s">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (18x26 cm, Pack of 100 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (white plastic) bp-18 x 26-ag-100p-wpbm b0h6t2t67s"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0H6T2T67S.webp" alt="AOURA Bubble Pouches 18×26cm – Pack of 100 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BP-18 x 26-AG-100P-WPBM</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 18×26cm – Pack of 100 (White Plastic)</a></h2>
@@ -276,7 +313,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6T2T67S" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 18×26cm – Pack of 100 (White Plastic)" data-sku="BP-18 x 26-AG-100P-WPBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (kraft paper) bp-18x26-ag-100p-bbm b0h6v6m1c7">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (18x26 cm, Pack of 100 PCS). Engineered with 80 GSM Heavy-Duty Recyclable Kraft Paper and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (kraft paper) bp-18x26-ag-100p-bbm b0h6v6m1c7"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0H6V6M1C7.webp" alt="AOURA Bubble Pouches 18×26cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BP-18X26-AG-100P-BBM</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 18×26cm – Pack of 100 (Kraft Paper)</a></h2>
@@ -284,7 +321,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6V6M1C7" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 18×26cm – Pack of 100 (Kraft Paper)" data-sku="BP-18X26-AG-100P-BBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (white) bp-18x26-ag-100p-wpbm b0h6t69tkf">
+</article><article class="sku-card" data-desc="Enhance your packaging solutions with our versatile range of Pouches, including Bubble Pouches, Foam Pouches, and Kraft Pouches. Designed to meet diverse shipping and storage needs, these pouches offer reliable protection and a professional appearance for various items, from documents and electronics to delicate goods. Whether you…" data-stock="1" data-search="aoura bubble pouches 18x26cm – pack of 100 pcs (white) bp-18x26-ag-100p-wpbm b0h6t69tkf"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0H6T69TKF.webp" alt="AOURA Bubble Pouches 18×26cm – Pack of 100 (White)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BP-18X26-AG-100P-WPBM</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 18×26cm – Pack of 100 (White)</a></h2>
@@ -292,7 +329,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6T69TKF" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 18×26cm – Pack of 100 (White)" data-sku="BP-18X26-AG-100P-WPBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 27x36cm – pack of 50 pcs (white plastic) bp-27 x 36-ag-100p-wpbm b0h6t3z4fp">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (27x36 cm, Pack of 50 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 27x36cm – pack of 50 pcs (white plastic) bp-27 x 36-ag-100p-wpbm b0h6t3z4fp"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0H6T3Z4FP.webp" alt="AOURA Bubble Pouches 27×36cm – Pack of 50 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BP-27 x 36-AG-100P-WPBM</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 27×36cm – Pack of 50 (White Plastic)</a></h2>
@@ -300,7 +337,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6T3Z4FP" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 27×36cm – Pack of 50 (White Plastic)" data-sku="BP-27 x 36-AG-100P-WPBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 27x36cm – pack of 100 pcs (brown paper) bp-27x36-ag-100p-bbm b0h6v3tpv2">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (27x36 cm, Pack of 100 PCS). Engineered with 80 GSM Heavy-Duty Recyclable Kraft Paper and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 27x36cm – pack of 100 pcs (brown paper) bp-27x36-ag-100p-bbm b0h6v3tpv2"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0H6V3TPV2.webp" alt="AOURA Bubble Pouches 27×36cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BP-27X36-AG-100P-BBM</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 27×36cm – Pack of 100 (Kraft Paper)</a></h2>
@@ -308,7 +345,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6V3TPV2" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 27×36cm – Pack of 100 (Kraft Paper)" data-sku="BP-27X36-AG-100P-BBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 35x46cm – pack of 100 pcs (white) bp-35x46-ag-100p-wpbm b0h6syf3nf">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (35x46 cm, Pack of 100 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 35x46cm – pack of 100 pcs (white) bp-35x46-ag-100p-wpbm b0h6syf3nf"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0H6SYF3NF.webp" alt="AOURA Bubble Pouches 35×46cm – Pack of 100 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BP-35X46-AG-100P-WPBM</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 35×46cm – Pack of 100 (White Plastic)</a></h2>
@@ -316,7 +353,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H6SYF3NF" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 35×46cm – Pack of 100 (White Plastic)" data-sku="BP-35X46-AG-100P-WPBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura protective bubble pouches 35x47cm – pack of 100 pcs bp-35x47-ag-100p-bbm b09pq811l2">
+</article><article class="sku-card" data-stock="1" data-search="aoura protective bubble pouches 35x47cm – pack of 100 pcs bp-35x47-ag-100p-bbm b09pq811l2"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0H6V3TPV2.webp" alt="AOURA Bubble Pouches 35×47cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BP-35X47-AG-100P-BBM</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 35×47cm – Pack of 100 (Kraft Paper)</a></h2>
@@ -324,7 +361,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B09PQ811L2" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 35×47cm – Pack of 100 (Kraft Paper)" data-sku="BP-35X47-AG-100P-BBM">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 10.5x18.5cm – pack of 100 pcs (kraft) bwl-10.5x18.5-ag-100pc-var b0hc3qrt77">
+</article><article class="sku-card" data-desc="Enhance your packaging solutions with our versatile range of Pouches, including Bubble Pouches, Foam Pouches, and Kraft Pouches. Designed to meet diverse shipping and storage needs, these pouches offer reliable protection and a professional appearance for various items, from documents and electronics to delicate goods. Whether you…" data-stock="1" data-search="aoura bubble pouches 10.5x18.5cm – pack of 100 pcs (kraft) bwl-10.5x18.5-ag-100pc-var b0hc3qrt77"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0HC3QRT77.webp" alt="AOURA Bubble Pouches 10.5×18.5cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BWL-10.5x18.5-AG-100PC-VAR</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 10.5×18.5cm – Pack of 100 (Kraft Paper)</a></h2>
@@ -332,7 +369,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HC3QRT77" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 10.5×18.5cm – Pack of 100 (Kraft Paper)" data-sku="BWL-10.5x18.5-AG-100PC-VAR">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 28x43cm – pack of 100 pcs (kraft) bwl-28x43-ag-100pc-var b0hc3mlc21">
+</article><article class="sku-card" data-desc="Enhance your packaging solutions with our versatile range of Pouches, including Bubble Pouches, Foam Pouches, and Kraft Pouches. Designed to meet diverse shipping and storage needs, these pouches offer reliable protection and a professional appearance for various items, from documents and electronics to delicate goods. Whether you…" data-stock="1" data-search="aoura bubble pouches 28x43cm – pack of 100 pcs (kraft) bwl-28x43-ag-100pc-var b0hc3mlc21"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0HC3MLC21.webp" alt="AOURA Bubble Pouches 28×43cm – Pack of 100 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">BWL-28x43-AG-100PC-VAR</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 28×43cm – Pack of 100 (Kraft Paper)</a></h2>
@@ -340,7 +377,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0HC3MLC21" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 28×43cm – Pack of 100 (Kraft Paper)" data-sku="BWL-28x43-AG-100PC-VAR">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 20x25cm – pack of 50 pcs (white plastic) dbx-1119 b0gsnxmncq">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (20x25 cm, Pack of 50 PCS). Engineered with 60 Micron Co-Extruded Waterproof Poly Film and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 20x25cm – pack of 50 pcs (white plastic) dbx-1119 b0gsnxmncq"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/DBX-1119.webp" alt="AOURA Bubble Pouches 20×25cm – Pack of 50 (White Plastic)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">DBX-1119</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 20×25cm – Pack of 50 (White Plastic)</a></h2>
@@ -348,7 +385,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0GSNXMNCQ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Bubble Pouches 20×25cm – Pack of 50 (White Plastic)" data-sku="DBX-1119">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura bubble pouches 20x25cm – pack of 50 pcs (kraft paper) p1-xc3y-gah7 b0gtx87865">
+</article><article class="sku-card" data-desc="Protect your shipments with AOURA Padded Bubble Mailer Pouches / Bags (20x25 cm, Pack of 50 PCS). Engineered with 80 GSM Heavy-Duty Recyclable Kraft Paper and high-density 10mm air bubble cushioning. Features a tamper-evident self-seal adhesive flap and reinforced explosion-proof seams. Ideal for e-commerce sellers, warehouses, and…" data-stock="1" data-search="aoura bubble pouches 20x25cm – pack of 50 pcs (kraft paper) p1-xc3y-gah7 b0gtx87865"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><a href="bubble-wrap-pouches-uae.html" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;"><img src="../images/B0GTX87865.webp" alt="AOURA Bubble Pouches 20×25cm – Pack of 50 (Kraft Paper)" loading="lazy" decoding="async" width="600" height="600"/></a></div>
   <div class="sku-meta"><span class="sku-code">P1-XC3Y-GAH7</span><span class="sku-badge in">In Stock</span></div>
   <h2><a href="bubble-wrap-pouches-uae.html" style="color:inherit;text-decoration:none;">AOURA Bubble Pouches 20×25cm – Pack of 50 (Kraft Paper)</a></h2>
@@ -519,6 +556,116 @@
   });
   enqClose.addEventListener('click',function(){enqModal.classList.remove('open');});document.addEventListener('keydown',function(e){if(e.key==='Escape'){enqModal.classList.remove('open');if(drawer)drawer.classList.remove('open');}});
   enqModal.addEventListener('click',function(e){if(e.target===enqModal)enqModal.classList.remove('open');});
+})();
+</script>
+
+<div class="qv-backdrop" id="qvModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" aria-hidden="true">
+  <div class="qv-dialog">
+    <button type="button" class="qv-close" id="qvClose" aria-label="Close product details">&times;</button>
+    <div class="qv-media"><img id="qvImg" src="" alt="" loading="lazy" decoding="async"/></div>
+    <div class="qv-body">
+      <div class="qv-meta">
+        <span class="qv-chip" id="qvStock"></span>
+        <span class="qv-chip" id="qvSku"></span>
+        <span class="qv-chip" id="qvAsin"></span>
+      </div>
+      <h3 class="qv-title" id="qvTitle"></h3>
+      <p class="qv-desc" id="qvDesc"></p>
+      <div class="qv-trust">
+        <span>Dubai &amp; Sharjah Stock</span>
+        <span>UAE-Wide Delivery</span>
+        <span>B2B VAT Invoice</span>
+      </div>
+      <div class="qv-actions">
+        <a class="btn-quote" id="qvAmazon" href="#" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        <button type="button" class="btn-email" id="qvEnquire">Enquire Now</button>
+      </div>
+      <a class="qv-guide-link" id="qvGuide" href="#" hidden>View Full Specs &amp; Guide &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script id="qvScript">
+(function(){
+  var qv=document.getElementById('qvModal');
+  if(!qv)return;
+  var qvClose=document.getElementById('qvClose');
+  var qvImg=document.getElementById('qvImg');
+  var qvStock=document.getElementById('qvStock');
+  var qvSku=document.getElementById('qvSku');
+  var qvAsin=document.getElementById('qvAsin');
+  var qvTitle=document.getElementById('qvTitle');
+  var qvDesc=document.getElementById('qvDesc');
+  var qvAmazon=document.getElementById('qvAmazon');
+  var qvEnquire=document.getElementById('qvEnquire');
+  var qvGuide=document.getElementById('qvGuide');
+  var activeCard=null;
+
+  function openQV(card){
+    activeCard=card;
+    var img=card.querySelector('.sp-img-wrap img');
+    var h2=card.querySelector('h2');
+    var skuEl=card.querySelector('.sku-code');
+    var badge=card.querySelector('.sku-badge');
+    var amz=card.querySelector('.sku-actions a.btn-quote');
+    var enqBtn=card.querySelector('.sku-actions button.enq-trigger');
+    var guideA=card.querySelector('.sp-img-wrap a, h2 a');
+
+    var title=(enqBtn&&enqBtn.dataset.title)||(h2?h2.textContent.trim():'');
+    var sku=(enqBtn&&enqBtn.dataset.sku)||(skuEl?skuEl.textContent.trim():'');
+    var amzHref=amz?amz.getAttribute('href'):'';
+    var asinMatch=amzHref.match(/\/dp\/([A-Z0-9]{10})/);
+    var asin=asinMatch?asinMatch[1]:'';
+    var desc=card.dataset.desc||'Genuine UAE-stocked product available for single-unit orders on Amazon.ae or wholesale B2B quotes delivered across Dubai, Sharjah, and all Emirates.';
+
+    if(img){qvImg.setAttribute('src',img.getAttribute('src')||'');qvImg.setAttribute('alt',title);}
+    qvTitle.textContent=title;
+    qvDesc.textContent=desc;
+
+    var inStock=badge&&badge.classList.contains('in');
+    qvStock.textContent=badge?badge.textContent.trim():(card.dataset.stock==='1'?'In Stock':'On Request');
+    qvStock.className='qv-chip'+(inStock?' in':'');
+    qvSku.textContent=sku?'SKU: '+sku:'';
+    qvSku.hidden=!sku;
+    qvAsin.textContent=asin?'ASIN: '+asin:'';
+    qvAsin.hidden=!asin;
+
+    if(amzHref){qvAmazon.setAttribute('href',amzHref);qvAmazon.hidden=false;}else{qvAmazon.hidden=true;}
+
+    if(guideA){qvGuide.setAttribute('href',guideA.getAttribute('href'));qvGuide.hidden=false;}
+    else{qvGuide.hidden=true;}
+
+    qv.classList.add('open');
+    qv.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+
+  function closeQV(){
+    qv.classList.remove('open');
+    qv.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+
+  document.addEventListener('click',function(e){
+    var card=e.target.closest('.sku-card');
+    if(!card)return;
+    // Let direct Buy on Amazon / Enquire Now buttons behave normally
+    if(e.target.closest('.sku-actions'))return;
+    // Intercept image/title clicks to open fancy Quick View modal
+    if(e.target.closest('a'))e.preventDefault();
+    openQV(card);
+  });
+
+  qvEnquire.addEventListener('click',function(){
+    if(!activeCard)return;
+    var btn=activeCard.querySelector('.enq-trigger');
+    closeQV();
+    if(btn)btn.click();
+  });
+
+  qvClose.addEventListener('click',closeQV);
+  qv.addEventListener('click',function(e){if(e.target===qv)closeQV();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&qv.classList.contains('open'))closeQV();});
 })();
 </script>
 </body>

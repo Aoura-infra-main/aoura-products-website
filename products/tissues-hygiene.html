@@ -166,6 +166,43 @@
   #location .reveal[style*="min-height: 350px"]{min-height:220px !important}
   section#insights{padding:44px 14px !important}
 }
+
+/* Fancy Product Quick View Modal */
+.sku-card{cursor:pointer}
+.sku-card .qv-hint{position:absolute;top:14px;right:14px;z-index:2;background:rgba(255,255,255,.92);border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.62rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--black);opacity:0;transform:translateY(-4px);transition:opacity .22s ease,transform .22s ease;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+@media(hover:hover){.sku-card:hover .qv-hint{opacity:1;transform:translateY(0)}}
+.qv-backdrop{position:fixed;inset:0;background:rgba(10,10,10,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:2100;display:none;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .24s ease}
+.qv-backdrop.open{display:flex;opacity:1}
+.qv-dialog{background:var(--white);border:1px solid rgba(0,0,0,.08);border-radius:22px;max-width:860px;width:100%;max-height:90dvh;overflow:hidden;box-shadow:0 32px 80px rgba(0,0,0,.28),0 4px 16px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1.15fr;position:relative;transform:translateY(18px) scale(.96);opacity:0;transition:transform .28s cubic-bezier(.16,1,.3,1),opacity .24s ease}
+.qv-backdrop.open .qv-dialog{transform:translateY(0) scale(1);opacity:1}
+.qv-close{position:absolute;top:14px;right:14px;z-index:5;width:38px;height:38px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.94);color:var(--black);font-size:1.3rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .18s,transform .18s}
+.qv-close:hover{background:var(--black);color:var(--white);transform:rotate(90deg)}
+.qv-media{background:linear-gradient(145deg,#fafafa 0%,#f0f1f3 100%);display:flex;align-items:center;justify-content:center;padding:34px;position:relative;min-height:320px}
+.qv-media img{max-width:100%;max-height:340px;object-fit:contain;filter:drop-shadow(0 16px 32px rgba(0,0,0,.1));transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.qv-media:hover img{transform:scale(1.04)}
+.qv-body{padding:34px 32px 30px;display:flex;flex-direction:column;overflow-y:auto;max-height:90dvh}
+.qv-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;padding-right:36px}
+.qv-chip{font-size:.66rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--grey-100);color:var(--grey-600)}
+.qv-chip.in{background:#eef9f2;color:#146c37}
+.qv-title{font-family:var(--font-display);font-size:clamp(1.25rem,2.2vw,1.65rem);font-weight:500;line-height:1.22;color:var(--black);margin-bottom:14px}
+.qv-desc{font-size:.9rem;line-height:1.68;color:var(--grey-600);margin-bottom:18px}
+.qv-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.qv-trust span{background:var(--grey-100);border:1px solid var(--border);border-radius:10px;padding:9px 8px;text-align:center;font-size:.7rem;font-weight:500;color:var(--black);line-height:1.3}
+.qv-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.qv-actions .btn-quote,.qv-actions .btn-email{min-height:46px;font-size:.76rem;font-weight:600;cursor:pointer}
+.qv-guide-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;padding:10px 16px;border-radius:999px;border:1px dashed rgba(0,0,0,.22);font-size:.76rem;font-weight:500;color:var(--black);transition:all .2s;text-decoration:none}
+.qv-guide-link:hover{border-style:solid;border-color:var(--black);background:var(--grey-100)}
+.qv-guide-link[hidden]{display:none}
+@media(max-width:740px){
+  .qv-backdrop{padding:10px;align-items:flex-end}
+  .qv-dialog{grid-template-columns:1fr;border-radius:20px 20px 14px 14px;max-height:92dvh}
+  .qv-media{min-height:190px;max-height:230px;padding:20px}
+  .qv-media img{max-height:175px}
+  .qv-body{padding:20px 18px 22px;max-height:calc(92dvh - 210px)}
+  .qv-trust{grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}
+  .qv-trust span{font-size:.64rem;padding:7px 4px}
+  .qv-actions{grid-template-columns:1fr}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://products.aouragrp.com/"}, {"@type": "ListItem", "position": 2, "name": "Towels, Tissues & Toilet Paper", "item": "https://products.aouragrp.com/products/tissues-hygiene.html"}]}, {"@type": "ItemList", "name": "Towels, Tissues & Toilet Paper", "numberOfItems": 2, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Thing", "name": "Toilet Paper Rolls – 50 Rolls (400 Sheets/Roll)", "url": "https://products.aouragrp.com/products/tissues-hygiene.html", "image": "https://products.aouragrp.com/images/B0H3X1LPFX.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Thing", "name": "Zaina Tissues 600 Sheets (Pack of 30 Boxes)", "url": "https://products.aouragrp.com/products/tissues-hygiene.html", "image": "https://products.aouragrp.com/images/B0HJ419RFJ.jpg"}}]}]}</script>
 <meta content="AE-DU" name="geo.region"/>
@@ -225,7 +262,7 @@
 <button id="stockBtn" class="cat-filter" type="button">In Stock Only</button>
 </div>
 <div class="sku-grid" id="grid">
-<article class="sku-card" data-stock="0" data-search="toilet paper rolls – 50 rolls (400 sheets/roll) tr400-50r2 b0h3x1lpfx">
+<article class="sku-card" data-desc="Bulk 2-ply toilet paper rolls (50 Rolls × 400 Sheets (20,000 Sheets Total)) engineered for softness, strength, and commercial value. Septic-safe, absorbent, and hygienically packed for offices, hotels, restaurants, clinics, and homes." data-stock="0" data-search="toilet paper rolls – 50 rolls (400 sheets/roll) tr400-50r2 b0h3x1lpfx"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0H3X1LPFX.jpg" alt="Toilet Paper Rolls – 50 Rolls (400 Sheets/Roll)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">TR400-50R2</span><span class="sku-badge req">On Request</span></div>
   <h2>Toilet Paper Rolls – 50 Rolls (400 Sheets/Roll)</h2>
@@ -233,7 +270,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H3X1LPFX" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Toilet Paper Rolls – 50 Rolls (400 Sheets/Roll)" data-sku="TR400-50R2">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="zaina tissues 600 sheets (pack of 30 boxes) zna-nyl-600-30pk b0hj419rfj">
+</article><article class="sku-card" data-desc="Experience superior softness, absorbency, and hygiene with our 2-ply facial tissue paper. Crafted for premium comfort, these gentle yet durable disposable tissues are perfect for sensitive skin, everyday facial care, and hand drying. Each highly absorbent sheet quickly soaks up moisture to keep your hands and face clean and dry. This…" data-stock="1" data-search="zaina tissues 600 sheets (pack of 30 boxes) zna-nyl-600-30pk b0hj419rfj"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0HJ419RFJ.jpg" alt="Zaina Tissues 600 Sheets (Pack of 30 Boxes)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">ZNA-NYL-600-30PK</span><span class="sku-badge in">In Stock</span></div>
   <h2>Zaina Tissues 600 Sheets (Pack of 30 Boxes)</h2>
@@ -242,7 +279,7 @@
     <button type="button" class="btn-email enq-trigger" data-title="Zaina Tissues 600 Sheets (Pack of 30 Boxes)" data-sku="ZNA-NYL-600-30PK">Enquire Now</button>
   </div>
 </article>
-<article class="sku-card" data-stock="1" data-search="facial tissues bulk pack (fjr-nyl-5002) fjr-nyl-5002 b0h3wqgcwy">
+<article class="sku-card" data-desc="Soft and absorbent 2-ply facial tissues in a bulk carton of 30 nylon packs with 500 sheets each (15,000 sheets total). Single-use tissues for facial care, hand drying and personal hygiene in homes, offices, hotels, restaurants, cafes, clinics, salons and schools." data-stock="1" data-search="facial tissues bulk pack (fjr-nyl-5002) fjr-nyl-5002 b0h3wqgcwy"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0H3WQGCWY.jpg" alt="Facial Tissues Bulk Pack (FJR-NYL-5002)" width="600" height="600" loading="lazy" decoding="async"/></div>
   <div class="sku-meta"><span class="sku-code">FJR-NYL-5002</span><span class="sku-badge in">In Stock</span></div>
   <h2>Facial Tissues Bulk Pack (FJR-NYL-5002)</h2>
@@ -250,7 +287,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H3WQGCWY" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Facial Tissues Bulk Pack (FJR-NYL-5002)" data-sku="FJR-NYL-5002">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="facial tissues bulk pack (frs-nyl2) frs-nyl2 b0h3wkgd5r">
+</article><article class="sku-card" data-desc="Soft and absorbent 2-ply facial tissues in a bulk carton of 30 nylon packs with 400 sheets each (12,000 sheets total). Disposable tissues for everyday use in homes, offices, restaurants and commercial environments." data-stock="1" data-search="facial tissues bulk pack (frs-nyl2) frs-nyl2 b0h3wkgd5r"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0H3WKGD5R.jpg" alt="Facial Tissues Bulk Pack (FRS-NYL2)" width="600" height="600" loading="lazy" decoding="async"/></div>
   <div class="sku-meta"><span class="sku-code">FRS-NYL2</span><span class="sku-badge in">In Stock</span></div>
   <h2>Facial Tissues Bulk Pack (FRS-NYL2)</h2>
@@ -258,7 +295,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0H3WKGD5R" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Facial Tissues Bulk Pack (FRS-NYL2)" data-sku="FRS-NYL2">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="bath towel 90×180 cm (600 gsm) 90x180 600 gsm b0gzj8vtlb">
+</article><article class="sku-card" data-desc="Experience the true feeling of 5-star hotel luxury with the AOURA Jumbo Bath Towel, crafted for those who value premium comfort, superior quality, and everyday indulgence. Designed to match the standards of world-class hotels and resorts, this towel brings a spa-like experience right into your home. Made from high-quality cotton with a…" data-stock="1" data-search="bath towel 90×180 cm (600 gsm) 90x180 600 gsm b0gzj8vtlb"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0GZJ8VTLB.jpg" alt="Bath Towel 90×180 cm (600 GSM)" width="600" height="600" loading="lazy" decoding="async"/></div>
   <div class="sku-meta"><span class="sku-code">90x180 600 GSM</span><span class="sku-badge in">In Stock</span></div>
   <h2>Bath Towel 90×180 cm (600 GSM)</h2>
@@ -405,6 +442,116 @@
   });
   enqClose.addEventListener('click',function(){enqModal.classList.remove('open');});document.addEventListener('keydown',function(e){if(e.key==='Escape'){enqModal.classList.remove('open');if(drawer)drawer.classList.remove('open');}});
   enqModal.addEventListener('click',function(e){if(e.target===enqModal)enqModal.classList.remove('open');});
+})();
+</script>
+
+<div class="qv-backdrop" id="qvModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" aria-hidden="true">
+  <div class="qv-dialog">
+    <button type="button" class="qv-close" id="qvClose" aria-label="Close product details">&times;</button>
+    <div class="qv-media"><img id="qvImg" src="" alt="" loading="lazy" decoding="async"/></div>
+    <div class="qv-body">
+      <div class="qv-meta">
+        <span class="qv-chip" id="qvStock"></span>
+        <span class="qv-chip" id="qvSku"></span>
+        <span class="qv-chip" id="qvAsin"></span>
+      </div>
+      <h3 class="qv-title" id="qvTitle"></h3>
+      <p class="qv-desc" id="qvDesc"></p>
+      <div class="qv-trust">
+        <span>Dubai &amp; Sharjah Stock</span>
+        <span>UAE-Wide Delivery</span>
+        <span>B2B VAT Invoice</span>
+      </div>
+      <div class="qv-actions">
+        <a class="btn-quote" id="qvAmazon" href="#" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        <button type="button" class="btn-email" id="qvEnquire">Enquire Now</button>
+      </div>
+      <a class="qv-guide-link" id="qvGuide" href="#" hidden>View Full Specs &amp; Guide &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script id="qvScript">
+(function(){
+  var qv=document.getElementById('qvModal');
+  if(!qv)return;
+  var qvClose=document.getElementById('qvClose');
+  var qvImg=document.getElementById('qvImg');
+  var qvStock=document.getElementById('qvStock');
+  var qvSku=document.getElementById('qvSku');
+  var qvAsin=document.getElementById('qvAsin');
+  var qvTitle=document.getElementById('qvTitle');
+  var qvDesc=document.getElementById('qvDesc');
+  var qvAmazon=document.getElementById('qvAmazon');
+  var qvEnquire=document.getElementById('qvEnquire');
+  var qvGuide=document.getElementById('qvGuide');
+  var activeCard=null;
+
+  function openQV(card){
+    activeCard=card;
+    var img=card.querySelector('.sp-img-wrap img');
+    var h2=card.querySelector('h2');
+    var skuEl=card.querySelector('.sku-code');
+    var badge=card.querySelector('.sku-badge');
+    var amz=card.querySelector('.sku-actions a.btn-quote');
+    var enqBtn=card.querySelector('.sku-actions button.enq-trigger');
+    var guideA=card.querySelector('.sp-img-wrap a, h2 a');
+
+    var title=(enqBtn&&enqBtn.dataset.title)||(h2?h2.textContent.trim():'');
+    var sku=(enqBtn&&enqBtn.dataset.sku)||(skuEl?skuEl.textContent.trim():'');
+    var amzHref=amz?amz.getAttribute('href'):'';
+    var asinMatch=amzHref.match(/\/dp\/([A-Z0-9]{10})/);
+    var asin=asinMatch?asinMatch[1]:'';
+    var desc=card.dataset.desc||'Genuine UAE-stocked product available for single-unit orders on Amazon.ae or wholesale B2B quotes delivered across Dubai, Sharjah, and all Emirates.';
+
+    if(img){qvImg.setAttribute('src',img.getAttribute('src')||'');qvImg.setAttribute('alt',title);}
+    qvTitle.textContent=title;
+    qvDesc.textContent=desc;
+
+    var inStock=badge&&badge.classList.contains('in');
+    qvStock.textContent=badge?badge.textContent.trim():(card.dataset.stock==='1'?'In Stock':'On Request');
+    qvStock.className='qv-chip'+(inStock?' in':'');
+    qvSku.textContent=sku?'SKU: '+sku:'';
+    qvSku.hidden=!sku;
+    qvAsin.textContent=asin?'ASIN: '+asin:'';
+    qvAsin.hidden=!asin;
+
+    if(amzHref){qvAmazon.setAttribute('href',amzHref);qvAmazon.hidden=false;}else{qvAmazon.hidden=true;}
+
+    if(guideA){qvGuide.setAttribute('href',guideA.getAttribute('href'));qvGuide.hidden=false;}
+    else{qvGuide.hidden=true;}
+
+    qv.classList.add('open');
+    qv.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+
+  function closeQV(){
+    qv.classList.remove('open');
+    qv.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+
+  document.addEventListener('click',function(e){
+    var card=e.target.closest('.sku-card');
+    if(!card)return;
+    // Let direct Buy on Amazon / Enquire Now buttons behave normally
+    if(e.target.closest('.sku-actions'))return;
+    // Intercept image/title clicks to open fancy Quick View modal
+    if(e.target.closest('a'))e.preventDefault();
+    openQV(card);
+  });
+
+  qvEnquire.addEventListener('click',function(){
+    if(!activeCard)return;
+    var btn=activeCard.querySelector('.enq-trigger');
+    closeQV();
+    if(btn)btn.click();
+  });
+
+  qvClose.addEventListener('click',closeQV);
+  qv.addEventListener('click',function(e){if(e.target===qv)closeQV();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&qv.classList.contains('open'))closeQV();});
 })();
 </script>
 </body>

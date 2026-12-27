@@ -166,6 +166,43 @@
   #location .reveal[style*="min-height: 350px"]{min-height:220px !important}
   section#insights{padding:44px 14px !important}
 }
+
+/* Fancy Product Quick View Modal */
+.sku-card{cursor:pointer}
+.sku-card .qv-hint{position:absolute;top:14px;right:14px;z-index:2;background:rgba(255,255,255,.92);border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.62rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--black);opacity:0;transform:translateY(-4px);transition:opacity .22s ease,transform .22s ease;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+@media(hover:hover){.sku-card:hover .qv-hint{opacity:1;transform:translateY(0)}}
+.qv-backdrop{position:fixed;inset:0;background:rgba(10,10,10,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:2100;display:none;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .24s ease}
+.qv-backdrop.open{display:flex;opacity:1}
+.qv-dialog{background:var(--white);border:1px solid rgba(0,0,0,.08);border-radius:22px;max-width:860px;width:100%;max-height:90dvh;overflow:hidden;box-shadow:0 32px 80px rgba(0,0,0,.28),0 4px 16px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1.15fr;position:relative;transform:translateY(18px) scale(.96);opacity:0;transition:transform .28s cubic-bezier(.16,1,.3,1),opacity .24s ease}
+.qv-backdrop.open .qv-dialog{transform:translateY(0) scale(1);opacity:1}
+.qv-close{position:absolute;top:14px;right:14px;z-index:5;width:38px;height:38px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.94);color:var(--black);font-size:1.3rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .18s,transform .18s}
+.qv-close:hover{background:var(--black);color:var(--white);transform:rotate(90deg)}
+.qv-media{background:linear-gradient(145deg,#fafafa 0%,#f0f1f3 100%);display:flex;align-items:center;justify-content:center;padding:34px;position:relative;min-height:320px}
+.qv-media img{max-width:100%;max-height:340px;object-fit:contain;filter:drop-shadow(0 16px 32px rgba(0,0,0,.1));transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.qv-media:hover img{transform:scale(1.04)}
+.qv-body{padding:34px 32px 30px;display:flex;flex-direction:column;overflow-y:auto;max-height:90dvh}
+.qv-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;padding-right:36px}
+.qv-chip{font-size:.66rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--grey-100);color:var(--grey-600)}
+.qv-chip.in{background:#eef9f2;color:#146c37}
+.qv-title{font-family:var(--font-display);font-size:clamp(1.25rem,2.2vw,1.65rem);font-weight:500;line-height:1.22;color:var(--black);margin-bottom:14px}
+.qv-desc{font-size:.9rem;line-height:1.68;color:var(--grey-600);margin-bottom:18px}
+.qv-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.qv-trust span{background:var(--grey-100);border:1px solid var(--border);border-radius:10px;padding:9px 8px;text-align:center;font-size:.7rem;font-weight:500;color:var(--black);line-height:1.3}
+.qv-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.qv-actions .btn-quote,.qv-actions .btn-email{min-height:46px;font-size:.76rem;font-weight:600;cursor:pointer}
+.qv-guide-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;padding:10px 16px;border-radius:999px;border:1px dashed rgba(0,0,0,.22);font-size:.76rem;font-weight:500;color:var(--black);transition:all .2s;text-decoration:none}
+.qv-guide-link:hover{border-style:solid;border-color:var(--black);background:var(--grey-100)}
+.qv-guide-link[hidden]{display:none}
+@media(max-width:740px){
+  .qv-backdrop{padding:10px;align-items:flex-end}
+  .qv-dialog{grid-template-columns:1fr;border-radius:20px 20px 14px 14px;max-height:92dvh}
+  .qv-media{min-height:190px;max-height:230px;padding:20px}
+  .qv-media img{max-height:175px}
+  .qv-body{padding:20px 18px 22px;max-height:calc(92dvh - 210px)}
+  .qv-trust{grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}
+  .qv-trust span{font-size:.64rem;padding:7px 4px}
+  .qv-actions{grid-template-columns:1fr}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://products.aouragrp.com/"}, {"@type": "ListItem", "position": 2, "name": "Packing Tape & Masking Tape", "item": "https://products.aouragrp.com/products/packing-masking-tape.html"}]}, {"@type": "ItemList", "name": "Packing Tape & Masking Tape", "numberOfItems": 15, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Thing", "name": "Masking Tape – 72 Rolls (48mm x 10 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DS1DPTFX.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Thing", "name": "Clear Packing Tape – 36 Rolls (48mm x 100 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B8-4PXK-XUXS.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Thing", "name": "Clear Packing Tape – 36 Rolls (48mm x 100 Yards) [AG]", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DRFR4KDJ.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Thing", "name": "Clear Packing Tape – 36 Rolls (48mm x 50 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/HT-2OIP-TZ1X.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Thing", "name": "Clear Packing Tape – 12 Rolls (48mm x 50 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/HT-2OIP-TZ1X.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Thing", "name": "Clear Packing Tape – 36 Rolls (48mm x 50 Yards) [AG]", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DRFQW1BT.jpg"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Thing", "name": "Clear Packing Tape – 6 Rolls (48mm x 100 Yards) [AG]", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DR63R982.jpg"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Thing", "name": "Clear Packing Tape – 6 Rolls (48mm x 50 Yards) [AG]", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DR5V43P9.jpg"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Thing", "name": "Clear Packing Tape – 6 Rolls (48mm x 100 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/LF-K6OW-100YD.jpg"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Thing", "name": "Clear Packing Tape – 6 Rolls (48mm x 50 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DR5V43P9.jpg"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Thing", "name": "AOURA Masking Tape – 24 Rolls (48mm x 10 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0DS1B6JNS.jpg"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Thing", "name": "Masking Tape – 24 Rolls (48mm x 25 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0FDL2Q4C7.jpg"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Thing", "name": "Masking Tape – 48 Rolls (48mm x 25 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0FF7F4DJD.jpg"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Thing", "name": "Masking Tape – 72 Rolls (48mm x 25 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0FF7SJR17.jpg"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "Thing", "name": "Masking Tape – 48 Rolls (48mm x 10 Yards)", "url": "https://products.aouragrp.com/products/packing-masking-tape.html", "image": "https://products.aouragrp.com/images/B0F8D1GWP4.jpg"}}]}]}</script>
 <meta content="AE-DU" name="geo.region"/>
@@ -225,7 +262,7 @@
 <button id="stockBtn" class="cat-filter" type="button">In Stock Only</button>
 </div>
 <div class="sku-grid" id="grid">
-<article class="sku-card" data-stock="1" data-search="masking tape – 72 rolls (48mm x 10 yards) 9x-r7ph-rtrq b0ds1dptfx">
+<article class="sku-card" data-desc="Masking Tape - 72 Rolls | 48mm x 10 Yards Durable Multi-Purpose Tape for Painting, Crafting, Labeling, and Home Improvement Tackle all your projects with confidence using our high-quality masking tape. This set of 24 bulk masking tape rolls is designed to meet all your adhesive needs&amp;mdash;whether for painting, crafting, labeling, or…" data-stock="1" data-search="masking tape – 72 rolls (48mm x 10 yards) 9x-r7ph-rtrq b0ds1dptfx"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0DS1DPTFX.jpg" alt="Masking Tape – 72 Rolls (48mm x 10 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">9X-R7PH-RTRQ</span><span class="sku-badge in">In Stock</span></div>
   <h2>Masking Tape – 72 Rolls (48mm x 10 Yards)</h2>
@@ -233,7 +270,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DS1DPTFX" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 72 Rolls (48mm x 10 Yards)" data-sku="9X-R7PH-RTRQ">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 100 yards) b8-4pxk-xuxs b0drfr4kdj">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 6 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior strength…" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 100 yards) b8-4pxk-xuxs b0drfr4kdj"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B8-4PXK-XUXS.jpg" alt="Clear Packing Tape – 36 Rolls (48mm x 100 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">B8-4PXK-XUXS</span><span class="sku-badge in">In Stock</span></div>
   <h2>Clear Packing Tape – 36 Rolls (48mm x 100 Yards)</h2>
@@ -241,7 +278,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DRFR4KDJ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 36 Rolls (48mm x 100 Yards)" data-sku="B8-4PXK-XUXS">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 100 yards) [ag] b8-ag-4pxk-xuxs b0drfr4kdj">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 6 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior strength…" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 100 yards) [ag] b8-ag-4pxk-xuxs b0drfr4kdj"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0DRFR4KDJ.jpg" alt="Clear Packing Tape – 36 Rolls (48mm x 100 Yards) [AG]" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">B8-AG-4PXK-XUXS</span><span class="sku-badge in">In Stock</span></div>
   <h2>Clear Packing Tape – 36 Rolls (48mm x 100 Yards) [AG]</h2>
@@ -249,7 +286,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DRFR4KDJ" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 36 Rolls (48mm x 100 Yards) [AG]" data-sku="B8-AG-4PXK-XUXS">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 50 yards) ht-2oip-tz1x b0drfqw1bt">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 36 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior…" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 50 yards) ht-2oip-tz1x b0drfqw1bt"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/HT-2OIP-TZ1X.jpg" alt="Clear Packing Tape – 36 Rolls (48mm x 50 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">HT-2OIP-TZ1X</span><span class="sku-badge in">In Stock</span></div>
   <h2>Clear Packing Tape – 36 Rolls (48mm x 50 Yards)</h2>
@@ -257,7 +294,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DRFQW1BT" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 36 Rolls (48mm x 50 Yards)" data-sku="HT-2OIP-TZ1X">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="clear packing tape – 12 rolls (48mm x 50 yards) ht-2oip-tz1x-12 b0ds952tn7">
+</article><article class="sku-card" data-stock="0" data-search="clear packing tape – 12 rolls (48mm x 50 yards) ht-2oip-tz1x-12 b0ds952tn7"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/HT-2OIP-TZ1X.jpg" alt="Clear Packing Tape – 12 Rolls (48mm x 50 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">HT-2OIP-TZ1X-12</span><span class="sku-badge req">On Request</span></div>
   <h2>Clear Packing Tape – 12 Rolls (48mm x 50 Yards)</h2>
@@ -265,7 +302,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DS952TN7" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 12 Rolls (48mm x 50 Yards)" data-sku="HT-2OIP-TZ1X-12">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 50 yards) [ag] ht-ag-2oip-tz1x b0drfqw1bt">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 36 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior…" data-stock="1" data-search="clear packing tape – 36 rolls (48mm x 50 yards) [ag] ht-ag-2oip-tz1x b0drfqw1bt"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0DRFQW1BT.jpg" alt="Clear Packing Tape – 36 Rolls (48mm x 50 Yards) [AG]" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">HT-AG-2OIP-TZ1X</span><span class="sku-badge in">In Stock</span></div>
   <h2>Clear Packing Tape – 36 Rolls (48mm x 50 Yards) [AG]</h2>
@@ -273,7 +310,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DRFQW1BT" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 36 Rolls (48mm x 50 Yards) [AG]" data-sku="HT-AG-2OIP-TZ1X">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="0" data-search="clear packing tape – 6 rolls (48mm x 100 yards) [ag] lf-ag-k6ow-100yd b0dr63r982">
+</article><article class="sku-card" data-desc="AOURA Heavy-Duty Clear Packing Tape (6 Rolls, 48mm x 100 Yards (91.4m)) features commercial 48-micron BOPP film and instant-grab acrylic adhesive. Designed for secure box sealing, parcel shipping, e-commerce dispatch, and household moving." data-stock="0" data-search="clear packing tape – 6 rolls (48mm x 100 yards) [ag] lf-ag-k6ow-100yd b0dr63r982"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0DR63R982.jpg" alt="Clear Packing Tape – 6 Rolls (48mm x 100 Yards) [AG]" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">LF-AG-K6OW-100YD</span><span class="sku-badge req">On Request</span></div>
   <h2>Clear Packing Tape – 6 Rolls (48mm x 100 Yards) [AG]</h2>
@@ -281,7 +318,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DR63R982" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 6 Rolls (48mm x 100 Yards) [AG]" data-sku="LF-AG-K6OW-100YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 50 yards) [ag] lf-ag-k6ow-ziqf b0dr5v43p9">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 6 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior strength…" data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 50 yards) [ag] lf-ag-k6ow-ziqf b0dr5v43p9"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0DR5V43P9.jpg" alt="Clear Packing Tape – 6 Rolls (48mm x 50 Yards) [AG]" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">LF-AG-K6OW-ZIQF</span><span class="sku-badge in">In Stock</span></div>
   <h2>Clear Packing Tape – 6 Rolls (48mm x 50 Yards) [AG]</h2>
@@ -289,7 +326,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DR5V43P9" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 6 Rolls (48mm x 50 Yards) [AG]" data-sku="LF-AG-K6OW-ZIQF">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 100 yards) lf-k6ow-100yd b0dr63r982">
+</article><article class="sku-card" data-desc="AOURA Heavy-Duty Clear Packing Tape (6 Rolls, 48mm x 100 Yards (91.4m)) features commercial 48-micron BOPP film and instant-grab acrylic adhesive. Designed for secure box sealing, parcel shipping, e-commerce dispatch, and household moving." data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 100 yards) lf-k6ow-100yd b0dr63r982"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/LF-K6OW-100YD.jpg" alt="Clear Packing Tape – 6 Rolls (48mm x 100 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">LF-K6OW-100YD</span><span class="sku-badge in">In Stock</span></div>
   <h2>Clear Packing Tape – 6 Rolls (48mm x 100 Yards)</h2>
@@ -297,7 +334,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DR63R982" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 6 Rolls (48mm x 100 Yards)" data-sku="LF-K6OW-100YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 50 yards) lf-k6ow-ziqf b0dr5v43p9">
+</article><article class="sku-card" data-desc="Need reliable packing solutions for moving, shipping, or everyday use? This clear packing tape 6 rolls pack is the perfect solution. Each roll contains a generous 50 yards of wide packing tape (48mm, approximately 2 inch packing tape) making it ideal for various applications. This heavy duty packing tape is designed for superior strength…" data-stock="1" data-search="clear packing tape – 6 rolls (48mm x 50 yards) lf-k6ow-ziqf b0dr5v43p9"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0DR5V43P9.jpg" alt="Clear Packing Tape – 6 Rolls (48mm x 50 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">LF-K6OW-ZIQF</span><span class="sku-badge in">In Stock</span></div>
   <h2>Clear Packing Tape – 6 Rolls (48mm x 50 Yards)</h2>
@@ -305,7 +342,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DR5V43P9" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Clear Packing Tape – 6 Rolls (48mm x 50 Yards)" data-sku="LF-K6OW-ZIQF">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="aoura masking tape – 24 rolls (48mm x 10 yards) mt-b24-10yd b0ds1b6jns">
+</article><article class="sku-card" data-desc="AOURA Premium Masking Tape (24 Rolls, 48mm x 10 Yards) features 130 micron conformable crepe paper and solvent-free natural rubber adhesive. Engineered for professional wall painting, clean-edge masking, light-duty bundling, and surface labeling with guaranteed residue-free clean removal." data-stock="1" data-search="aoura masking tape – 24 rolls (48mm x 10 yards) mt-b24-10yd b0ds1b6jns"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0DS1B6JNS.jpg" alt="AOURA Masking Tape – 24 Rolls (48mm x 10 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">MT-B24-10YD</span><span class="sku-badge in">In Stock</span></div>
   <h2>AOURA Masking Tape – 24 Rolls (48mm x 10 Yards)</h2>
@@ -313,7 +350,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DS1B6JNS" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="AOURA Masking Tape – 24 Rolls (48mm x 10 Yards)" data-sku="MT-B24-10YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="masking tape – 24 rolls (48mm x 25 yards) mt-b24-25yd b0fdl2q4c7">
+</article><article class="sku-card" data-desc="AOURA Premium Masking Tape (24 Rolls, 48mm x 25 Yards) features 130 micron conformable crepe paper and solvent-free natural rubber adhesive. Engineered for professional wall painting, clean-edge masking, light-duty bundling, and surface labeling with guaranteed residue-free clean removal." data-stock="1" data-search="masking tape – 24 rolls (48mm x 25 yards) mt-b24-25yd b0fdl2q4c7"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0FDL2Q4C7.jpg" alt="Masking Tape – 24 Rolls (48mm x 25 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">MT-B24-25YD</span><span class="sku-badge in">In Stock</span></div>
   <h2>Masking Tape – 24 Rolls (48mm x 25 Yards)</h2>
@@ -321,7 +358,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FDL2Q4C7" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 24 Rolls (48mm x 25 Yards)" data-sku="MT-B24-25YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="masking tape – 48 rolls (48mm x 25 yards) mt-b48-25yd b0ff7f4djd">
+</article><article class="sku-card" data-desc="Masking Tape - 24 Rolls | 48mm x 10 Yards Durable Multi-Purpose Tape for Painting, Crafting, Labeling, and Home Improvement Tackle all your projects with confidence using our high-quality masking tape. This set of 24 bulk masking tape rolls is designed to meet all your adhesive needs&amp;mdash;whether for painting, crafting, labeling, or…" data-stock="1" data-search="masking tape – 48 rolls (48mm x 25 yards) mt-b48-25yd b0ff7f4djd"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0FF7F4DJD.jpg" alt="Masking Tape – 48 Rolls (48mm x 25 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">MT-B48-25YD</span><span class="sku-badge in">In Stock</span></div>
   <h2>Masking Tape – 48 Rolls (48mm x 25 Yards)</h2>
@@ -329,7 +366,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FF7F4DJD" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 48 Rolls (48mm x 25 Yards)" data-sku="MT-B48-25YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="masking tape – 72 rolls (48mm x 25 yards) mt-b72-25yd b0ff7sjr17">
+</article><article class="sku-card" data-desc="Masking Tape - 24 Rolls | 48mm x 10 Yards Durable Multi-Purpose Tape for Painting, Crafting, Labeling, and Home Improvement Tackle all your projects with confidence using our high-quality masking tape. This set of 24 bulk masking tape rolls is designed to meet all your adhesive needs&amp;mdash;whether for painting, crafting, labeling, or…" data-stock="1" data-search="masking tape – 72 rolls (48mm x 25 yards) mt-b72-25yd b0ff7sjr17"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0FF7SJR17.jpg" alt="Masking Tape – 72 Rolls (48mm x 25 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">MT-B72-25YD</span><span class="sku-badge in">In Stock</span></div>
   <h2>Masking Tape – 72 Rolls (48mm x 25 Yards)</h2>
@@ -337,7 +374,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FF7SJR17" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 72 Rolls (48mm x 25 Yards)" data-sku="MT-B72-25YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="masking tape – 48 rolls (48mm x 10 yards) rg-wtpr-9bgc b0f8d1gwp4">
+</article><article class="sku-card" data-desc="Masking Tape - 48 Rolls | 48mm x 10 Yards Durable Multi-Purpose Tape for Painting, Crafting, Labeling, and Home Improvement Tackle all your projects with confidence using our high-quality masking tape. This set of 24 bulk masking tape rolls is designed to meet all your adhesive needs&amp;mdash;whether for painting, crafting, labeling, or…" data-stock="1" data-search="masking tape – 48 rolls (48mm x 10 yards) rg-wtpr-9bgc b0f8d1gwp4"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0F8D1GWP4.jpg" alt="Masking Tape – 48 Rolls (48mm x 10 Yards)" loading="lazy" decoding="async"/ width="600" height="600"></div>
   <div class="sku-meta"><span class="sku-code">RG-WTPR-9BGC</span><span class="sku-badge in">In Stock</span></div>
   <h2>Masking Tape – 48 Rolls (48mm x 10 Yards)</h2>
@@ -346,7 +383,7 @@
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 48 Rolls (48mm x 10 Yards)" data-sku="RG-WTPR-9BGC">Enquire Now</button>
   </div>
 </article>
-<article class="sku-card" data-stock="1" data-search="masking tape – 24 rolls (48mm x 15 yards) mt-b24-15yd b0fdl5lk7n">
+<article class="sku-card" data-desc="Stock your job site, warehouse, or studio with the AOURA 2-Inch Masking Tape (24 Rolls, 48mm x 15 Yards). Crafted from durable 130-micron cream crepe paper with a clean-release rubber adhesive, this general-purpose painters tape delivers strong multi-surface hold and crisp, bleed-free paint lines across walls, wood trim, glass, metal,…" data-stock="1" data-search="masking tape – 24 rolls (48mm x 15 yards) mt-b24-15yd b0fdl5lk7n"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0FDL5LK7N.jpg" alt="Masking Tape – 24 Rolls (48mm x 15 Yards)" width="600" height="600" loading="lazy" decoding="async"/></div>
   <div class="sku-meta"><span class="sku-code">MT-B24-15YD</span><span class="sku-badge in">In Stock</span></div>
   <h2>Masking Tape – 24 Rolls (48mm x 15 Yards)</h2>
@@ -354,7 +391,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0FDL5LK7N" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 24 Rolls (48mm x 15 Yards)" data-sku="MT-B24-15YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="masking tape – 48 rolls (48mm x 15 yards) mt-b48-15yd b0ds1dfm2q">
+</article><article class="sku-card" data-desc="Stock your job site, warehouse, or studio with the AOURA 2-Inch Masking Tape (48 Rolls, 48mm x 15 Yards). Crafted from durable 130-micron cream crepe paper with a clean-release rubber adhesive, this general-purpose painters tape delivers strong multi-surface hold and crisp, bleed-free paint lines across walls, wood trim, glass, metal,…" data-stock="1" data-search="masking tape – 48 rolls (48mm x 15 yards) mt-b48-15yd b0ds1dfm2q"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0DS1DFM2Q.jpg" alt="Masking Tape – 48 Rolls (48mm x 15 Yards)" width="600" height="600" loading="lazy" decoding="async"/></div>
   <div class="sku-meta"><span class="sku-code">MT-B48-15YD</span><span class="sku-badge in">In Stock</span></div>
   <h2>Masking Tape – 48 Rolls (48mm x 15 Yards)</h2>
@@ -362,7 +399,7 @@
     <a class="btn-quote" href="https://www.amazon.ae/dp/B0DS1DFM2Q" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
     <button type="button" class="btn-email enq-trigger" data-title="Masking Tape – 48 Rolls (48mm x 15 Yards)" data-sku="MT-B48-15YD">Enquire Now</button>
   </div>
-</article><article class="sku-card" data-stock="1" data-search="masking tape – 72 rolls (48mm x 15 yards) mt-b72-15yd b0ff85czl6">
+</article><article class="sku-card" data-desc="Stock your job site, warehouse, or studio with the AOURA 2-Inch Masking Tape (72 Rolls, 48mm x 15 Yards). Crafted from durable 130-micron cream crepe paper with a clean-release rubber adhesive, this general-purpose painters tape delivers strong multi-surface hold and crisp, bleed-free paint lines across walls, wood trim, glass, metal,…" data-stock="1" data-search="masking tape – 72 rolls (48mm x 15 yards) mt-b72-15yd b0ff85czl6"><span class="qv-hint">Quick View</span>
   <div class="sp-img-wrap"><img src="../images/B0FF85CZL6.jpg" alt="Masking Tape – 72 Rolls (48mm x 15 Yards)" width="600" height="600" loading="lazy" decoding="async"/></div>
   <div class="sku-meta"><span class="sku-code">MT-B72-15YD</span><span class="sku-badge in">In Stock</span></div>
   <h2>Masking Tape – 72 Rolls (48mm x 15 Yards)</h2>
@@ -509,6 +546,116 @@
   });
   enqClose.addEventListener('click',function(){enqModal.classList.remove('open');});document.addEventListener('keydown',function(e){if(e.key==='Escape'){enqModal.classList.remove('open');if(drawer)drawer.classList.remove('open');}});
   enqModal.addEventListener('click',function(e){if(e.target===enqModal)enqModal.classList.remove('open');});
+})();
+</script>
+
+<div class="qv-backdrop" id="qvModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" aria-hidden="true">
+  <div class="qv-dialog">
+    <button type="button" class="qv-close" id="qvClose" aria-label="Close product details">&times;</button>
+    <div class="qv-media"><img id="qvImg" src="" alt="" loading="lazy" decoding="async"/></div>
+    <div class="qv-body">
+      <div class="qv-meta">
+        <span class="qv-chip" id="qvStock"></span>
+        <span class="qv-chip" id="qvSku"></span>
+        <span class="qv-chip" id="qvAsin"></span>
+      </div>
+      <h3 class="qv-title" id="qvTitle"></h3>
+      <p class="qv-desc" id="qvDesc"></p>
+      <div class="qv-trust">
+        <span>Dubai &amp; Sharjah Stock</span>
+        <span>UAE-Wide Delivery</span>
+        <span>B2B VAT Invoice</span>
+      </div>
+      <div class="qv-actions">
+        <a class="btn-quote" id="qvAmazon" href="#" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        <button type="button" class="btn-email" id="qvEnquire">Enquire Now</button>
+      </div>
+      <a class="qv-guide-link" id="qvGuide" href="#" hidden>View Full Specs &amp; Guide &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script id="qvScript">
+(function(){
+  var qv=document.getElementById('qvModal');
+  if(!qv)return;
+  var qvClose=document.getElementById('qvClose');
+  var qvImg=document.getElementById('qvImg');
+  var qvStock=document.getElementById('qvStock');
+  var qvSku=document.getElementById('qvSku');
+  var qvAsin=document.getElementById('qvAsin');
+  var qvTitle=document.getElementById('qvTitle');
+  var qvDesc=document.getElementById('qvDesc');
+  var qvAmazon=document.getElementById('qvAmazon');
+  var qvEnquire=document.getElementById('qvEnquire');
+  var qvGuide=document.getElementById('qvGuide');
+  var activeCard=null;
+
+  function openQV(card){
+    activeCard=card;
+    var img=card.querySelector('.sp-img-wrap img');
+    var h2=card.querySelector('h2');
+    var skuEl=card.querySelector('.sku-code');
+    var badge=card.querySelector('.sku-badge');
+    var amz=card.querySelector('.sku-actions a.btn-quote');
+    var enqBtn=card.querySelector('.sku-actions button.enq-trigger');
+    var guideA=card.querySelector('.sp-img-wrap a, h2 a');
+
+    var title=(enqBtn&&enqBtn.dataset.title)||(h2?h2.textContent.trim():'');
+    var sku=(enqBtn&&enqBtn.dataset.sku)||(skuEl?skuEl.textContent.trim():'');
+    var amzHref=amz?amz.getAttribute('href'):'';
+    var asinMatch=amzHref.match(/\/dp\/([A-Z0-9]{10})/);
+    var asin=asinMatch?asinMatch[1]:'';
+    var desc=card.dataset.desc||'Genuine UAE-stocked product available for single-unit orders on Amazon.ae or wholesale B2B quotes delivered across Dubai, Sharjah, and all Emirates.';
+
+    if(img){qvImg.setAttribute('src',img.getAttribute('src')||'');qvImg.setAttribute('alt',title);}
+    qvTitle.textContent=title;
+    qvDesc.textContent=desc;
+
+    var inStock=badge&&badge.classList.contains('in');
+    qvStock.textContent=badge?badge.textContent.trim():(card.dataset.stock==='1'?'In Stock':'On Request');
+    qvStock.className='qv-chip'+(inStock?' in':'');
+    qvSku.textContent=sku?'SKU: '+sku:'';
+    qvSku.hidden=!sku;
+    qvAsin.textContent=asin?'ASIN: '+asin:'';
+    qvAsin.hidden=!asin;
+
+    if(amzHref){qvAmazon.setAttribute('href',amzHref);qvAmazon.hidden=false;}else{qvAmazon.hidden=true;}
+
+    if(guideA){qvGuide.setAttribute('href',guideA.getAttribute('href'));qvGuide.hidden=false;}
+    else{qvGuide.hidden=true;}
+
+    qv.classList.add('open');
+    qv.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+
+  function closeQV(){
+    qv.classList.remove('open');
+    qv.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+
+  document.addEventListener('click',function(e){
+    var card=e.target.closest('.sku-card');
+    if(!card)return;
+    // Let direct Buy on Amazon / Enquire Now buttons behave normally
+    if(e.target.closest('.sku-actions'))return;
+    // Intercept image/title clicks to open fancy Quick View modal
+    if(e.target.closest('a'))e.preventDefault();
+    openQV(card);
+  });
+
+  qvEnquire.addEventListener('click',function(){
+    if(!activeCard)return;
+    var btn=activeCard.querySelector('.enq-trigger');
+    closeQV();
+    if(btn)btn.click();
+  });
+
+  qvClose.addEventListener('click',closeQV);
+  qv.addEventListener('click',function(e){if(e.target===qv)closeQV();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&qv.classList.contains('open'))closeQV();});
 })();
 </script>
 </body>
